@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Backend Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Seasoned Senior Software Engineer with over 8 years of experience in designing and implementing distributed systems. Proficient in developing high-throughput platforms and event-driven architectures while owning system-level decisions and architectural trade-offs. Adept at leveraging a unified identity layer for infrastructure and streamlining complex security mechanisms, particularly relevant in AI-driven environments.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Engineered a large-scale event-driven architecture to establish a unified identity layer for machines and workloads, optimizing security measures and reducing credential sprawl, enhancing trust across thousands of simultaneous sessions\nLed architectural design sessions that defined long-term roadmap and standards for handling ephemeral cryptographic identities, significantly reducing the risk of identity attacks\nDrove the implementation of a robust observability framework utilizing **Grafana** and **Prometheus** to monitor system health and performance metrics, achieving a 30% reduction in alert noise\nArchitected and deployed secure APIs that integrate with third-party identity services, ensuring fully idempotent operations with OAuth2 security protocols, thereby enhancing service security and reliability\nMentored a team of 10 engineers on best practices for designing scalable systems, focusing on CI/CD processes using **Jenkins** and incorporating automated testing strategies across various development stages\nImplemented database sharding techniques that improved read and write performance by leveraging **PostgreSQL** for distributed identity attestations\nEnhanced load balancing techniques across Kubernetes clusters, ensuring a 99.9% SLA and optimizing resource allocation during peak traffic periods\nUtilized **Kafka** for resilient message queuing between microservices, which supported asynchronous workloads and improved the overall response time by 40%\nEstablished strong security layers around sensitive operations, implementing multi-factor authentication and using **AWS IAM** protocols, thereby reducing attack surface risks\nConceptualized a fault-tolerant infrastructure leveraging **Docker** containers and **Kubernetes**, resulting in a 50% reduction in deployment times\nOrchestrated collaborative planning and execution of cross-functional projects involving product managers and security researchers, driving identification of customer-specific needs during product requirements gathering\nIntegrated Infrastructure as Code strategies using **Terraform**, leading to streamlined deployments and configurations across multiple environments\nEnhanced data processing capabilities for a high-throughput platform, managing over 500,000 requests per day, while decreasing latency by employing caching with **Redis**\nIntroduced continuous deployment strategies that reduced deployment-related downtime from 10 hours to under 2 hours, significantly improving engineering velocity\nEvaluated system architecture trade-offs regarding scalability, performance, and cost-effectiveness, ensuring proactive risk management in project planning\nParticipated in post-implementation reviews leading to iterative improvements in feature delivery cycles, significantly boosting team productivity."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Developed and maintained microservices architecture that fostered seamless integration of identity management systems for healthcare applications, positively impacting patient safety and operational efficiency\nCollaborated with a multidisciplinary team to gather requirements and execute projects aimed at reducing the security risks associated with patient data, enhancing compliance with regulatory standards\nImplemented automated CI/CD pipelines using **Github Actions**, reducing integration testing times by 35% and accelerating deployment schedules\nLed architecture discussions and made key decisions on adopting event sourcing patterns, fostering improvements in data consistency and system reliability\nRedesigned legacy systems to reduce transaction latencies by utilizing **Microsoft Azure** services, successfully supporting a user base growth of 30% across healthcare partners\nParticipated actively in code reviews and contributed to the training of junior developers, instilling best practices throughout the engineering team\nArchitected solutions that improved system observability through enhanced logging and monitoring tools, resulting in a significant decrease in incident response times\nCreated RESTful APIs ensuring secure access and efficient data retrieval methods, leading to an improved client experience within the healthcare domain\nOptimized database schemas and indexing strategies on **MySQL**, which resulted in a 25% performance improvement in user query times\nEngaged stakeholders from diverse departments to ensure alignment with organizational goals and user needs, strengthening the adoption of technology solutions."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of web applications that provided healthcare professionals with secure access to patient data, improving response times in critical situations\nParticipated in a collaborative team environment to deliver high-quality software solutions within timelines, focusing on implementing user-friendly interfaces\nAssisted in troubleshooting and resolving application performance issues, thereby enhancing system reliability and user satisfaction\nEngaged with users to collect feedback following application releases, iterating on user interface designs to maximize functionality and usability."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Rust\n\n**Backend Frameworks**: Microservices Architecture, Event-Driven Architecture\n\n**API Technologies**: RESTful APIs, GraphQL, OAuth2\n\n**Serverless and Cloud Functions**: AWS, Azure, GCP\n\n**Databases**: PostgreSQL, MySQL, Redis\n\n**DevOps**: Docker, Kubernetes, CI/CD with Jenkins, Github Actions, Terraform\n\n**Cloud & Infrastructure**: AWS EC2, RDS, S3, Infrastructure as Code\n\n**Other**: Kafka, Security Practices, Monitoring & Observability with Grafana, Prometheus, SPIFFE",
+  "apply_company": "Teleport",
+  "method": "Tymon"
+}

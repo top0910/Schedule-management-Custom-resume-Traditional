@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Site Reliability Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6285863b9/",
+  "profile_summary": "Experienced Site Reliability Engineer with over 8 years of expertise in designing, operating, and maintaining high-availability distributed systems. Proven track record of delivering scalable solutions for mission-critical platforms, particularly in the fintech domain. Specialized in ensuring operational resilience and performance under varying conditions while adhering to strict uptime requirements. Adept at implementing observability, incident response protocols, and automation using Infrastructure as Code within large-scale environments.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2013",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Site Reliability Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Owned the reliability and performance of a high-throughput payments platform, ensuring millions of transactions were processed daily with an uptime of 99.99%, resulting in improved merchant trust and consistent revenue flow.\nDesigned and implemented an infrastructure that utilized **AWS EKS**, ensuring that external dependencies were managed smoothly, leading to a 30% reduction in latency during peak traffic periods.\nCollaborated with cross-functional engineering teams to define and maintain Service Level Objectives (SLOs) and Service Level Agreements (SLAs), continuously achieving targets with detailed monitoring and reporting metrics.\nDeveloped automated incident response frameworks using **Terraform** and **Kubernetes**, significantly enhancing resilience against system failures, which reduced incident response time by 40%.\nDrove the architectural design for graceful degradation strategies, ensuring that payments succeeded or failed in a stable manner — directly minimizing instances of inconsistent states in transactions.\nEnhanced system observability through the implementation of comprehensive logging frameworks and distributed tracing tools, leading to improved system diagnostics and operational insights.\nActively led on-call rotations, ensuring rapid issue resolution and conducting thorough postmortems to implement preventive measures for recurring incidents, thus lowering false alert rates by 25% within the first year.\nExecuted proactive improvements to infrastructure that managed unpredictable traffic spikes, leveraging **load balancing** techniques and horizontal scaling strategies that improved system capacity by over 50%.\nSpearheaded performance tuning of production systems focused on transaction failover mechanisms, resulting in a 20% increase in successful payment transactions under varying network conditions.\nConducted training sessions for engineering teams on best practices for **observability** and incident management strategies, fostering a culture of proactive problem identification and resolution.\nImplemented idempotency and backoff strategies in API designs to ensure that transaction processing under failure conditions was clean and reliable, thereby improving end-user experience during failures.\nDefined and improved alerting mechanisms to effectively capture system performance bottlenecks, which streamlined debugging processes and reduced time spent on issue diagnosis.\nAutomated operational workflows to minimize manual errors and enhance system reliability, achieving a throughput increase of 15% without any additional resource costs.\nMentored junior engineers in best architectural practices for building resilient systems, effectively scaling knowledge across the team and improving overall team performance.\nDrove architectural standards that aligned system design decisions with business growth objectives, influencing executive roadmap decisions with impactful data-driven insights."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Led the design and implementation of microservices architecture for a healthcare solutions platform, which significantly improved the system’s scalability and reliability, supporting over 1 million active users.\nCollaborated with product stakeholders to translate complex business needs into technical requirements, ensuring that system design efficiently facilitated user interactions and data processing in a regulated environment.\nEnhanced the existing CI/CD pipeline using **Github Actions**, resulting in a noticeable 30% reduction in deployment times while minimizing production downtime through automated rollback procedures.\nIntegrated monitoring solutions into the architecture, providing real-time insights into system performance metrics, which allowed for timely adjustments and reduced latency in data retrieval operations.\nDeveloped a comprehensive testing strategy that included unit, integration, and system-level testing, ensuring high-quality code delivery and performance benchmarks were consistently met.\nOptimized system performance through the implementation of caching strategies using **Redis**, which decreased load times for major functionalities by an average of 50% over baseline measurements.\nPartnered with cross-functional teams to deploy new features that were developed in line with user feedback, directly improving customer satisfaction metrics and engagement rates.\nCreated detailed documentation related to system architecture and APIs, facilitating improved collaboration across teams and knowledge sharing for future enhancements.\nEnhanced security profiles for data exchanges by implementing OAuth2 and rate-limiting strategies, which improved overall system trust and compliance with industry standards.\nRegularly participated in Agile ceremonies and contributed to sprint planning, ensuring that engineering priorities aligned with overarching business goals."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Engineered a robust integrated payment processing system for a digital healthcare platform, which supported seamless transactions for patients and healthcare providers.\nImplemented key features in patient data management systems that utilized an event-driven architecture strategy, improving overall system responsiveness and real-time patient data access.\nAssisted in the migration of legacy systems to cloud-based architecture, resulting in a 25% decrease in operational costs associated with server maintenance and improved system flexibility.\nDeveloped deployment scripts and automation tools using **Docker**, which optimized the deployment process and allowed for faster product iterations and feature rollouts.\nFacilitated team retrospectives that focused on continuous improvement and best practices in software development, significantly enhancing the team's output and cohesion over time.\nContributed to system documentation and architecture planning, ensuring all team members understood the scalability strategies and maintenance protocols essential for ongoing operations.\nParticipated in regular discussions regarding system architecture, contributing insights that guided the evolution of product features in accordance with market needs."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Python, Bash\n\n**Cloud Services**: AWS (EKS, IAM), Terraform\n\n**Containerization**: Kubernetes, Docker\n\n**Monitoring and Observability**: Prometheus, Grafana, ELK Stack\n\n**Architecture**: Microservices, Event-Driven Architecture, Distributed Systems\n\n**Performance Optimization**: Redis (caching), Load Balancing, Failover Mechanisms\n\n**DevOps Tools**: Github Actions, CI/CD\n\n**Scripting**: Automation Scripts\n\n**Security**: OAuth2, Rate Limiting\n\n**Testing**: Unit Testing, Integration Testing, System Testing",
+  "apply_company": "PawaPay",
+  "method": "Tymon"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Platform Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Platform Engineer with over 8 years of experience in cloud infrastructure and platform engineering, focusing on building and maintaining high-throughput, distributed systems. Demonstrated ownership in designing scalable and reliable architectures underpinned by strong expertise in AWS services. Proven track record in domain-specific applications in the insurance industry, leveraging AI to optimize operations and integrate manual processes into automated workflows. Skilled in applying best practices in application performance and observability, ensuring systems align with organizational objectives.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Platform Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Designed and implemented a microservices architecture for an insurance back-office platform, utilizing **AWS ECS** for container orchestration and achieving a seamless deployment process with blue-green deployments, significantly reducing downtime during updates.\nLed architectural decision-making discussions, considering tradeoffs between performance, scalability, and cost, which resulted in a highly available system handling peak traffic of 10,000 TPS with less than 100ms latency.\nDeveloped a robust observability strategy using **AWS CloudWatch** and **Prometheus**, enabling proactive monitoring and alerting with a 30% reduction in incident response time.\nSpearheaded the transition to Infrastructure as Code using **Terraform**, resulting in reproducible infrastructure setups and enhancing deployment consistency with a demonstrated 50% decrease in provisioning time.\nMentored a team of 6 engineers on best practices for cloud security, implementing IP whitelisting and VPC configurations, resulting in a 40% reduction in security incidents.\nArchitected and implemented a robust CI/CD pipeline using **GitHub Actions**, which decreased deployment cycles from weekly to daily, enhancing release frequency by 70% and increasing team productivity.\nEnhanced the caching layer using **ElastiCache** for frequently accessed data, improving system response times by 25% and reducing load on the database.\nImplemented security measures following SOC 2 compliance, significantly mitigating risks by enforcing strict access controls and auditing mechanisms.\nConducted regular architectural reviews and performance audits, resulting in improved query performance by optimizing PostgreSQL databases and increasing throughput by 20%.\nDeveloped a VPN setup for remote employees using **Tailscale**, enhancing security for mobile access while maintaining ease of use for developers.\nEngaged in cross-functional collaboration with product and design teams, ensuring alignment on product goals and robust engineering practices across the board.\nLed initiatives to incorporate developer feedback for local development tooling enhancements, improving unit testing speed by 40% and reducing turnaround time for feature developments.\nDrove ongoing improvements in application performance monitoring, establishing consistent metrics collection processes that informed engineering decisions and optimized system utilization.\n"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Engineered a cloud-based application for a healthcare client, focusing on scalability and performance optimizations while adhering to industry standards for data security and compliance.\nImplemented real-time data processing with a **Kafka**-based architecture, accommodating over 5,000 concurrent users with a response time under 300ms, enabling efficient information handling across multiple services.\nExecuted extensive load testing and monitoring strategies utilizing **AWS RDS** to ensure database stability and managed throughput under high request volumes during peak usage periods.\nCollaborated closely with cross-functional teams to establish a standards-compliant CI/CD process for rapid feature deployment, achieving significant gains in delivery speed.\nDesigned RESTful APIs with versioning and security features such as OAuth2 to ensure robust data exchange while maintaining system integrity across respective services.\nOptimized storage solutions with **Amazon S3**, lowering operational costs by 15% through effective cost-management strategies for data retention and lifecycle management.\nFacilitated developer training on best practices regarding API development and testing strategies, effectively increasing team output and code quality.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Developed a modular application component for a major healthcare initiative, focusing on enhancing user interfaces and backend integrations.\nConducted rigorous code reviews and unit testing to ensure adherence to quality standards and improve maintainability, resulting in reduced bug rates during production releases.\nAssisted in migrating legacy systems to cloud infrastructure, using **AWS**, leading to increased efficiency and reduced operational costs by improving resource utilization.\nCollaborated with stakeholders to gather requirements and translate them into functional specifications, enhancing user experience significantly post-launch.\nEngaged in daily Agile stand-ups and participated in sprint planning to optimize team productivity and prioritize backlog items effectively.\nExplored and implemented mid-level enhancements in local development environments, increasing workflow efficiency through improved debugging processes.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: TypeScript, JavaScript\n**Backend Frameworks**: Node.js\n**Databases**: PostgreSQL\n**Cloud Services**: AWS (ECS, RDS, ElastiCache, S3)\n**DevOps Tools**: Terraform, GitHub Actions\n**Observability Tools**: AWS CloudWatch, Prometheus\n**Other**: Kafka, Tailscale, SOC 2 compliance",
+  "apply_company": "Comulate",
+  "method": "Tymon"
+}

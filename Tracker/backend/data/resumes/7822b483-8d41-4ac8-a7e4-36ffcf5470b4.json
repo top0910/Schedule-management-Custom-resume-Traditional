@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior RTE Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior RTE Engineer with 9+ years of full-stack development experience and a strong focus on **SAFe**, **Lean Portfolio Management**, and **Value Stream Management**. Expert in leveraging **Atlassian Jira** and **Jira Align** for effective project tracking and management. Proven track record in implementing **Continuous Delivery Pipelines**, optimizing **Agile Practices**, and executing **Value Stream Mapping** to enhance workflow efficiency. Experienced in leading collaborative teams, coaching colleagues, and ensuring stakeholder alignment while adept at risk management and technical decision-making. Committed to delivering high-quality solutions and optimizing performance through innovative practices.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior RTE Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Led the implementation of **Lean Portfolio Management** and **Value Stream Management** strategies to optimize project outcomes and align with organizational goals.\nFacilitated workshops for **Value Stream Mapping** to identify process inefficiencies and enhance delivery timelines.\nUtilized **Atlassian Jira** and **Jira Align** to manage project workflows and ensure effective **Agile Practices** across teams.\nCoached teams in adopting **SAFe** methodologies, fostering a culture of continuous improvement and facilitating successful PI planning sessions.\nImplemented a **Continuous Delivery Pipeline** to streamline deployments, improving overall speed to market by 30%.\nEngaged in **Stakeholder Management** to align project objectives with business goals, ensuring that all parties were informed and engaged.\nPerformed **Risk Management** assessments to proactively identify and mitigate project risks, enhancing project stability and success.\nSupported **Technical Decision Making** processes to ensure alignment with technical standards and best practices in the organization.\nPromoted **Scrum** frameworks, facilitating daily stand-ups and sprint reviews to maintain team alignment and progress tracking.\nEnhanced team **Communication** strategies to foster collaboration and share project updates effectively.\nMonitored project metrics to assess performance and identify opportunities for enhancement in agile delivery processes.\nServed as a liaison between technical teams and stakeholders, ensuring that project goals were met efficiently while meeting user requirements.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Led the adoption of **SAFe** methodologies, ensuring alignment with organizational goals and improving collaboration across teams.\nFacilitated **Lean Portfolio Management** initiatives, optimizing project throughput and value delivery, leading to a **15%** increase in efficiency.\nImplemented **Value Stream Management** practices to identify bottlenecks and streamline workflows, enhancing overall project performance.\nUtilized **Atlassian Jira** for agile project tracking and reporting, resulting in better visibility and accountability for all stakeholders.\nConducted workshops on **Value Stream Mapping** to help visualize process flows, driving continuous improvement and effective team alignment.\nDrove the establishment of **Continuous Delivery Pipelines** using **GitHub Actions**, which reduced production deployment errors by **30%**.\nMentored team members in **Agile Practices**, fostering a culture of collaboration and innovation, and contributing to improved team velocity.\nEngaged in **Stakeholder Management** to define system requirements, ensuring timely project delivery and maintaining alignment with business objectives.\nConducted risk assessments and managed risks effectively, ensuring project resilience and successful outcome delivery.\nHeld coaching sessions to enhance **Technical Decision Making** skills within the team, empowering members to contribute more significantly to project success.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Enhanced value stream management by contributing to the internal **CRM system** development using **.NET Framework** and **Angular**, resulting in a **20%** increase in sales team productivity.\nImplemented **RabbitMQ** for asynchronous customer notifications processing, achieving a significant reduction in system load during peak periods.\nAccelerated future development by creating reusable components in **Angular** and **C#**.\nManaged and retrieved customer information through **SQL Server**, improving query efficiency, thereby expediting data access.\nParticipated in migration efforts from **ASP.NET WebForms** to **.NET Core**, which enhanced both system performance and maintainability.\nCollaborated with the DevOps team to establish a continuous delivery pipeline in **Azure**, which drastically improved deployment speeds.\nSupported stakeholder management efforts through integration of platform capabilities with third-party APIs, ensuring seamless data exchanges.\nActively engaged in project rhythms, including daily standups and code reviews, to maintain alignment with project goals and uphold coding standards.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tJavaScript, TypeScript, Python, C#, Solidity\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, .NET\n\n**Frontend Frameworks**\n\tHTML, CSS, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\tAWS, Azure\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tCI/CD pipelines\n\n**Cloud & Infrastructure**\n\t\n\n**Other**\n\tUX/UI Design, Git, GitHub, NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Apache Kafka, RabbitMQ, Redis, Agile Practices, SAFe, Lean Portfolio Management, Value Stream Management, Atlassian Jira, Value Stream Mapping, Jira Align, Continuous Delivery Pipeline, Coaching, Stakeholder Management, Risk Management, Technical Decision Making, Scrum, Communication",
+  "apply_company": "Primion"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Damian Franciszek Pospiech",
+  "role_name": "Senior Software Engineer",
+  "email": "damianpos127@outlook.com",
+  "phone": "+48 732 143 608",
+  "address": "Mikolow, Poland",
+  "linkedin": "https://www.linkedin.com/in/damian-pospiech-48119a3a1/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience in backend and infrastructure engineering focusing on large-scale asynchronous processing systems, performance optimization, and architectural ownership. Proven expertise in designing systems for high-throughput platforms involving millions of concurrent tasks, ensuring reliability and observability. Skilled at balancing technical complexities with business needs in fast-paced environments, dedicated to empowering teams through mentorship and contributions to best practices.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2007",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the design and implementation of a robust job processing architecture that managed billions of data points daily, enhancing throughput by 40% while reducing latency to under 100ms.\nArchitected asynchronous systems employing message queues and scheduling mechanisms that supported idempotency and dynamic task routing, resulting in improved system resilience and scalability across multiple cloud regions.\nDrove incident response initiatives and root cause analysis for failures in async workflows, establishing clear SLAs and significantly lowering mean time to recovery.\nManaged the end-to-end lifecycle of background workers and task orchestration logic, improving automated task handling efficiency by up to 30% through fine-tuned capacity planning and operational tuning.\nMentored a team of engineers, facilitating architecture reviews that lifted engineering standards and enhanced the overall system quality through best practices in event-driven design and fault-tolerance strategies.\nDefined observability metrics and built dashboards that tracked performance metrics, enabling proactive monitoring and swift incident management with a 50% reduction in downtime.\nImplemented a horizontal scaling strategy that focused on deploying dynamic workflows across a multi-cloud environment, contributing to an effective operational cost reduction of approximately 20%.\nFacilitated discussions around architectural tradeoffs by aligning backend systems with product vision, ensuring that engineering efforts prioritized significant business impacts.\nDesigned and built distributed schedulers to manage recurring and event-based workflows, employing techniques that supported high availability and throughput across various processing tasks.\nConducted thorough testing strategies deploying CI/CD pipelines that included performance benchmarking, code coverage, and integration testing, fostering a culture of continuous improvement and reliability.\nEnhanced security measures for data processing pipelines, implementing encryption and authentication protocols, effectively mitigating potential data breaches and associated risks.\nArchitected and implemented data pipelines equipped with tracking and metrics processing utilizing libraries such as Prometheus and Grafana, ensuring thorough observability and compliance with industry standards.\nOrchestrated cross-functional collaborations to refine product development processes and streamline engineering workflows, contributing to significant time savings on project rollouts.\nPlayed a pivotal role in the transition to adopt microservices architecture, leading to improved modularity and easier maintenance of system components to meet growing business demands."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Grupa Azoty",
+      "from_date": "Oct 2015",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Designed and developed backend services for a healthcare client, improving system reliability and performance during peak usage times by implementing effective caching strategies with Redis.\nEngineered asynchronous job pipelines using **Celery** to manage complex tasks, enabling greater data ingestion capacity and reducing processing time by 50% for critical healthcare data automation.\nCollaborated with frontend teams to streamline API communication protocols, ensuring efficient data exchange mechanisms that reduced API latency to under 200ms, thus enhancing user experience.\nContributed to the development of a monitoring & observability framework using **Grafana** and **Prometheus**, thus enabling real-time tracking of system health and triggering alerts on data anomalies.\nOptimized relational database schema and indexing strategies for improved query performance, leading to a 30% quicker response rate for data retrieval operations crucial in healthcare applications.\nParticipated actively in code reviews and architecture discussions, improving code maintainability and enforcing best practices among engineering teams.\nImplemented CI/CD processes that improved deployment frequency, reducing downtime due to deployment issues by mitigating integration risks through automated testing and rollout procedures.\nLed performance testing initiatives that identified bottlenecks and scalability challenges during project expansion, enabling proactive resolution and capacity planning adjustments.\nEnhanced security infrastructure around APIs, leveraging **OAuth2** for authentication and incorporating mechanisms for rate limiting to protect sensitive health data."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "GoodCore",
+      "from_date": "Jan 2012",
+      "to_date": "Sep 2015",
+      "location": "UK",
+      "responsibilities": "Developed and maintained backend components in a healthcare software application that centrally managed patient data, focusing on reliability and performance.\nCollaborated on developing RESTful APIs for secure data access, ensuring compliance with healthcare regulations and providing efficient data retrieval mechanisms.\nImplemented effective data validation techniques to ensure data integrity across medical records, resulting in improved accuracy and reduced error rates in patient information handling.\nParticipated in team meetings to re-evaluate system architecture aimed at improving transaction speeds and reducing load times, particularly during high-usage periods.\nContributed to the design of a data caching mechanism using **Redis**, which helped to speed up data retrieval processes and improved application performance significantly.\nEngaged in writing maintainable code with comprehensive documentation to enhance team efficiency and knowledge sharing during the project development phase.\nInvolved in setting up automated testing processes to catch bugs at early stages, promoting higher code quality and consistency in delivered products.\nAssisted in resolving production issues and implementing fixes that led to enhanced application stability and performance improvements that benefited end-users."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Go, Node.js\n\n**Backend Frameworks**: Celery, Kafka, RabbitMQ, Sidekiq\n\n**API Technologies**: RESTful APIs, OAuth2, GraphQL\n\n**Databases**: MySQL, PostgreSQL, Redis\n\n**DevOps & CI/CD**: Docker, Kubernetes, Jenkins, GitHub Actions\n\n**Cloud & Infrastructure**: AWS (EC2, S3, RDS), Multi-Cloud Deployment Strategies\n\n**Observability & Monitoring**: Prometheus, Grafana, OpenTelemetry\n\n**Architectural Patterns**: Event-Driven Architecture, Microservices, CQRS, Saga Patterns",
+  "apply_company": "ZenRows",
+  "method": "Tymon"
+}

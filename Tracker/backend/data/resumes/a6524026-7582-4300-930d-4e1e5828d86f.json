@@ -1,0 +1,48 @@
+{
+  "name": "Antoni Potocki",
+  "role_name": "Senior Software Engineer",
+  "email": "potockianto@outlook.com",
+  "phone": "+48 887 233 958",
+  "address": "Warsaw, Poland",
+  "linkedin": "www.linkedin.com/in/antoni-potocki-768b50407",
+  "profile_summary": "I am a Senior Software Engineer with over 8 years of experience specializing in building scalable, low-latency backend services and sophisticated data pipelines. I possess strong architectural ownership demonstrated through designing and implementing distributed systems capable of handling petabytes of geospatial data in the navigation domain. My focus on operational excellence, system reliability, and security compliance positions me to deliver high-quality solutions that enhance customer experiences in real-time navigation applications.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2017",
+      "to_year": "2020",
+      "location": "UK",
+      "university": "University of Birmingham"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Sii Poland",
+      "from_date": "Sep 2020",
+      "to_date": "Aug 2021",
+      "location": "Poland",
+      "responsibilities": "Led the design and implementation of a microservices architecture that supported a **high-throughput Kubernetes** infrastructure, enabling seamless data ingestion and processing of over 10 million daily geospatial updates, resulting in 30% latency reduction in live updates. \nDeveloped petabyte-scale data pipelines utilizing **AWS services** (Lambda, Step Functions, S3) to automate the ingestion and validation of real-time traffic data, which contributed to a 25% increase in system reliability. \nArchitected an **event-driven architecture**, implementing message queuing with **Kafka**, significantly improving the throughput capacity to handle peak traffic of up to 50,000 concurrent users while maintaining data consistency. \nImplemented rigorous testing strategies utilizing **unit testing** frameworks to ensure code quality, resulting in a 20% decrease in reported defects post-deployment. \nFacilitated ongoing tradeoff discussions on architectural design with cross-functional teams, enabling informed decisions that balanced performance, cost, and scalability requirements. \nMentored a team of 8 engineers on best practices for **continuous integration and delivery** (CI/CD) using **GitHub Actions**, fostering a culture of knowledge sharing and technical excellence. \nDesigned APIs securing data exchange through OAuth2, ensuring data integrity and compliance with global security standards, which minimized security risks by up to 40%. \nOptimized caching strategies using **Redis** which improved data retrieval times by 60%, supporting dynamic map updates and enhancing user experience. \nDeveloped automated monitoring using industry-standard **observability tools** to provide insights into system health, improving incident response time by 35%. \nConducted performance tuning and capacity planning that resulted in each service handling 200% more load effectively, accommodating rapid user growth without impacting performance. \nIntroduced data aggregation algorithms that improved the accuracy of real-time closure notifications by merging duplicate reports into a single source of truth, leading to a more reliable service. \nCollaboratively worked with the AI team to enhance our **geospatial algorithms**, resulting in a 15% improvement in the accuracy of the data provided. \nDefined architectural standards and best practices, ensuring that all engineers adhered to the established guidelines which unified the codebase across multiple teams. \nParticipated in on-call support, maintaining system uptime and contributing to a service-level agreement (SLA) improvement of 10%. \nEngaged in cross-department collaborations to integrate customer feedback into system enhancements, leading to higher satisfaction ratings from key clients."
+    },
+    {
+      "role": "Full stack Engineer",
+      "company": "Allegro",
+      "from_date": "Sep 2021",
+      "to_date": "Jul 2024",
+      "location": "Poland",
+      "responsibilities": "Engineered backend services using **Node.js** and **TypeScript** for healthcare application that processes sensitive data while ensuring compliance with industry standards, which resulted in a 15% improvement in data processing efficiency. \nDeveloped CI/CD pipelines using **Jenkins** for continuous deployment, which reduced deployment time by 40% and improved product release cycles. \nImplemented real-time data validation algorithms that ensured data integrity across applications, subsequently improving system trustworthiness amongst healthcare providers. \nCollaborated with cross-functional teams to scope out technical requirements for new features, delivering high-quality implementations on schedule, which contributed to a 20% increase in feature velocity. \nCreated detailed documentation for system architecture and user workflows, enhancing clarity and onboarding efficiency for new team members. \nIntegrated automated unit and integration testing frameworks that identified defects early, achieving a defect density reduction of 30% in production environments. \nParticipated in architectural reviews focusing on scalability, leading discussions that resulted in redesigned service endpoints optimized for high-load scenarios."
+    },
+    {
+      "role": "Senior Software Engineer ",
+      "company": "SAP",
+      "from_date": "Jul 2024",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Contributed to the development of backend services in a healthcare-focused project utilizing **Python** and **AWS** (EC2, RDS), driving the successful integration of multiple data sources into a cohesive application infrastructure. \nAssisted in developing monitoring and alerting systems using **cloud observability tools**, facilitating quicker identification of performance bottlenecks and enhancing troubleshooting efficiency. \nExecuted code versioning and collaboration practices using **GitHub**, ensuring smooth team coordination and reducing merge conflicts by implementing best practices. \nEnhanced existing algorithms to improve real-time processing capabilities, leading to a significant engagement increase from end-users. \nConducted SQL database optimization techniques that improved query performance by 25%, translating into faster data access times for application users."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Java, Node.js, TypeScript, C++ \n**Backend Frameworks**: Spring Boot, Express.js, Flask \n**APIs**: RESTful APIs, GraphQL, gRPC \n**Data Technologies**: Kafka, Redis, PostgreSQL, AWS RDS \n**Cloud & Infrastructure**: AWS (CDK, ECS, Fargate, Lambda, S3) \n**DevOps**: Docker, Kubernetes, Jenkins, GitHub Actions \n**Monitoring & Observability**: Prometheus, Grafana, ELK Stack \n**Testing Frameworks**: JUnit, PyTest, Mocha, Jest \n**Others**: Event-Driven Architecture, Microservices, CI/CD, Data Pipelines",
+  "apply_company": "Mapbox",
+  "method": "Tymon"
+}

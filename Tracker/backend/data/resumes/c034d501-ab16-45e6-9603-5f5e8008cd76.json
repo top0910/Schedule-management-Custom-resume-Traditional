@@ -1,0 +1,48 @@
+{
+  "name": "WenShuo Huang",
+  "role_name": "Senior IAM Engineer",
+  "email": "wenshuohuang005@outlook.com",
+  "phone": "+18183907559",
+  "address": "San Francisco, CA, United States",
+  "linkedin": "https://www.linkedin.com/in/wenshuohuang/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in Identity and Access Management, Distributed Systems, and Security Products. Proven architect for high-availability systems, with significant contributions to operational excellence and security resilience in cloud-native environments. Demonstrated ownership in system design and architecture within high-throughput platforms, driving innovations that support complex workflows and a distributed architecture for various industries including fintech and healthcare.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2012",
+      "location": "US",
+      "university": "University of California, Berkeley"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior IAM Engineer",
+      "company": "Google",
+      "from_date": "May 2022",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and developed high-availability authentication and authorization services in **Go**, achieving single-digit millisecond latency in transaction authorization while handling billions of requests per second.\nLed architectural decisions to transition a legacy IAM system to an event-driven architecture utilizing **Kafka** and **Redis** for caching, optimizing latency by 35% under peak loads.\nImplemented OpenID Connect (OIDC) and SAML for seamless SSO across multiple enterprise partners, enhancing user experience and security compliance for over 100,000 active users.\nSpearheaded the modernization of the Policy Engine using **Open Policy Agent (OPA)**, resulting in improved access control with dynamic resource-level permissions and conditions that adapt based on network awareness.\nArchitected multi-tenant data models capable of dynamically managing hierarchical structures pertinent to users, teams, and organizations, enhancing scalability to accommodate future growth.\nTook ownership of service reliability by optimizing **Kubernetes** deployments and automating the migration of legacy data pipelines to modern streaming architectures, reducing operational overhead by 20%.\nProactively identified and mitigated potential security vulnerabilities in the authentication flow, implementing two-factor authentication and session management checks to reduce risks of credential stuffing and hijacking.\nMentored a team of 6 junior engineers on distributed system principles, emphasizing best practices in code quality and architectural design while conducting regular code reviews to elevate collective expertise.\nDefined standards for REST APIs integrating security measures such as Oauth2, ensuring all endpoints deployed are idempotent and rate-limited to protect against abuse in a high-scale environment.\nCollaborated across teams to align technical strategy with business objectives, successfully launching a new identity workflow feature that streamlined access management processes and reduced administrative workload by 15%.\nEngaged in strategic planning for upcoming AI initiatives, designing secure token exchange patterns that will underpin AI workflows, ensuring robust security and integration capabilities with external services."
+    },
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "BrightBytes",
+      "from_date": "Jul 2019",
+      "to_date": "May 2022",
+      "location": "US",
+      "responsibilities": "Developed and maintained authentication solutions in a cloud environment leveraging **Go** and **gRPC** microservices architecture, improving scalability and reliability of identity services for healthcare applications.\nOptimized user authentication processes by integrating multi-factor authentication systems, resulting in a 40% decrease in unauthorized access incidents.\nCollaborated on the design and implementation of distributed data storage solutions, utilizing **SQL** databases while ensuring compliance with healthcare data regulations and maintaining data integrity.\nAnalyzed and improved legacy authentication workflows, simplifying user access management for over 50,000 users and reducing login times by nearly 60% in peak periods.\nParticipated in cross-team initiatives to align identity management strategies with compliance requirements, successfully delivering a new system that improved regulatory adherence by streamlining data access audits.\nChallenged architectural design patterns to enable horizontal scaling of authentication services during high traffic events, ensuring system reliability and performance remained at optimal levels under pressure."
+    },
+    {
+      "role": "Senior FrontEnd Engineer",
+      "company": "BrightBytes",
+      "from_date": "Sep 2012",
+      "to_date": "Jul 2019",
+      "location": "US",
+      "responsibilities": "Contributed to the development of authentication services, addressing security and performance requirements for clients in the healthcare domain.\nAssisted in the transition from monolithic architecture to microservices using **Docker** and **Kubernetes**, which facilitated a significant reduction in deployment times.\nImplemented basic identity verification features, enhancing user trust and enabling compliance with healthcare regulations through secure access protocols.\nEngaged in routine performance monitoring and optimization of backend services, achieving load times improvement of up to 30% through database indexing strategies.\nEnhanced user experience through the development and deployment of a user-friendly login interface that integrated secure access without compromising usability."
+    }
+  ],
+  "skills": "**Programming Languages**: Go\n\n**Backend Frameworks**: gRPC, OIDC, SAML\n\n**Cloud Native**: Kubernetes, Terraform\n\n**Databases**: MySQL, Redis\n\n**DevOps**: CI/CD (GitHub Actions, Jenkins)\n\n**Security Protocols**: OAuth2, RBAC, ABAC, PBAC\n\n**Messaging Systems**: Kafka\n\n**APIs**: RESTful Design, API Gateway, Idempotency Patterns\n\n**Infrastructure as Code**: Terraform, Helm\n\n**Other**: Event-driven architecture, legacy logic unwinding, complex data modeling",
+  "apply_company": "DigitalOcean",
+  "method": "Tymon"
+}

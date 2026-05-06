@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Site Reliability Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Site Reliability Engineer with over 8 years of experience in designing and operating high-throughput, distributed systems. Proven expertise in managing stateful infrastructure, particularly in caching and messaging with a focus on database resilience. Demonstrated ownership of architectural decisions, ensuring systems meet banking-grade reliability standards in fast-paced fintech environments. Engaged in deep system integration and service-oriented architectures, enhancing operational efficiencies while delivering impactful solutions for diverse clients in the financial services domain.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Site Reliability Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented a robust event-driven architecture leveraging **Kafka**, resulting in a 30% reduction in latency during peak loads while processing over 1 million messages per day for financial transactions.\nEstablished governance and architecture standards across a cross-functional team of 15 engineers to enhance system resilience and reliability, significantly improving incident response times by 25%.\nLed disaster recovery planning and testing for PostgreSQL databases, achieving a recovery time objective (RTO) of under 5 minutes, thereby ensuring high availability during critical business operations.\nDeveloped a comprehensive capacity planning strategy using **Redis** that scaled with over 500,000 concurrent users while optimizing resource utilization by 40%, thus cutting operational costs.\nImplemented security best practices for data storage by integrating multi-factor authentication, SSL encryptions, and role-based access controls, reducing security risks and ensuring compliance with industry regulations.\nDrove the integration of observability tools (such as **Prometheus** and **Grafana**) across all services, enhancing system monitoring capabilities and enabling proactive incident management, improving mean time to detection (MTTD) by 35%.\nSpearheaded the introduction of CI/CD pipelines using **Jenkins** and **GitHub Actions**, reducing deployment time from weeks to hours and facilitating a smoother release for new features to over 600,000 active users.\nCollaborated closely with product engineering teams to align storage solutions with business needs, resulting in a 50% increase in developer satisfaction scores through improved tooling and automation.\nDirected a major upgrade initiative for the **Redis** cache system, implementing safe upgrade protocols that minimized downtime by 90% during peak business hours.\nAuthored documentation and facilitated training sessions for junior engineers, fostering knowledge sharing and improving team cohesion within the reliability engineering group.\nOptimized alerting strategies using **AWS CloudWatch**, enhancing alert accuracy and reducing noise by implementing machine learning-based anomaly detection, which improved incident triage efficiency.\nImplemented Infrastructure as Code (IaC) using **Terraform** for consistent and repeatable infrastructure deployments, achieving a deployment success rate of 99% over three consecutive release cycles.\nAnalyzed system performance metrics to identify bottlenecks in data processing flows, leading to architectural changes that facilitated horizontal scaling, accommodating a user growth rate of 25% year-over-year.\nEngaged in architectural tradeoff discussions to balance immediate needs with long-term objectives, ensuring alignment with business strategy while managing technical debt effectively.\nConducted high-severity incident responses, maintaining operational integrity during crises and ensuring swift recovery with minimal user impact, reinforcing trust and reliability in the service offered."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Developed and maintained resilient distributed systems for high-demand healthcare applications, improving service uptime to 99.9% through strategic observability and incident management practices.\nImplemented caching strategies with **Redis** to enhance data retrieval times by over 40%, resulting in significant improvements in user experience for over 200,000 patients accessing healthcare information online.\nChallenged conventional data modeling approaches in the storage architecture, leading to the introduction of optimized resource allocation strategies that reduced data processing costs by 20%.\nCollaborated with cross-functional teams to implement microservices architecture using **Docker** containers, enhancing deployment flexibility and scalability, supporting business growth effectively.\nAssisted in mentoring junior engineers by guiding them in advanced storage solutions, fostering a culture of continuous improvement and professional growth within the engineering team.\nParticipated in design reviews that solidified the technical foundation of upcoming features, ensuring security and compliance while reducing development risks.\nInstrumented monitoring and alerting systems using **AWS CloudWatch**, increasing visibility into system health and reducing response time to incidents by 15%.\nDefined and documented standard operating procedures for disaster recovery plans, instilling confidence in the system's resilience and reducing recovery time objectives significantly.\nCollaborated with the DB team to refine database indexing strategies that improved query performance by up to 30%, accommodating a growing number of concurrent users during peak hours."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to a variety of software development projects in healthcare, ensuring quality through rigorous testing and validation protocols that enhanced system reliability.\nImplemented backend solutions using modern frameworks, reducing latency in service response times by optimizing data handling practices under high-load scenarios.\nParticipated in agile development processes, facilitating sprint planning and retrospectives to enhance team performance and project tracking.\nAssisted in migrating monolithic applications to a microservices architecture, enabling iterative development and fostering a robust deployment pipeline."
+    }
+  ],
+  "skills": "**Programming Languages**: Java, Python, Go, SQL\n\n**Backend Frameworks**: Spring Boot, Express.js, Django\n\n**API Technologies**: REST, GraphQL, gRPC\n\n**Databases**: PostgreSQL, MongoDB, Redis\n\n**DevOps**: Docker, Kubernetes, Terraform, Jenkins, GitHub Actions\n\n**Messaging Tech**: Kafka\n\n**Cloud & Infrastructure**: AWS (EC2, S3, ElastiCache), Monitoring Tools (Prometheus, Grafana)\n\n**Other**: IaC, Disaster Recovery, Incident Management, Capacity Planning, Observability",
+  "apply_company": "Qonto",
+  "method": "Tymon"
+}

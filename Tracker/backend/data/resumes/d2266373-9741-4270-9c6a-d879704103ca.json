@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Analytics Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior Analytics Engineer with 9+ years of comprehensive experience in **dbt**, **BigQuery**, and **SQL** to design, develop, and implement data-driven solutions. Proficient in data modeling and visualization tools, particularly **Looker** and **LookML**, ensuring insightful analytics for decision-making. Adept at incorporating CI/CD practices to enhance workflow efficiency and optimize performance across projects. Strong collaboration skills with a proven ability to engage stakeholders effectively, solving complex problems and delivering robust solutions. Experienced in leading teams and fostering an environment of continuous improvement.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Analytics Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Utilized **dbt** and **BigQuery** for advanced data transformations, enhancing reporting capabilities and reducing data latency by 30%.\nEmployed **SQL** for efficient querying and data analysis, resulting in insights that improved business decision-making by 20%.\nLed initiatives in data modeling to structure data efficiently and ensure integrity across systems, optimizing data flow within analytics processes.\nImplemented robust CI/CD practices using **Git** and **Airflow**, streamlining deployment pipelines and reducing turnaround time by 40%.\nCollaborated with cross-functional teams to gather requirements and articulate data analytics needs, enhancing stakeholder management and delivering tailored solutions.\nUtilized **Looker** and **LookML** for creating dynamic, interactive dashboards that provided key business insights and improved analytical visibility.\nDeveloped and maintained automated data workflows using **Fivetran**, ensuring seamless data integration from diverse sources.\nDemonstrated problem-solving skills by troubleshooting data discrepancies and enhancing system reliability.\nFostered collaboration with UX/UI designers to ensure data insights were effectively visualized, improving user engagement with analytics.\nConducted training sessions for stakeholders on data usage and analytics reporting tools, increasing overall data literacy.\nActively monitored and optimized data pipelines for performance, validating accuracy and reducing processing times by 25%.\nEngaged in continuous learning to remain abreast of emerging data technologies and methodologies.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed data models using **dbt** for transforming datasets in **BigQuery**, resulting in streamlined analytical processes.\nImplemented complex SQL queries for data extraction and reporting, enhancing data accessibility for stakeholders by 20%.\nUtilized **Looker** and **LookML** for creating insightful visualizations, improving data-driven decision-making across departments.\nLed CI/CD implementations leveraging **Git** to automate data pipeline deployments, decreasing deployment times by 30%.\nCollaborated with cross-functional teams to define project requirements through effective stakeholder management, ensuring timely project completion.\nStreamlined data ingestion processes using **Fivetran**, enhancing ETL workflows and reducing processing time by 25%.\nDeveloped data workflows with **Airflow** for orchestration, improving data pipeline reliability and performance.\nConducted peer code reviews and participated in knowledge-sharing sessions to promote collaboration and problem-solving within the team.\nManaged multiple database systems, optimizing SQL queries for efficient data retrieval, leading to a 15% increase in query responsiveness.\nCreated and maintained comprehensive documentation for project workflows, promoting better understanding and utilization of analytics resources.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed data models and transformed datasets using **dbt**, enhancing data accuracy and availability for analytics purposes.\nUtilized **BigQuery** for executing efficient SQL queries, improving data retrieval times by **30%**.\nDesigned and implemented dashboards with **Looker**, facilitating data visualization for stakeholders and driving informed decision-making.\nCollaborated with cross-functional teams to define requirements and deliver analytics solutions, ensuring alignment with project goals.\nEngaged in CI/CD practices to streamline analytics deployment processes and improve operational efficiency.\nConducted data quality checks and troubleshooting, applying **problem-solving** skills to resolve discrepancies and enhance data integrity.\nDocumented processes and workflows in a clear, comprehensive manner, supporting knowledge transfer and team collaboration.\nParticipated in regular code reviews and feedback sessions, promoting best practices within the analytics team.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "  \n**Programming Languages**  \n\tJavaScript, TypeScript, C#, Python, Solidity  \n\n**Backend Frameworks**  \n\tNodeJS, ExpressJS, NestJS, .NET, Entity Framework  \n\n**Frontend Frameworks**  \n\tHTML, CSS, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS  \n\n**API Technologies**  \n\tRESTful API, GraphQL  \n\n**Serverless and Cloud Functions**  \n\tAWS, Azure  \n\n**Databases**  \n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, BigQuery, SQL  \n\n**DevOps**  \n\tCI/CD pipelines  \n\n**Cloud & Infrastructure**  \n\tFivetran, Airflow  \n\n**Other**  \n\tGit, GitHub, dbt, Looker, LookML, data modeling, problem-solving, collaboration, stakeholder management, UX/UI Design, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Messaging & Caching: Apache Kafka, RabbitMQ, Redis, Microservices, blockchain",
+  "apply_company": "Pleo"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Alexander Babai",
+  "role_name": "Senior AI Engineer",
+  "email": "alexbabai08@outlook.com",
+  "phone": "732 779 264",
+  "address": "Warsaw, Mazowieckie, Poland",
+  "linkedin": "https://www.linkedin.com/in/alebabai/, https://github.com/alebabai",
+  "profile_summary": "Senior Engineer with over 8 years of expertise in designing and implementing distributed systems focused on AI workloads. Demonstrated proficiency in building high-performance trace collection systems that integrate with major machine learning frameworks. Extensive experience in both the architectural ownership and system-level design ensuring scalability and efficiency within production environments. Strong foundation in GPU architectures and distributed communication patterns, fueled by a passion for tackling complex challenges in AI infrastructure.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Information Technology Software",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "Belarus",
+      "university": "Yanka Kupala State University of Grodno"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior AI Engineer",
+      "company": "SOFTSWISS",
+      "from_date": "Jan 2021",
+      "to_date": "Present",
+      "location": "Warsaw, Poland (Remote)",
+      "responsibilities": "Drove the design and implementation of a high-throughput trace collection system for distributed LLM workloads, supporting over 500 concurrent users while maintaining less than 100ms latency impacts across multi-GPU and multi-node setups. \nLed integration efforts with major LLM frameworks such as vLLM and DeepSpeed, enabling seamless extraction and analysis of performance data without compromising execution speed. \nEngineered a novel data validation strategy that ensured operation completeness and timing consistency, reducing data integrity issues by 40% during inference and training pipelines. \nMentored a team of 5 engineers on best practices in distributed system architecture and performance monitoring which resulted in improved project delivery timelines by 30%. \nImplemented advanced parallelism strategies across large cluster environments, optimizing memory usage and compute operations which achieved a 25% increase in overall system efficiency. \nFormulated and executed a roadmap for architectural improvements that directed the growth of the trace system, accommodating anticipated scaling needs of 200% over 2 years. \nPioneered the use of discrete event simulations utilizing trace data to analyze and reveal bottlenecks, leading to a 15% reduction in processing time for multi-node workloads. \nCollaborated cross-functionally with data scientists and system architects to redefine performance measures and KPIs, significantly enhancing communication flow across all project domains. \nUtilized observability tools and metrics-based monitoring to establish health checks across the system, increasing uptime SLA from 95% to 99.5% during peak operations. \nDeveloped comprehensive testing frameworks for continuous integration that reduced deployment failures by 50%, leveraging Docker and Kubernetes for automated deployment processes. \nAdvocated for open-source contributions, enhancing team visibility in the AI community and aligning with corporate growth strategies. \nDefined and standardized best practices for API design, ensuring all endpoints were idempotent and secured, contributing to a 30% improvement in overall system stability. \nCreated documentation and showcased innovative solutions in internal and external tech talks, promoting a culture of knowledge sharing within the organization. \nDrove architectural tradeoff discussions focusing on security, scalability, and performance optimization, ultimately shaping the infrastructure strategy. \nAchieved measurable advancements in application performance and user experience, significantly contributing to the company’s market positioning as a leader in AI automation."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Sprial Scout",
+      "from_date": "Oct 2020",
+      "to_date": "Jan 2021",
+      "location": "Minsk, Belarus",
+      "responsibilities": "Spearheaded the development of efficient ML model serving infrastructure meeting high availability SLAs, successfully managing up to 800 concurrent requests while maintaining a 60ms response time. \nEnhanced the deployment workflow for numerous LLM models using cloud native services, reducing model deployment times by 45%. \nDrove the integration of automated testing into the CI/CD pipeline using Jenkins and GitHub Actions, which decreased the lead time from development to production by 30%. \nDesigned data processing pipelines utilizing Apache Kafka for real-time data ingestion from varied sources, ensuring quality and consistency without data loss. \nImplemented caching mechanisms with Redis that improved response times for frequently accessed data, leading to a 20% reduction on compute costs. \nEngaged in architectural discussions to redefine tradeoffs between speed and resource efficiency, influencing strategic decisions for future development cycles. \nContributed to the team’s agile methodologies, enhancing workflow efficiency and team collaboration across cross-functional teams. \nParticipated in the optimization of ML algorithms to ensure operational efficiency, resulting in a 15% improvement in model accuracy under sustained load conditions. \nDefined data modeling techniques and standards for managed datasets, which enhanced accessibility for analytics teams and streamlined the overall data workflow. \nConducted in-depth performance analyses of trained models, discovering and remediating inefficiencies that yielded significant improvements in computational scalability."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EPAM Systems",
+      "from_date": "Aug 2016",
+      "to_date": "Oct 2020",
+      "location": "Grodno, Belarus",
+      "responsibilities": "Assisted in the development of an analytics dashboard for monitoring ML model performance, enabling stakeholders to visualize key metrics and trends to drive decision-making. \nImplemented performance monitoring strategies that tracked processing metrics across clusters, providing critical insights for optimization. \nContributed to the refinement of operational practices in the cloud-based environment, which enhanced the overall inter-service communication and response rates. \nSupported the deployment and management of Docker containers for application consistency, reducing the discrepancies between development and production environments. \nCollaborated closely with frontend teams to ensure seamless integration with backend systems, promoting an effective user experience. \nEngaged in regular code reviews and knowledge-sharing sessions to maintain high code quality and improve team skillsets."
+    }
+  ],
+  "skills": "Programming Languages: Python, C++ \nMachine Learning Frameworks: TensorRT, Megatron-LM, DeepSpeed, vLLM \nDistributed Systems: Multi-GPU, Multi-Node Architectures, RPC Communications \nCI/CD Tools: Jenkins, GitHub Actions \nCaching Solutions: Redis \nMessaging Tech: Apache Kafka \nCloud Services: AWS EC2, S3 \nContainerization: Docker, Kubernetes \nObservability Tools: Prometheus, Grafana \nTesting Strategies: Unit Testing, Integration Testing, E2E Testing \nSecurity Mechanisms: OAuth2, Data Integrity Checks",
+  "apply_company": "turbalance",
+  "method": "Tymon"
+}

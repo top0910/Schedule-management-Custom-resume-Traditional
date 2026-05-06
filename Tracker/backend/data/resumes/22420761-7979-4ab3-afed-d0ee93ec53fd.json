@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Fintech Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://linkedin.com/in/rodrigo-santos-545bb8124",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience building and scaling consumer-centered financial products. Demonstrated expertise in designing robust payments infrastructure, reliable lending systems, and high-performing financial data products, ensuring compliance with regulatory standards. Proven track record of architectural ownership in high-throughput fintech environments, integrating event-driven systems and API architectures that serve critical financial workflows while enhancing operational efficiency.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Fintech Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented an event-driven payments infrastructure leveraging **Kafka** for message queuing and **Redis** for caching, enhancing transaction speed by reducing latency to under 50ms in peak load conditions while ensuring compliance with financial regulations.\n\nLed architectural decisions for a microservices-based platform that handled over 100,000 concurrent users, refining system components for scalability, reliability, and observability using **AWS EC2**, **ECS**, and **S3**.\n\nDeveloped secure, versioned APIs for financial data access, applying **OAuth2** for authentication and implementing rate limiting to safeguard sensitive transactions, resulting in zero security breaches across financial modules.\n\nMentored a team of 10 engineers in best practices for CI/CD using **GitHub Actions** and monitoring tools like **Prometheus** and **Grafana**, which improved deployment frequency by 40% and reduced incident response time by 30%.\n\nOrchestrated the architecture for a financial modeling API that accommodated over 1 million active clients, employing **CQRS** for data handling and ensuring eventual consistency across distributed services to maintain data integrity.\n\nConducted rigorous tradeoff discussions that balanced performance and cost, ultimately achieving a 25% reduction in infrastructure expenses through optimized resource allocation and horizontal scaling strategies.\n\nInitiated and led the redesign of compliance-driven system components to accommodate evolving regulatory standards, effectively mitigating risk with secured transaction pathways and comprehensive documentation.\n\nExplored automation strategies for monitoring and observability, integrating **ELK Stack (Elasticsearch, Logstash, Kibana)** to visualize system performance metrics and identify bottlenecks in real-time.\n\nDefined architectural standards and best practices for database indexing and sharding strategies to optimize query performance across petabyte-scale datasets.\n\nInitiated a data warehousing solution using **AWS Redshift** for analytical reporting across disparate financial systems, enhancing data retrieval speeds and analytical capabilities for business intelligence.\n\nImplemented thorough testing strategies incorporating **Jest** and **Postman** for API testing which increased code quality and reduced bugs in production environments by 35%.\n\nManaged stakeholder communications to ensure alignment with business objectives, delivering presentations on architectural decisions to executive leadership.\n\nDrove cross-functional collaboration initiatives to align development workflows with product management, resulting in a streamlined product delivery lifecycle with significant cost savings.\n\nEstablished a feedback loop with compliance teams to integrate regulatory requirements seamlessly into architectural designs, fostering a culture of accountability and adherence to industry standards."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Engineered a performance-optimized financial reporting tool leveraging **Node.js** and **PostgreSQL**, effectively handling large datasets and reducing report generation times by 60% under high-load conditions.\n\nCo-developed user-friendly features for a lending system that increased monthly active user retention by 30%, employing agile methodologies for iterative improvements in design and functionality.\n\nCollaborated with cross-functional teams to enhance transaction reliability by improving error handling and implementing automated retries for failed transactions, resulting in a 20% decrease in user complaints.\n\nParticipated in code reviews and architecture discussions to mentor junior engineers, instilling a culture of consistency and code quality through best practice enforcement in automated testing processes.\n\nOptimized backend APIs for payment processing using **Circular Queues** and **Microservices**, ensuring that all endpoints were secured and met stringent SLA requirements.\n\nDeveloped detailed technical documentation for compliance-driven financial systems, enhancing regulatory awareness across the engineering team and ensuring adherence to standards in design and delivery.\n\nUtilized **Docker** for containerization of applications, streamlining the development environment and enhancing collaboration across teams, significantly reducing onboarding time for new engineers.\n\nFacilitated workshops on secure coding practices helping to reduce vulnerabilities in customer-facing applications, resulting in improved app ratings and user trust.\n\nDevised strategies for improved user authentication modules, integrating two-factor authentication that safeguarded user data while improving compliance with industry regulations.\n\nEngaged with product teams to translate business requirements into technical specifications, ensuring deliverables aligned with user needs and business outcomes."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Designed backend modules for a healthcare application that processed patient data, utilizing **MongoDB** and optimizing aggregation pipelines for real-time analytics, leading to improved decision-making for patient care.\n\nContributed to the development of API integrations with third-party services, focusing on data accuracy and security, which elevated user experience metrics and client satisfaction scores.\n\nAssisted in maintaining infrastructure using **Terraform** to manage cloud resources, ensuring consistent environments and reducing deployment errors by 35% through better infrastructure management.\n\nCollaborated with QA teams to establish testing protocols and improve reliability, ultimately resulting in a 15% decrease in application defects reported during user acceptance tests.\n\nCreated comprehensive user manuals and documentation to support onboarding for new engineers, streamlining the learning curve and improving team cohesion.\n\nImplemented a real-time notification system for critical system alerts, which reduced incident response time and improved system health monitoring significantly."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Java, JavaScript, SQL\n\n**Backend Frameworks**: Node.js, Spring Boot\n\n**API Technologies**: RESTful APIs, GraphQL, WebSockets\n\n**Cloud & Infrastructure**: AWS EC2, S3, RDS, Docker, Kubernetes, Terraform\n\n**Databases**: PostgreSQL, MongoDB, AWS Redshift\n\n**DevOps & CI/CD**: GitHub Actions, Jenkins, ELK Stack, Prometheus, Grafana\n\n**Other**: Kafka, Redis, CQRS, idempotency, eventual consistency, security protocols (OAuth2)",
+  "apply_company": "Ethos",
+  "method": "Tymon"
+}

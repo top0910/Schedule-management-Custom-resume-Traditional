@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior MLOps Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic and results-oriented Senior MLOps Engineer with over 9 years of extensive experience in designing and implementing complex applications. Expert in **MLOps**, **Generative AI**, and **LLMs**, with a strong foundation in **Python**, **TensorFlow**, and **PyTorch**. Proficient in CI/CD processes and containerization technologies including **Docker** and **Kubernetes** to enhance deployment efficiency. Well-versed in cloud services across **AWS**, **GCP**, and **Azure**. Demonstrates exceptional problem-solving capabilities and effective communication skills, fostering collaboration across cross-functional teams to deliver robust solutions. Committed to leveraging cutting-edge technologies like **Apache Kafka**, **RabbitMQ**, and **Redis** for streamlined development and optimal performance.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior MLOps Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Led the implementation of **MLOps** strategies, enhancing the deployment and management of machine learning models.\nDeveloped and deployed **Generative AI** solutions using **Python** and **TensorFlow**, achieving model accuracy improvements by **15%**.\nEngineered advanced **LLMs** frameworks, streamlining the model training process and reducing overall training time by **30%**.\nDesigned and managed **CI/CD** pipelines using **Azure**, automating workflows and decreasing deployment times by **40%**.\nUtilized **Docker** and **Kubernetes** for container orchestration, improving the scalability and reliability of applications in cloud environments.\nImplemented monitoring solutions with **Prometheus** and **Grafana** to ensure optimal performance of machine learning models, achieving an uptime of **99.9%**.\nCollaborated with teams to develop robust data pipelines using **Databricks**, enhancing data accessibility and analysis capabilities.\nApplied regression and clustering techniques to extract insights from large datasets, contributing to data-driven decision making.\nAdopted **MLflow** for managing machine learning lifecycle, ensuring reproducibility and experimentation tracking.\nPromoted best practices in model development and deployment through knowledge sharing and training sessions, enhancing team proficiency.\nEngaged in cross-functional collaboration to ensure alignment with business objectives, focusing on solutions that drive value.\nConducted problem-solving sessions to address challenges in model deployment and performance, fostering an innovative environment.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Implemented CI/CD pipelines using **GitHub Actions**, enhancing automated deployment processes and reducing production errors by **30%**.\nDesigned and developed scalable MLOps solutions leveraging **Python** and frameworks such as **TensorFlow** and **PyTorch**, leading to increased efficiency in machine learning model deployment.\nUtilized **Docker** containers and **Kubernetes** orchestration for seamless application deployment, achieving faster service scalability without downtime.\nIntegrated **AWS** and **GCP** cloud services for robust infrastructure management, optimizing resource allocation and cost efficiency.\nDeveloped and maintained comprehensive data pipelines using **Databricks** and **MLflow**, ensuring efficient data processing and versioning of machine learning models.\nPerformed data analysis and modeling using techniques such as **decision trees**, **clustering**, and **regression**, resulting in impactful insights that guided project direction.\nCollaborated with cross-functional teams to gather requirements and define project goals, promoting effective communication throughout the project lifecycle.\nConducted training sessions and workshops on machine learning best practices, improving team’s proficiency in MLOps strategies.\nUtilized Prometheus and **Grafana** for monitoring application performance, ensuring high reliability and responsiveness of deployed models.\nFostered a collaborative environment, mentoring junior developers and facilitating knowledge sharing to enhance overall team productivity.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Implemented CI/CD pipelines using **Azure** to automate and streamline deployment processes, resulting in a 30% increase in deployment frequency.\nDeveloped MLOps workflows leveraging **Docker** and **Kubernetes** for container orchestration, improving resource utilization by 25%.\nUtilized **Python** for building predictive models with **TensorFlow** and **PyTorch**, enhancing performance and scalability of machine learning applications.\nCollaborated on projects involving **Databricks** to manage and analyze large datasets, increasing data processing speed by 40%.\nIntegrated machine learning models with existing systems using **API** protocols for real-time data predictions, improving decision-making efficiency.\nParticipated in daily standups and code reviews, adhering to project objectives and fostering a culture of continuous improvement.\nPrepared comprehensive documentation for MLOps processes, facilitating knowledge transfer and onboarding of new team members.\nConducted presentations on generative AI techniques and LLM methodologies to enhance team understanding of evolving technologies.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tPython, JavaScript, TypeScript, C#, Solidity\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, .NET\n\n**Frontend Frameworks**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\tAWS, Azure, GCP\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tDocker, Kubernetes, CI/CD, AWS, Azure\n\n**Cloud & Infrastructure**\n\tAWS, Azure, GCP\n\n**Other**\n\tUX/UI Design, Git, GitHub, Microservices, Apache Kafka, RabbitMQ, Redis, TensorFlow, PyTorch, Databricks, MLflow, DVC, Prometheus, Grafana, decision trees, clustering, regression, MLOps, GenerativeAI, LLMs, problem-solving, communication, collaboration",
+  "apply_company": "Edelman"
+}

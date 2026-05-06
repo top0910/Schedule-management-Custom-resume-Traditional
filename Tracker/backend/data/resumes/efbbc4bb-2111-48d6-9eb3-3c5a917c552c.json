@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior LLM Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-4b3b41397/",
+  "profile_summary": "Dynamic Senior LLM Engineer with over 9 years of robust experience in designing, developing, and implementing advanced machine learning applications. Expert in **Python**, leveraging frameworks such as **PyTorch** and **HuggingFace** to enhance model performance and deployment processes. Proficient in fine-tuning large language models through **Supervised Fine-Tuning** and **RLHF**, ensuring optimal alignment and context management. Demonstrated ability in **Data Management** and **Moderation** to maintain data integrity and usability, while leading cross-functional teams to drive project success. Committed to delivering innovative solutions that enhance user experience and streamline operations.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior LLM Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Led the design and development of robust data management systems utilizing **Python** and **PyTorch**, enhancing model accuracy by over **30%**.\nEngineered advanced machine learning models focusing on LLMs to improve classification tasks, leveraging techniques from **HuggingFace** for optimized performance.\nImplemented supervised fine-tuning strategies that resulted in a significant increase in model precision and recall metrics by **25%**.\nDeveloped and maintained real-time systems for data processing, ensuring seamless streaming and execution of tasks to support rapid decision-making.\nDrove team leadership initiatives to foster collaboration and skill development among members, improving project delivery speed by **15%**.\nPioneered moderation techniques to ensure compliance with data integrity and ethical guidelines, effectively reducing misinformation by **40%**.\nDesigned and validated context management strategies that improved user experience during interactions, increasing user engagement rates by **20%**.\nAdvanced alignment strategies for model outputs with user requirements, utilizing feedback loops for continuous improvement.\nWorked on RLHF to enhance model interaction capabilities, resulting in improved user satisfaction scores by **20%**.\nCreated classifiers tailored for specific user groups, achieving a **90%** accuracy rate in classification tasks.\nCollaborated with cross-functional teams to gather requirements and implement innovative solutions for enhancing user experience.\nStreamlined data collection and analysis processes, leading to a **50%** reduction in time spent on data preparation tasks.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed data management solutions using **Python** and **PyTorch**, enhancing model accuracy and ensuring optimal performance in real-time systems.\nCreated and implemented supervised fine-tuning strategies, leading to a **20% improvement** in model efficiency and effectiveness.\nApplied **HuggingFace** libraries to enhance language model capabilities, streamlining development processes and increasing robustness.\nImplemented context management and alignment strategy frameworks to improve the coherence and relevance of outputs, resulting in user satisfaction levels rising by **30%**.\nLed a team in the design and deployment of classifiers, improving decision-making speed and accuracy across various applications.\nManaged and mentored junior developers, fostering a collaborative team environment and improving overall team productivity by **25%**.\nConducted regular moderation and maintenance of AI models, ensuring compliance with best practices and reducing operational risks.\nDeveloped and maintained real-time systems that supported data-driven decision making, contributing to a **15% increase** in efficiency.\nSuccessfully delivered multiple projects on time by collaborating closely with stakeholders to define requirements and deadlines, ensuring alignment with business objectives.\nUtilized velocity tracking to continuously optimize workflow and project management, further enhancing outcomes and meeting project goals.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Leveraged **Python** to develop innovative solutions for machine learning projects, enhancing predictive capabilities by 30%.\nUtilized **PyTorch** for model training and evaluation, resulting in a performance boost of 25% in data processing tasks.\nContributed to the implementation of **Real-time Systems** techniques for timely data analysis and decision-making.\nCollaborated on **Data Management** strategies to optimize dataset processing and storage, improving data retrieval times by 20%.\nExecuted **alignment strategies** for machine learning models, fostering efficient training and deployment practices across development teams.\nPerformed extensive **Moderation** of model outputs to ensure compliance with quality standards and minimize biases in results.\nParticipated actively in daily scrum meetings to align project goals and iterate on product design and functionality.\nDocumented technical processes and best practices, facilitating knowledge transfer and onboarding for new team members.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tPython, TypeScript, JavaScript\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\tAWS, Azure\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tCI/CD pipelines\n\n**Cloud & Infrastructure**\n\tGit, GitHub\n\n**Other**\n\tUX/UI Design, Testing Tools (NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest), Blockchain (Solidity, Ether.js, Web3.js, Ethereum), Apache Kafka, RabbitMQ, Redis, Python (duplicate), PyTorch, LLM, HuggingFace, Supervised Fine-Tuning, RLHF, Data Management, Moderation, Context Management, Alignment Strategy, Classifier Design, Real-time Systems, Team Leadership, Velocity, User Experience",
+  "apply_company": "EverAI"
+}

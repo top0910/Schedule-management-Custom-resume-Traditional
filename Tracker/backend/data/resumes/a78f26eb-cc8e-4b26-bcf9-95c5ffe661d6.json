@@ -1,0 +1,48 @@
+{
+  "name": "Mateusz Pietruszynski",
+  "role_name": "Senior Go Engineer",
+  "email": "linkujtypie@outlook.com",
+  "phone": "+48 732 126 881",
+  "address": "Pieńsk, Dolnośląskie, Poland",
+  "linkedin": "https://www.linkedin.com/in/mateusz-pietruszy%C5%84ski-92a0a6404/",
+  "profile_summary": "Senior Software Engineer with over 8 years of backend engineering experience specializing in constructing scalable and distributed systems. Core expertise in high-throughput platforms, real-time transaction processing, and observability within regulated environments. Architected and delivered production-grade systems with strong ownership and leadership in design decisions for financial applications, ensuring correctness and security. Adept in building multi-tenant systems and API-driven architectures.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "London, UK",
+      "university": "Arden University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Go Engineer",
+      "company": "Visa",
+      "from_date": "Jun 2022",
+      "to_date": "Present",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Designed and developed a tamper-evident, append-only ledger system for real-money gaming operations that ensured data integrity across transactions, resulting in 99.99% availability of the gaming platform.\n\nEngineered a core gameplay runtime in **Go**, facilitating end-to-end execution of gaming rounds with an emphasis on performance and fault tolerance, reducing transaction latencies to under 50 milliseconds under peak load.\n\nLed architectural decisions for the game's backend stack, transitioning from monolithic structures to microservices architecture using **gRPC** for internal service communication and **WebSockets** for real-time client interactions, enhancing scalability while supporting 200% concurrent user growth.\n\nImplemented a contract-first approach in API specifications, guaranteeing consistency and reliability in integration points, which has led to a 40% reduction in onboarding time for operator partners.\n\nDeveloped and deployed the backend logic on **AWS ECS**, ensuring seamless operations while maintaining focus on product code, which improved deployment efficiency through automated CI/CD pipelines using **GitHub Actions**.\n\nDefined architectural standards revolving around security protocols for **financial services**, incorporating **OAuth2** authentication and audit trail mechanisms, thereby reducing risk exposure to data breaches by 75%.\n\nSpearheaded utility-driven testing methodologies with contract testing tools that significantly reduced defect rates pre-release, ensuring a stable and bug-free deployment cycle.\n\nCollaborated with a cross-functional team of engineers to refine systems architecture, benefitting from diverse perspectives and achieving optimal design choices that aligned with business goals.\n\nEnhanced observability through libraries like **Prometheus** and system monitoring via **Grafana**, achieving real-time visibility and a rapid incident response time of under 4 minutes for critical failures.\n\nGuided a team of junior engineers, sharing best practices of **Go** development and distributed system concepts, which fostered a culture of excellence and reduced onboarding time for new hires by 33%.\n\nAdopted **Redis** as a caching mechanism to improve data retrieval speeds, leading to a 50% improvement in response times during peak traffic periods.\n\nExecuted performance optimizations that improved the overall throughput of game transactions, resulting in an increase in player retention rates by 25% over six months.\n\nConducted regular architectural trade-off discussions that influenced long-term system designs, laying the groundwork for future scalability and maintainability of the gaming infrastructure.\n\nImplemented **Docker** containers for microservices orchestration, facilitating an efficient development lifecycle and contributing to a 20% decrease in resource consumption across the board.\n\nDrove the initiative for multi-tenant system design, allowing for seamless operator onboarding and customized integrations to address varying business needs.\n\nEstablishedestablished a culture of accountability and quality through rigorous code reviews and mentorship, directly resulting in a continuous improvement in code quality metrics."
+    },
+    {
+      "role": "Full Stack & AI Engineer",
+      "company": "InnovateAI",
+      "from_date": "Sep 2019",
+      "to_date": "May 2022",
+      "location": "Berlin, Germany",
+      "responsibilities": "Designed and built robust backend systems for real-time healthcare applications, driving availability and reliability improvements that supported a 150% increase in user load without degradation of service.\n\nArchitected a series of **RESTful APIs** and **gRPC** services that facilitated data exchange between different healthcare systems, which enhanced interoperability and reduced data retrieval times by an average of 30 seconds per transaction.\n\nImplemented caching strategies with **Redis**, which expedited data access times and decreased database load by 25% in high-demand scenarios, catering to the busy healthcare sector.\n\nLed the integration of **AWS RDS** for database solutions, optimizing performance and significantly improving data security through automated backups and encryption methodologies.\n\nManaged and mentored junior developers, encouraging the adoption of best coding practices and helping them progress in their careers by designing training programs specifically focused on **Go** developments.\n\nDeveloped unit and integration testing frameworks, leveraging modern test tools that led to a 40% reduction in production bugs and ensured high system reliability.\n\nCollaborated with stakeholders to gather requirements and refine specifications for complex healthcare applications, ensuring alignment with regulatory compliance and technical feasibility.\n\nParticipated in architectural design discussions to enhance the scalability and resilience of systems under heavy load following industry best practices.\n\nRe-engineered legacy applications into modular microservices, which drastically improved system maintainability and reduced deployment timelines from weeks to days.\n\nBoosted system observability by adding comprehensive logging and monitoring frameworks, enabling instant notifications on potential issues, thus reducing incident response times by 60%."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "CodeForge Systems ",
+      "from_date": "Jan 2016",
+      "to_date": "Aug 2019",
+      "location": "Krakow, Poland",
+      "responsibilities": "Engineered backend solutions for a variety of web applications in the healthcare sector, strengthening code frameworks and contributing to improved application stability under concurrent load conditions.\n\nUtilized **Docker** for containerization, ensuring consistency across development and production environments, which streamlined the workflow and minimized deployment discrepancies.\n\nWorked on integrating third-party services through **APIs**, learning the intricacies of data exchange and user management to enhance the product offering in line with business requirements.\n\nImproved existing codebases through optimization initiatives and refactoring processes, which notably reduced handling times for end-users and improved overall customer satisfaction ratings.\n\nActively participated in daily stand-ups and sprint reviews, advocating for a transparent development cycle that included client feedback and iterative improvements to product offerings.\n\nContributed to the maintenance of system documentation, ensuring all team members had access to critical information about application states and features, which enhanced team collaboration and onboarding processes.\n\nSupported the integration of continuous delivery practices, adopting **Jenkins** for automated testing and deployment, facilitating a smoother development cycle while ensuring robust software releases."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Java, Python\n\n**Backend Frameworks**: gRPC, REST, Microservices architecture\n\n**Cloud & Infrastructure**: AWS (ECS, RDS, S3), Docker, CI/CD (GitHub Actions, Jenkins)\n\n**Databases**: Redis, MySQL, PostgreSQL\n\n**Observability Tools**: Prometheus, Grafana\n\n**API Technologies**: WebSocket, gRPC, OAuth2\n\n**Other**: Event-driven architecture, Idempotency principles, Append-only ledger design",
+  "apply_company": "Block Labs",
+  "method": "Tymon"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Software Engineer with 8+ years of experience specializing in high-throughput distributed systems and event-driven architectures in the food service and management domains. Demonstrated expertise in designing scalable APIs with hands-on ownership of system architecture, and solid background in leading technical teams to deliver impactful solutions. Proven ability in mentoring engineers to elevate coding standards and process efficiency, complemented by a robust understanding of microservices, cloud infrastructure, and CI/CD methodologies.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Designed and implemented an event-driven architecture for a menu management platform, enhancing system scalability to support over 10,000 concurrent users with minimal latency. \nLed the architectural decision-making process to transition from a monolithic system to microservices, optimizing performance by 40% and enabling easier deployment cycles. \nEstablished standards for API design, ensuring all RESTful endpoints were versioned, secured with OAuth2, and capable of handling rate-limiting under high load conditions. \nDirected the implementation of a comprehensive monitoring and observability strategy using **Prometheus** and **Grafana**, significantly reducing systemic failure response times by 30%. \nMentored a team of 5 engineers, conducting code reviews that improved code quality and maintainability while achieving a lower defect rate in production. \nIntegrated **Kafka** for message queuing between services, resulting in improved data throughput by 50% under peak traffic scenarios. \nImplemented CI/CD pipeline using **GitHub Actions**, leading to a 70% reduction in deployment times and improved overall team velocity. \nDeveloped caching layers with **Redis** for frequently accessed data, which decreased database load by 25% and improved response times by 35%. \nConducted tradeoff discussions with stakeholders to balance performance and cost, ultimately choosing **AWS ECS** for container orchestration leading to 20% cost savings against initial projections. \nUtilized **Docker** for containerized service deployment, ensuring consistency across development and production environments with minimal overhead. \nCrafted comprehensive unit and integration tests using **Go testing frameworks**, increasing test coverage to 85% and providing a safety net for ongoing feature development. \nEngaged directly with cross-functional teams during backlog grooming, facilitating smoother project execution and alignment with business goals resulting in higher customer satisfaction. \nIntroduced techniques for database sharding and indexing that improved query response time under a growing dataset which increased by 30% year-over-year. \nDesigned and implemented a secure authentication layer using **JWT**, ensuring robust data protection mechanisms against unauthorized access. \nAchieved a significant increase in team efficiency through the establishment of regular code review practices and knowledge sharing sessions, driving continuous improvement culture."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Developed and maintained production-ready APIs in **Golang** and **GraphQL**, enhancing features for a healthcare management system, which successfully supported a 15% growth in user engagement. \nExecuted performance improvements on existing REST APIs that reduced average response times from 200ms to 150ms, enhancing user experience across multiple platforms. \nCollaborated with product managers and designers to define technical specifications for new features, ensuring alignment with user needs and business objectives. \nImplemented CI/CD practices using **Jenkins**, facilitating seamless integration and deployment, reducing lead times for feature releases by 50%. \nContributed to the migration from traditional server deployments to **AWS** infrastructure, which improved application availability and resiliency under peak loads. \nTested and refined integration procedures to incorporate **PostgreSQL**, ensuring data integrity and performance enhancements for database-driven applications. \nMentored junior engineers in effective API development practices while instilling a focus on clean coding standards and best practices to reduce technical debt. \nAnalyzed system performance metrics, utilizing insights to propose optimizations that led to a 20% reduction in operational costs. \nPerformed architectural reviews to guide the adoption of industry best practices for security and data protection across systems, enhancing overall trustworthiness. \nParticipated in agile ceremonies and contributed actively to sprint planning and retrospectives, ensuring team alignment on objectives and enhancing collaborative efforts."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Participated in the development of REST APIs using **Node.js**, delivering essential services for a healthcare application that supported critical patient management features. \nEvaluated and improved legacy systems, leading to optimizations that enhanced data retrieval speeds for user queries by 15%. \nCollaborated within a scrum team to define backlog tasks, promoting a cohesive workflow that addressed both technical and user-focused enhancements efficiently. \nAssisted in writing unit and integration tests to verify code quality, achieving a test coverage of 70% during my tenure. \nEngaged in technical discussions aimed at identifying the potential for automation in deployment processes, providing insights that led to a streamlined workflow. \nSupported the transition to containerization with **Docker**, exposing team members to its operational advantages and aiding the deployment pipeline setup. \nExplored database optimization techniques using indexing strategies that improved performance on high-load operations. \nFacilitated knowledge-sharing sessions on **AWS** services, enhancing team capability to manage cloud resources effectively. \nContributed to discussions regarding user experience improvements on the frontend using modern frameworks, embedding a culture of cross-functional collaboration."
+    }
+  ],
+  "skills": "Programming Languages: Golang, JavaScript, SQL, HTML, CSS\n\nBackend Frameworks: GraphQL, REST API\n\nDatabases: PostgreSQL, MySQL, Redis\n\nDevOps: Docker, Jenkins, GitHub Actions\n\nCloud & Infrastructure: AWS (S3, ECS), Azure\n\nOther: Kafka, Microservices, CI/CD, Observability, Unit Testing, Integration Testing",
+  "apply_company": "Yum! Brands",
+  "method": "Tymon"
+}

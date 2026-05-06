@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Software Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Lead Software Engineer with 8+ years of experience specializing in building and operating distributed systems. Extensive expertise in designing content ingestion pipelines and data transformation workflows that scale effectively to meet business demands. Proven track record of technical ownership in architecture decisions, leading teams in the development of high-throughput applications within the SaaS domain.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2018",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and built an event-driven content ingestion pipeline utilizing **Kafka** to transform unstructured data into structured formats efficiently, processing over 500 terabytes daily and improving data availability by 40%. \nLed discussions on system architecture to transition legacy systems into microservices while implementing **Docker** and **Kubernetes**, ensuring horizontal scalability and reducing downtime during deployments. \nMentored a team of 8 engineers, conducting code reviews and fostering knowledge sharing to enhance team expertise, resulting in a 30% increase in code quality as measured by defect rates. \nImplemented monitoring and observability tools using **Prometheus** and **Grafana**, providing real-time insights and reducing incident resolution time by 50%. \nOptimized data retrieval processes with **Elasticsearch**, resulting in reduced query latency from 120ms to under 45ms, directly enhancing end-user experience in data querying tasks. \nDrove security improvements by establishing an OAuth2 layer for API access, minimizing unauthorized access vulnerabilities and achieving compliance with industry standards. \nCollaborated with cross-functional teams to integrate a new **Django** based service, resulting in a 20% increase in the efficiency of data processing workflows through improved structured data pipelines. \nExecuted load testing scenarios using **Apache JMeter** to ensure system resilience under high traffic, successfully handling concurrent requests with a peak throughput increase of 150%. \nDeveloped a CI/CD workflow using **GitHub Actions**, which automated deployment processes and reduced release lead time from 3 days to 12 hours. \nUtilized IaC principles with **Terraform** to ensure consistent deployment of infrastructure, leading to a reduction in configuration disparities and faster environment provisioning. \nCreated and maintained comprehensive unit and integration testing strategies, increasing test coverage to 85%, which improved confidence in system stability and performance post-release. \nArticulated architectural trade-offs in weekly team stand-ups, ensuring collective alignment and maintaining project roadmaps, which resulted in delivering features on schedule with an adherence rate of 95%. \nReduced operational costs by optimizing cloud resource utilization within **AWS**, achieving a monthly savings of up to $10,000 while maintaining system responsiveness. \nDesigned an API Gateway that effectively managed rate limiting and fallbacks using event-driven strategies, enhancing system robustness and user trust in the application. \nImplemented transactional patterns, achieving eventual consistency across microservices for essential operations, minimizing data conflicts and ensuring reliability in critical business functions."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Developed core services for a healthcare SaaS application utilizing **Python** and **Flask**, successfully supporting over 10,000 daily active users and ensuring system reliability through robust API endpoints. \nLed the team's agile practices, facilitating daily stand-ups and sprint retrospectives that boosted team performance metrics by 25%, thereby enhancing project completion rates. \nCollaborated closely with data scientists to create data ingestion workflows utilizing **RabbitMQ**, which streamlined the processing of patient data from various sources, improving data integration time by 35%. \nEnhanced database performance through indexing and query optimization strategies in **Postgres**, resulting in a 15% reduction in data retrieval times during peak hours. \nIntegrated background job processing for managing scheduled data ingestion tasks, which increased system throughput and resilience, allowing 99.9% uptime across the microservices ecosystem. \nConducted regular code reviews and knowledge-sharing sessions, contributing to an upskilling process that enhanced team coding standards and reduced technical debt in legacy areas. \nImplemented API security best practices, including API versioning and rate limiting, which fortified system vulnerabilities against potential misuse. \nPromoted a culture of clean coding by initiating a fabric to introduce code quality metrics, leading to a 20% reduction in the technical debt reported quarterly. \nCollaborated with UX designers to optimize user interfaces for data visualization tools, which increased user engagement metrics by fostering a 45% increase in user satisfaction scores. \nDrove initiatives for continuous deployment by implementing strategies that reduced deployment failures through systematic integration tests."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of an online healthcare platform using **Django**, playing a pivotal role in system architecture discussions focused on API-driven development patterns that ensured smooth data transitions across interfaces. \nOptimized performance of existing databases by implementing caching mechanisms with **Redis**, which improved application response times by 30% under concurrent user scenarios. \nDesigned unit and integration tests that increased overall code coverage to 75%, ensuring fewer bugs were released into production and improving overall software reliability. \nEngaged in pair programming sessions that fostered collaborative learning amongst junior developers, leading to the intro of improved coding practices with a note-worthy reduction in onboarding times. \nAssisted in migrating monolithic applications to microservice architectures, providing strategic insights that guided project timelines and resource allocation. \nAided in building RESTful APIs that adhered to MVC principles, allowing for scalable integrations with external services and enhancing overall application modularity."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, JavaScript \n**Backend Frameworks**: Django, Flask \n**Data Streaming Technologies**: Kafka, RabbitMQ \n**Microservices**: gRPC, Protobuf \n**Databases**: MySQL, PostgreSQL, Elasticsearch \n**Cloud & Infrastructure**: AWS (EC2, S3), Docker, Kubernetes, Terraform \n**DevOps**: GitHub Actions, CI/CD, Prometheus, Grafana \n**Other**: API Gateway, Data Transformation, Obseravility, Testing Strategies",
+  "apply_company": "Muck Rack",
+  "method": "Tymon"
+}

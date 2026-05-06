@@ -1,0 +1,48 @@
+{
+  "name": "WenShuo Huang",
+  "role_name": "Senior Pipeline Engineer",
+  "email": "wenshuohuang05@gmail.com",
+  "phone": "+18183907559",
+  "address": "San Francisco, CA, United States",
+  "linkedin": "https://www.linkedin.com/in/wenshuohuang/",
+  "profile_summary": "Experienced Senior Software Engineer with over 8 years in developing and automating data processing pipelines for distributed systems. Led the architectural transformation of high-throughput ingestion systems, focusing on resilience and reliability. Specialized in designing modern ETL architectures and system integrations, driving measurable improvements in scale and performance across diverse data formats.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2012",
+      "location": "US",
+      "university": "University of California, Berkeley"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Pipeline Engineer",
+      "company": "Google",
+      "from_date": "May 2022",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented an ingestion architecture capable of processing over 5 million documents daily with minimal latency, utilizing a multi-stage pipeline that handles complex document structures efficiently.\n\nLed architectural discussions on system scalability, resulting in a 40% reduction in processing time through improved load balancing and state management strategies across ingestion stages.\n\nDrove the transition from a monolithic ETL system to a modular, observability-driven architecture, enhancing the ability to monitor and alert on system performance and errors effectively.\n\nEngineered document processing features that included PDF parsing, metadata enrichment, and embedding generation, increasing throughput by 70% and reducing failure rates to below 1% through effective error handling and retry mechanisms.\n\nCollaborated closely with cross-functional teams to ensure seamless data flow from upstream connectors to downstream retrieval systems, facilitating smoother integrations and enhanced efficiency.\n\nDefined and implemented testing strategies for pipeline code, achieving a 30% reduction in production bugs by fostering a culture of code quality and continuous integration practices.\n\nMentored junior engineers on best practices for document processing and system design, ensuring adherence to architectural standards and fostering skill development within the team.\n\nDeveloped workflows using orchestration tools like Temporal and Airflow, enabling robust management of complex document processing and enhancing the system's reliability.\n\nIntegrated message brokers such as Kafka into the pipeline architecture, enabling real-time data processing capabilities and increased system responsiveness under load.\n\nUtilized containers (Docker) and orchestration (Kubernetes) effectively to ensure seamless deployment and scaling of microservices within the ingestion system architecture.\n\nEstablished performance metrics and KPIs for ongoing assessments, maintaining a focus on optimizing throughput and resource utilization.\n\nArchitected solutions that adhere to distributed systems patterns such as idempotency and backpressure handling, allowing for reliable processing of diverse data types.\n\nImplemented security layers safeguarding sensitive data during the processing pipeline, reducing risk exposure by encrypting data at rest and in transit.\n\nOptimized the CI/CD pipeline with tools such as Github Actions, facilitating rapid deployments and streamlined development workflows while minimizing downtime.\n\nDocumented architecture designs and system processes to promote clarity and maintainability for future team members, ensuring long-term sustainability of system operations."
+    },
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "BrightBytes",
+      "from_date": "Jul 2019",
+      "to_date": "May 2022",
+      "location": "US",
+      "responsibilities": "Developed efficient data ingestion pipelines capable of handling structured and semi-structured data across various formats including CSV, JSON, and XML, positively impacting throughput metrics by 60%.\n\nImplemented unit and integration testing strategies that successfully identified bottlenecks in the ETL processes, resulting in a 25% reduction in processing errors.\n\nIntegrated data validation processes within the ingestion framework, improving data quality and accuracy which significantly enhanced end-user satisfaction with downstream systems.\n\nCollaborated with data engineering teams to facilitate a more fluid data flow, ensuring that upstream changes communicated effectively with downstream consumers, leading to a streamlined data lifecycle management process.\n\nLeveraged cloud services (AWS S3, RDS) to enhance data accessibility and storage resilience, contributing to a 50% increase in retrieval speeds under high data loads.\n\nDesigned and optimized microservices responsible for transformation stages in the data processing pipeline, allowing for scalability and improved development velocity with a focus on modular architecture.\n\nConducted performance benchmarking of the data ingestion system in a cloud environment, identifying pivotal optimizations that resulted in reduced operational costs and enhanced scalability.\n\nPromoted the use of Infrastructure as Code (Terraform) for provisioning cloud resources efficiently, reducing manual deployment efforts and errors by over 70%.\n\nServed as a key contributor in agile teams, participating in regular sprint planning and retrospectives to continuously refine processes and enhance system performance benchmarks."
+    },
+    {
+      "role": "Senior FrontEnd Engineer",
+      "company": "BrightBytes",
+      "from_date": "Sep 2012",
+      "to_date": "Jul 2019",
+      "location": "US",
+      "responsibilities": "Contributed to the development of internal tools for data processing and analysis that increased the speed of data retrieval by 30%, improving response times for client applications.\n\nParticipated in designing API endpoints for external integration, ensuring that data accessed by clients met stringent security and quality standards.\n\nAssisted in database optimizations that improved query response times, directly impacting overall application performance and user experience.\n\nWorked on creating documentation for data processing workflows and system architecture, ensuring knowledge retention and aiding in future system enhancements.\n\nCollaborated with senior engineers on a diverse range of projects, gaining exposure and experience in various aspects of software development and data management."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Go\n\n**Workflow Orchestration**: Temporal, Airflow, Prefect, Step Functions\n\n**Cloud Services**: AWS, Azure, GCP\n\n**Containerization & Orchestration**: Docker, Kubernetes, Helm\n\n**Message Brokers**: Kafka, RabbitMQ, SQS\n\n**CI/CD Tools**: Github Actions, Jenkins\n\n**Infrastructure as Code**: Terraform\n\n**Databases**: RDS, DynamoDB, PostgreSQL\n\n**Observability Tools**: Prometheus, Grafana, ELK Stack\n\n**Data Processing**: ETL systems, Document processing pipelines, Data validation",
+  "apply_company": "Pryon",
+  "method": "Tymon"
+}

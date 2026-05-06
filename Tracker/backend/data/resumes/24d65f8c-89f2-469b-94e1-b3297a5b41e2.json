@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Data Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://linkedin.com/in/rodrigo-santos-545bb8124",
+  "profile_summary": "Senior Data Engineer with over 8 years of experience specializing in designing and building high-throughput data pipeline architectures. Demonstrated expertise in crafting scalable solutions for large-scale event data processing, having optimized systems capable of ingesting billions of events per day. Proven ownership over complex analytics ecosystems involving distributed systems, cloud-native data solutions, and high-performance platforms within the telecom industry. Adept in leveraging modern technologies including **Kafka**, **Spark**, **Iceberg**, and **Kubernetes** to deliver actionable insights and ensure compliance through rigorous data governance.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented a multi-tenant Customer Data Platform architecture to handle billions of telecom events daily, resulting in 98% uptime and faster response times. \nLed the establishment of resilient **Kafka** ingestion pipelines, optimizing latency and scalability through advanced partitioning and retention strategies, allowing the system to process over 5 million messages per second. \nDeveloped idempotent ingestion services to populate **Iceberg** tables, ensuring minimal data duplication and enhanced audit capabilities, which improved data accuracy by 30%. \nDirected the design and optimization of **Iceberg** tables by implementing innovative partitioning and clustering strategies, leading to improved query performance and lower storage costs by 25%. \nEngineered efficient **Spark** processing jobs for cleaning and normalizing vast datasets, which streamlined analytics and reduced processing time for large volumes of event data by over 40%. \nCreated and executed **dbt** models using **Dremio** that improved the analytical capabilities of the platform, providing telecom-specific insights, resulting in a 35% increase in actionable data availability for marketing campaigns. \nArchitected CI/CD pipelines using **GitHub Actions** to automate deployment processes for ingestion services and Spark jobs, leading to a 50% reduction in deployment errors and rollback times. \nImplemented observable metrics for **Kafka** and **Spark** workloads, providing real-time insights into ingestion lag and job health, which enabled proactive data governance and delayed failure detection. \nCollaborated closely with product teams to translate complex telecom requirements into scalable data models, thus enhancing cross-functional agility and project turnaround by 20%. \nMentored junior engineers in best practices for pipeline building and Spark processing, strengthening team capabilities and boosting overall project performance. \nConducted thorough reviews and audits of data flows for PII handling, ensuring compliance with encryption standards and reducing risk exposure in sensitive data processing. \nFacilitated ongoing performance tuning for **Dremio** queries, achieving improved query execution times by 40% through effective use of reflections and metadata management. \nOptimized system resources across Kubernetes clusters, enhancing performance by 25% while reducing operational costs through effective resource allocation and scaling strategies. \nLed architectural tradeoff discussions regarding data store selections and processing strategies, aligning technical decisions with business objectives of scaling and performance enhancement."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Enhanced data processing capabilities by modernizing ETL workflows with **Spark**, resulting in streamlined data transformations and 30% cost savings on cloud resources. \nDeveloped integration solutions for **Kafka** messaging systems, ensuring reliable data flow between multiple applications, and achieving 99% delivery guarantees across platforms. \nImplemented a data validation framework leveraging **Python** that minimized data errors during ingestion, significantly improving data quality for analytics teams. \nConstructed automated reporting dashboards to monitor ingestion health, allowing operations teams to spot and troubleshoot data pipeline issues swiftly, cutting downtime by 20%. \nDrove the execution of data quality checks and governance mechanisms, maintaining compliance with industry standards, and safeguarding sensitive information across deployments. \nPlayed a key role in optimizing deployment processes for data pipelines in multi-environment setups, improving efficiency and ensuring consistent application behavior in development, testing, and production workflows. \nSupported cross-functional teams by delivering clean and enriched datasets from various sources, optimizing decision-making processes and enhancing data usage for insights generation. \nEstablished foundational **SQL** models for telecom analytics, emphasizing customer engagement metrics to support marketing initiatives that resulted in higher user retention rates. \nMentored peers on **best practices for pipeline construction** and **data engineering principles**, leading initiatives that fostered knowledge sharing and a culture of excellence."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of a data processing framework to aggregate and analyze user interaction data across the healthcare domain, resulting in actionable insights for marketing strategies. \nParticipated in the execution of data migration projects, ensuring secure transfer of sensitive healthcare information while maintaining data integrity and compliance with industry regulations. \nAssisted in the design and optimization of database schemas used for data storage, significantly improving retrieval speeds for large-scale data queries. \nEngaged in troubleshooting pipeline failures and performance bottlenecks, achieving a 25% reduction in downtime for critical data services. \nCollaborated with product and data teams to define analytics requirements and deliver high-quality datasets for machine learning applications, enhancing predictive capabilities. \nEnhanced testing strategies for data quality assurance, improving overall trust in data outputs and compliance adherence across platforms. \nParticipated in agile workflows, contributing to sprint planning and retrospectives to continually improve team processes and output quality. \nAssisted in review meetings to evaluate scalability and efficiency in data processing frameworks, providing insights that supported cost-effective solutions."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, SQL\n\n**Data Processing Technologies**: Kafka, Spark, Dremio, dbt, Iceberg\n\n**Cloud & Infrastructure**: Kubernetes, GitHub Actions, Helm, CI/CD\n\n**Data Governance & Security**: PII Handling, Encryption, Compliance Standards\n\n**Databases**: Iceberg Tables\n\n**Other**: Distributed Systems, Multi-MNO Environments, Event-Driven Architecture",
+  "apply_company": "VOX SOLUTIONS",
+  "method": "Tymon"
+}

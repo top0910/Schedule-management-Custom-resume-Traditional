@@ -1,0 +1,48 @@
+{
+  "name": "Oskar Pilarski",
+  "role_name": "Senior Full Stack Engineer",
+  "email": "patrykjokel1@outlook.com",
+  "phone": "+48 787 958 032",
+  "address": "Lublin, PL",
+  "linkedin": "https://www.linkedin.com/in/oskar-b%C5%82a%C5%BCej-pilarski-321107407/",
+  "profile_summary": "Senior Full Stack Engineer with 8+ years of experience specializing in distributed and high-throughput systems. Proven expertise in backend development, system design ownership, and leading engineering efforts that enhance business capabilities. Led architecture decisions that resulted in scalable implementations while ensuring high reliability in the job market domain.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2016",
+      "to_year": "2019",
+      "location": "UK",
+      "university": "The University of Manchester"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "EPAM Systems",
+      "from_date": "2023",
+      "to_date": "Present",
+      "location": "Remote (Lublin, Poland)",
+      "responsibilities": "Designed and implemented a high-availability backend architecture supporting the ingestion of job data from over 50 external sources, resulting in a 30% increase in available job listings after optimizing the microservices that processed these feeds.\nDeveloped scalable REST APIs using **Spring Boot** that facilitated access to job data, improvement in data retrieval speed by 40% under peak loads while maintaining a solid security model secured with **OAuth2**.\nLed architectural discussions that influenced the migration to an event-driven architecture using **Apache Kafka**, reducing latency across multiple microservices by 25%, enhancing user experience in the employer jobs platform.\nBuilt a real-time job synchronization module integrated with third-party APIs, ensuring job data was consistently updated, achieving a synchronization rate increase from 5 minutes to real-time.\nImplemented system monitoring and observability using **Prometheus** and **Grafana**, leading to a 50% reduction in downtime incidents through proactive detection of system anomalies.\nMentored a team of 8 engineers on architectural best practices and scaling strategies, including horizontal scaling to efficiently handle 200,000 concurrent requests during peak traffic.\nEnhanced database performance by conducting sharding on **MySQL** and indexing strategies, which reduced query times by 60% under load conditions.\nIntroduced a message queuing mechanism using **RabbitMQ** that ensured reliable communication between microservices, reducing the error rate to less than 1% during data processing operations.\nContributed to the design of an internal tool for AI-driven job extraction, incorporating automation workflows that increased job ingestion accuracy by 20%.\nArchitected caching strategies using **Redis** for frequently accessed data, improving performance of end-user applications by 35%, while optimizing API response times.\nOrchestrated CI/CD pipelines utilizing **Jenkins** to automate deployments across numerous environments, significantly decreasing deployment times from hours to minutes.\nConducted in-depth security assessments and implemented stringent access controls across different system layers, reducing potential vulnerabilities by 40%.\nLeveraged **Docker** for containerizing applications which improved resource utilization and simplified deployment processes among teams.\nUtilized agile methodologies to manage project timelines and deliverables, fostering cross-functional collaboration that successfully delivered the roadmap outcomes within targeted timeframes."
+    },
+    {
+      "role": "Software Engineer ",
+      "company": "Ailleron",
+      "from_date": "2021",
+      "to_date": "2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Developed backend services with **Spring Boot** for a healthcare client focused on improving patient data access, leading to a 20% enhancement in data retrieval efficiency.\nDesigned and implemented RESTful APIs that supported data interactions, facilitating seamless access to patient management tools, which was essential for the healthcare domain.\nParticipated in system design discussions that helped define the architecture for scalable microservices ensuring robust data security compliant with healthcare regulations.\nIntegrated caching solutions using **Memcached** which reduced database load by 30% and accelerated response times for frequently accessed patient information. \nBuilt data ingestion pipelines for patient records using **Apache Kafka**, streamlining data processing and achieving near real-time updates within the application system.\nMentored junior engineers by providing them with architectural guidance on implementing scalable backend systems and facilitating code reviews to ensure best practices.\nImplemented unit and integration testing frameworks using **JUnit** and **Mockito**, enhancing the code quality and reducing the bug rate by 15% in production.\nCollaborated with frontend teams to maintain existing React components that provided dynamic data visualizations for patients, ensuring a good user experience while understanding client requirements."
+    },
+    {
+      "role": "Junior Software Engineer",
+      "company": "Qumak",
+      "from_date": "2019",
+      "to_date": "2021",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Assisted in maintaining and enhancing the backend systems for a healthcare application by developing microservices using **Java** and **Spring**, ensuring efficient data processing for users.\nContributed to the frontend development using React, improving the UI responsiveness of the platform by adhering to modern JavaScript practices.\nSupported system maintenance efforts by analyzing existing microservices for performance bottlenecks, which assisted in identifying areas for improvement and optimization.\nParticipated in sprint planning and retrospectives, collaborating closely with teams to prioritize features and address technical debt effectively."
+    }
+  ],
+  "skills": "**Programming Languages**: Java, JavaScript, TypeScript\n\n**Backend Frameworks**: Spring Boot\n\n**Frontend Frameworks**: React\n\n**API Technologies**: REST, gRPC\n\n**Databases**: MySQL, MongoDB\n\n**Cloud & Infrastructure**: AWS (EC2, S3)\n\n**DevOps**: Docker, Jenkins\n\n**Caching**: Redis, Memcached\n\n**Messaging Systems**: Apache Kafka, RabbitMQ\n\n**Other**: CI/CD, Monitoring & Observability (Prometheus, Grafana), Agile methodology",
+  "apply_company": "Svitla Systems Inc.",
+  "method": "Tymon"
+}

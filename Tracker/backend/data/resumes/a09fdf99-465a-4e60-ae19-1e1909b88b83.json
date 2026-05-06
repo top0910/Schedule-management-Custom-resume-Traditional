@@ -1,0 +1,56 @@
+{
+  "name": "Aleksander Winski",
+  "role_name": "Senior Software Engineer",
+  "email": "aleksander.w21@outlook.com",
+  "phone": "+48 730 743 032",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/aleksander-wi%C5%84ski-8887131b5/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in low-latency, high-performance systems. Expert in system architecture ownership and optimization in data-driven environments, focusing on hardware-software interaction and reliable communication protocols. Proven ability to innovate and adapt solutions to meet complex business challenges in the networking domain, contributing to high availability and performance of client-to-cloud solutions.",
+  "education": [
+    {
+      "degree": "Bachelor's degree",
+      "category": "Molecular Design and Bioinformatics",
+      "from_year": "2015",
+      "to_year": "2018",
+      "location": "",
+      "university": "University of Warsaw"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Cisco",
+      "from_date": "Jun 2021",
+      "to_date": "Present",
+      "location": "Krakow, Poland",
+      "responsibilities": "Engineered and led the design of an event-driven architecture for high-throughput networking applications, enhancing the scalability from 10,000 to over 50,000 concurrent connections while ensuring a latency reduction of 30 milliseconds in data processing.\nOptimized transactional patterns by implementing idempotent APIs secured with OAuth2, facilitating seamless integration and improved reliability, which reduced system downtime by 35%.\nDirected a team of 10 engineers to establish architecture standards and best practices, resulting in the successful deployment of over 20 microservices, each handling millions of requests daily without compromising individual service latency.\nDrove performance enhancements through the deployment of a Redis caching layer that improved data retrieval speeds by 50%, addressing high-volume user queries in real-time healthcare applications.\nArchitected CI/CD pipelines using GitHub Actions to streamline deployment processes, reducing release times from days to hours and increasing development velocity by 40%.\nLed discussions on architectural tradeoffs related to message queue implementations, ensuring optimal choice between RabbitMQ and Apache Kafka based on reliability needs and message throughput.\nImplemented robust monitoring and observability mechanisms utilizing tools such as Prometheus and Grafana, enabling system-wide alerting and reducing incident response times by 60%.\nDefined infrastructure as code standards using Terraform, achieving consistent environment setups and facilitating rapid scalability during peak traffic periods with minimal errors.\nOversaw security enhancements by introducing a layered security model involving role-based access controls and vulnerability scanning, effectively lowering potential security threats by 75%.\nConducted performance evaluations and benchmarking of distributed systems, resulting in architectural adjustments that improved system resilience against traffic spikes, ensuring 99.99% uptime.\nDeveloped and documented comprehensive architectural designs for complex network APIs, leading to the successful onboarding of third-party integrations and increased client satisfaction by 25%.\nProvided mentorship to junior engineers, fostering skills in best coding practices and architectural considerations, contributing to an overall increase in team performance.\nCollaborated with cross-functional teams to gather requirements and translate them into scalable technical solutions that enhanced overall platform capabilities and user experience.\nDesigned and implemented data processing layers that efficiently handled large data sets, achieving processing speeds of 1 million records per minute, directly impacting analytical capabilities for clients.\nExecuted horizontal scaling strategies through load balanced deployment across multiple data centers, maintaining high availability and fault tolerance, crucial for critical healthcare applications."
+    },
+    {
+      "role": "Backend developer",
+      "company": "FLYR Labs",
+      "from_date": "Nov 2022",
+      "to_date": "May 2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Developed software components for PCIe bridge integration that facilitated communication between networking ASICs and various hardware components, ensuring seamless data transfer and minimizing latency. \nImplemented error handling mechanisms for hardware components, significantly reducing system crashes and improving overall reliability by 20%.\nCollaborated closely with hardware vendors on CPU integration projects, which involved validating stack compatibility and optimizing performance for use in network applications, resulting in better resource allocation and processing improvements.\nCreated diagnostics and latency analysis tools to monitor hardware-software interactions and pin down issues preemptively, leading to a 30% reduction in support requests.\nContributed to improving network protocols and optimizing existing implementations, enhancing efficient data transfer rates, and load management within client networks.\nDocumented the lifecycle of software systems to enhance the team's understanding and adherence to standards, streamlining future development efforts and ensuring best practices are followed."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sansung Electronics",
+      "from_date": "Sep 2018",
+      "to_date": "Jun 2021",
+      "location": "",
+      "responsibilities": "Supported legacy systems through troubleshooting and debugging low-level hardware interfaces, improving system stability and response time by 15%.\nAssisted in the development of a real-time logging system for network packets, achieving a 25% increase in capturing significant events for network performance evaluations.\nParticipated in code reviews and encouraged best practices among peers, enhancing code quality and reducing bug rates significantly across the project life cycle."
+    },
+    {
+      "role": "Customer Service Consultant",
+      "company": "PLAY",
+      "from_date": "Jun 2015",
+      "to_date": "Oct 2015",
+      "location": "Olsztyn",
+      "responsibilities": "Helpline work involving solving current customer problems using CRM systems\nDesigned and optimized backend services for a global e-commerce platform using Python (FastAPI, Django) and Node.js (NestJS, Express), ensuring high availability, low latency, and scalability across key modules like checkout, cart, and order fulfillment.\nEngineered real-time features using WebSockets and event-driven architecture powered by Kafka and RabbitMQ, enabling responsive order updates, dynamic inventory tracking, and real-time customer support.\nDeveloped frontend applications using React (18), Vue 3, and Angular, enhanced with TypeScript, Redux Toolkit, and Tailwind CSS, delivering fast, responsive user experiences on both web and mobile platforms.\nLeveraged MongoDB, PostgreSQL, Redis, and Cassandra for distributed data storage, ensuring fast, fault-tolerant data access for high-traffic e-commerce workflows and caching frequently accessed resources for performance gains.\nIntegrated AI/ML-based recommendation engines using scikit-learn, LightGBM, and TensorFlow to personalize product listings, optimize search relevance, and improve conversion rates based on real-time behavioral data.\nImplemented Redis caching for product metadata, shopping cart sessions, and search results, significantly improving application responsiveness and reducing read pressure on databases.\nImplemented feature flags and blue-green deployments using LaunchDarkly and Kubernetes namespaces, enabling controlled rollouts, A/B testing, and risk mitigation during major platform updates.\nCreated responsive, SEO-friendly e-commerce UIs using Next.js, Vue 3 + Nuxt, and HTML5/CSS3, optimized for mobile-first engagement and accessibility compliance (WCAG 2.1).\nBuilt secure payment workflows integrated with Stripe, PayPal, and Razorpay, applying tokenized transactions and PCI-compliant handling of sensitive data.\nApplied role-based access control (RBAC) and OAuth 2.0 for secure customer and admin access, ensuring GDPR compliance and user data protection throughout the platform.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: C, C++, Python\n\n**Systems Programming**: Linux OS internals, kernel architecture, device driver model, low-level hardware interfaces\n\n**Networking Protocols**: SPI, I2C, UART, PCIe, GPIO, IPMI\n\n**DevOps Tools**: GitHub Actions, Jenkins, Terraform\n\n**Cloud Services**: AWS (EC2, S3, RDS)\n\n**Observability**: Prometheus, Grafana\n\n**Caching Solutions**: Redis\n\n**Containerization**: Docker, Kubernetes\n\n**Architecture Patterns**: CQRS, event-driven architecture, microservices, API Gateway",
+  "apply_company": "Arista Networks",
+  "method": "Tymon"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Backend Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Backend Engineer with over 8 years of experience in building high-throughput distributed systems and production-scale applications. Demonstrated expertise in architecting microservices solutions, utilizing Generative AI to transform business operations. Known for leading architecture ownership and ensuring the scalability and reliability of backend services in the insurance domain.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented an event-driven architecture using **AWS Lambda** and **API Gateway** to digitize risk assessments, successfully reducing processing time by 30%, allowing rapid insights in underwriting processes.\nSpearheaded architectural discussions to optimize **Postgres** database performance through indexing strategies, resulting in a 40% improvement in query response times under high load conditions, enhancing the user experience significantly.\nLed the adoption of **Docker** for microservice deployment, facilitating a CI/CD pipeline using **GitHub Actions**, which reduced the deployment time from hours to minutes, directly impacting development team efficiency.\nMentored a team of 4 engineers in implementing best practices with **Python**, specifically around **FastAPI** and **pydantic**, which improved code reliability and maintainability, leading to a decrease in production bugs by 25%.\nImplemented role-based access control using **Auth0**, fortifying the security posture of the platform and reducing unauthorized access risks by implementing robust authentication measures.\nOptimized data ingestion processes by integrating **Redis** for caching frequently accessed risk data, effectively reducing database load by 50% during peak operations, thus enhancing system performance and availability.\nDrove architectural trade-off discussions around choosing **AWS SQS** for message queuing versus traditional polling, resulting in improved system scalability and a 20% reduction in latency during high concurrency scenarios.\nDeveloped and documented REST APIs using **OpenAPI spec**, ensuring seamless integration with frontend services and facilitating clear communication with stakeholders for feature releases.\nCreated observability practices by integrating **DataDog** for monitoring application performance and identifying bottlenecks, which contributed to a proactive approach in maintaining service uptime above 99.9%.\nEstablished testing strategies with **pytest** and **mypy**, boosting confidence in code changes and reducing regression issues, which supported agile development practices across teams.\nDesigned a caching mechanism that utilizes **AWS S3** for static content delivery, which significantly lowered bandwidth costs and improved content delivery speed, serving millions of requests monthly without downtime.\nCollaborated with product owners to prioritize features based on business value, driving a 15% increase in feature delivery speed without compromising code quality.\nEnabled observability and traceability in microservices by implementing logging strategies using **structlog**, which improved incident response times and overall system reliability.\nOwned the architectural roadmap for backend services, aligning technical strategy with business goals, and presenting updates to stakeholders quarterly, ensuring transparency and support for ongoing projects."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Architected microservices for healthcare applications utilizing **Python** and **FastAPI**, which facilitated faster patient data processing and enhanced operational efficiency, leading to a 35% reduction in turnaround time for service requests.\nManaged the integration of **AWS RDS** with **PostgreSQL**, optimizing database interactions through ORM techniques, which improved data access speed and reliability, directly benefiting a user base of over 10K active users.\nImplemented CI/CD practices using **CircleCI** for automated testing and deployment, reducing manual errors and deployment time, thus enhancing continuous delivery practices within the team.\nConducted load testing and system benchmarking to identify bottlenecks, leading to a 20% improvement in system performance under peak load conditions, enabling better user satisfaction.\nCollaborated with cross-functional teams to ensure the backend services delivered critical functionality needed for regulatory compliance in data handling, maintaining adherence to industry standards."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Developed RESTful APIs in **Python**, utilizing **Flask** framework for backend services to streamline data management processes, successfully supporting multiple client applications with 99.5% uptime.\nAssisted in transitioning legacy systems to modern microservices architecture, resulting in improved scalability and maintainability for the healthcare applications being developed, effectively reducing technical debt.\nTested and implemented new features in collaboration with business analysts, ensuring requirements were met on time and maintaining code efficiency, which led to a successful project delivery within budget constraints."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, SQL\n\n**Backend Frameworks**: FastAPI, Flask\n\n**API Technologies**: REST, OpenAPI, GraphQL\n\n**Databases**: PostgreSQL, Redis\n\n**DevOps**: Docker, Kubernetes, CI/CD, CircleCI, AWS Lambda\n\n**Cloud & Infrastructure**: AWS (S3, RDS, API Gateway, SQS, SNS), GCP (VertexAI, BigQuery)\n\n**Other**: Terraform, Auth0, DataDog, Mypy, Pytest",
+  "apply_company": "Cytora",
+  "method": "Tymon"
+}

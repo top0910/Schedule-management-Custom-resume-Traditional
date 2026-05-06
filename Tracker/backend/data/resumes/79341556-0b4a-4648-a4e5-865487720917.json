@@ -1,0 +1,48 @@
+{
+  "name": "Robert Karol",
+  "role_name": "Senior LLM Engineer",
+  "email": "robert.ka11@outlook.com",
+  "phone": "+48 735 628 956",
+  "address": "Katowice, Poland",
+  "linkedin": "https://www.linkedin.com/in/robert-karol-1132493ab/",
+  "profile_summary": "Senior software engineer with over 8 years of experience specializing in high-performance systems for Machine Learning environments. Proven ownership of architectural design and optimization for distributed systems, driving efficiency in GPU utilization and throughput in data-intensive applications. Expertise in analyzing and improving performance metrics across varied deployment scales in AI infrastructure and distributed computing.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in The University of Tokyo",
+      "category": "Computer Science",
+      "from_year": "2010",
+      "to_year": "2014",
+      "location": "Japan",
+      "university": "The University of Tokyo"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior LLM Engineer",
+      "company": "Netguru",
+      "from_date": "Oct 2022",
+      "to_date": "Present",
+      "location": "Katowice, Poland",
+      "responsibilities": "Implemented observability for LLM execution paths utilizing **PyTorch**, resulting in a 20% increase in GPU utilization by reducing overhead in kernel launches and communication. \nDesigned a performance monitoring solution that captured token-level model behavior and runtime scheduling decisions, directly influencing lower latency and improved throughput in production workloads. \nLed architectural discussions on optimizing distributed computing strategies, operationalizing insights from profiling tools like **Nsight** and **Torch Profiler** to streamline CUDA kernel execution paths. \nMentored junior engineers on performance tuning techniques, including memory management and efficient scheduling algorithms to optimize resource allocation across a GPU fleet, effectively uplifting team performance. \nCollaborated with cross-functional teams to address inefficiencies, resulting in a substantial 30% increase in pipeline throughput during peak loads. \nExecuted detailed analyses to pinpoint latency issues in token decoding, providing actionable insights that culminated in architectural adjustments leading to a 25% reduction in end-to-end processing time. \nDeveloped a framework for performance validation through continuous integration, ensuring new changes in the architecture did not adversely affect GPU performance metrics. \nEnhanced kernel behavior diagnostics through advanced logging mechanisms, enabling rapid identification of performance bottlenecks with actionable resolutions to boost system responsiveness. \nParticipated in architecting distributed systems with **Kubernetes** to manage workload across thousands of GPUs, leading to streamlined operations and improved fault tolerance. \nFormulated comprehensive performance reports demonstrating identifiable impacts on production clusters, informing strategic decisions on hardware provisioning and system scaling. \nImplemented an efficient load-balancing strategy which dynamically allocated GPU resources based on real-time utilization metrics, effectively lowering operational costs by 15% while maintaining service level agreements. \nDevised and implemented testing strategies for varied scenarios, ensuring robust and resilient deployments while integrating safety nets to preemptively identify performance regressions. \nOptimized API Gateway interactions to maintain idempotency and rate limiting, facilitating smooth API experiences during high-traffic demands in the model inference process. \nResearched and advised on the latest advancements in GPU architectures and distributed computing to maintain competitive technological advantages. \nDrove standardization efforts within the engineering teams to adopt best practices for performance engineering across all platforms utilizing **AWS**, **Google Cloud**, and **Azure**."
+    },
+    {
+      "role": "Full-stack Developer",
+      "company": "Fujitsu",
+      "from_date": "Oct 2018",
+      "to_date": "Sep 2022",
+      "location": "Japan",
+      "responsibilities": "Engineered GPU utilization monitoring systems for production environments, significantly reducing latency by 15% through proactive identification of scheduling inefficiencies. \nParticipated in developing scalable machine learning solutions in a healthcare context, enhancing data processing efficiency while employing **CI/CD** principles to streamline deployments. \nAssisted in redesigning data pipelines to accommodate real-time processing, utilizing tools like **Redis** for caching and improving overall system responsiveness. \nCollaborated closely with data scientists to translate model performance needs into actionable system requirements, achieving a smoother integration of complex models into production systems. \nImplemented systematic testing protocols to benchmark model outputs against performance metrics, ensuring consistency and reliability in outputs while delivering insights into potential performance optimizations. \nLed initiatives to integrate containerization strategies through **Docker** and **Kubernetes**, enhancing resource allocation and scaling capabilities within existing infrastructure frameworks. \nEvaluated current ML processes and adopted best practices from industry standards to foster consistency and high-quality outputs. \nDrove improvements in API design for model serving interfaces, ensuring efficient data handling and error management to boost overall user experience. \nEnhanced team workflows by introducing performance profiling of experimental models to refine and iterate on architectural decisions, bolstering the decision-making process. \nImplemented robust observability tools to enhance the visibility of model performance, aligning system health indicators with business objectives to ensure optimal service delivery."
+    },
+    {
+      "role": "Full-stack Developer",
+      "company": "Unisys",
+      "from_date": "Sep 2014",
+      "to_date": "Aug 2018",
+      "location": "Japan",
+      "responsibilities": "Developed foundational components for machine learning applications in a healthcare setting focusing on data pipeline construction and maintenance to ensure accuracy in model outputs. \nContributed to the design of efficient data retrieval strategies that reduced query latency and improved response times, enhancing user interaction with healthcare applications. \nWorked on optimizing existing machine learning frameworks by integrating modern libraries and tools, fostering seamless transitions from model development to deployment. \nSupported feature enhancements on systems by collating performance metrics and proposing data-driven recommendations to engineering management. \nAssisted in refining CI/CD processes that allowed for faster iteration cycles, contributing to the successful rollout of multiple high-stakes features in a timely manner. \nTested and validated model predictions against real-world data, ensuring alignments with clinical standards without compromising performance. \nParticipated in code reviews to enforce best practices and maintain high-quality standards across the engineering team. \nCollaborated closely with machine learning researchers to understand evolving model needs and translate them into actionable tasks for the development team. \nDocumented technical processes and user cases, supporting knowledge sharing within the team to enhance the onboarding process for new engineers. \nEngaged in cross-team collaboration to address scalability challenges, leading to a restructuring of existing systems to better accommodate increasing data loads and user demands."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, CUDA, C++ \n**Backend Frameworks**: PyTorch, TensorFlow, FastAPI \n**API Technologies**: RESTful APIs, GraphQL \n**DevOps**: Jenkins, GitHub Actions, Docker, Kubernetes \n**Cloud & Infrastructure**: AWS (EC2, ECS, S3), Google Cloud, Azure \n**Databases**: PostgreSQL, MongoDB \n**Other**: Redis, Kafka, Message Queues, CI/CD practices, Observability tooling, Performance profiling tools",
+  "apply_company": "DeepRec.ai",
+  "method": "Tymon"
+}

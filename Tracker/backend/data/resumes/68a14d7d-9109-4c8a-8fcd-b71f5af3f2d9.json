@@ -1,0 +1,58 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Java Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7015b4392/",
+  "profile_summary": "As a Senior Java Engineer with 8 years of experience, I possess deep expertise in **Spring** and **JUnit**, delivering high-performance solutions in complex environments such as healthcare and finance. My robust skill set includes developing scalable **REST APIs** and ensuring effective code versioning using **GIT**, enhancing collaboration and productivity within Agile teams.\nFurther, I have hands-on experience with **SQL** for database management, alongside a strong grounding in **Docker**, **Kubernetes**, and **OpenShift** for containerization and orchestration, ensuring efficient application deployment and management.\nMy proven experience in **microservices** architecture and event-driven systems allows me to create resilient applications, while I maintain rigorous adherence to compliance standards like HIPAA and PCI DSS. I am also adept at team building and fostering collaborative work environments that drive innovation and success.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2017",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2015",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Java Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Developed and maintained robust REST APIs following the **Spring** framework, ensuring high performance and responsiveness across applications.\nImplemented enterprise-level microservices architecture leveraging **Docker**, **Kubernetes**, and **OpenShift**, facilitating seamless deployment and scaling of applications.\nCollaborated with cross-functional teams adhering to **agile** methodologies to enhance project delivery and foster team building across various engineering disciplines.\nOrchestrated automated unit and integration testing using **JUnit**, enhancing code quality and system reliability within the software development lifecycle.\nUtilized **GIT** for version control, ensuring collaborative development and streamlined code integration among team members.\nDesigned SQL-based data interaction layers, optimizing database queries for high-load environments and improving overall system efficiency.\nEngaged in continuous iteration and improvement of application features and functionalities in alignment with end-user needs and business objectives.\nFacilitated application cloud deployments and infrastructure management on major **Kubernetes** platforms, maximizing application availability and fault tolerance.\nConducted code reviews and provided mentorship to junior developers, promoting best practices in coding, testing, and software design.\nDeveloped comprehensive documentation using **Swagger**, enhancing API usability and facilitating integration processes for external developers.\nImplemented observability tools to monitor application performance, enabling proactive issue resolution and maintaining service-level agreements (SLAs).\nContinuously refined the build and deployment pipelines, decreasing release times and increasing the frequency of potential features using CI/CD practices.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Engineered and implemented **Spring**-based microservices architectures to enhance system scalability and maintainability in financial applications, from Oct 2021 to Sep 2023.\nDeveloped automated unit tests using **JUnit** to ensure code quality and reliability for financial transaction systems, achieving over **90%** test coverage.\nManaged source control and collaboration using **GIT**, streamlining team workflows and improving project versioning.\nDesigned and exposed RESTful APIs, adhering to the principles of robust API design to facilitate communication between microservices, utilizing **Swagger** for documentation.\nExecuted database interactions and optimized queries using **SQL** databases, improving data retrieval performance by over **30%**.\nUtilized **Docker** for containerizing microservices, ensuring seamless deployment both locally and in cloud environments.\nOrchestrated and managed containerized applications using **Kubernetes**, enhancing system resilience and scaling capabilities.\nImplemented CI/CD pipelines in **OpenShift**, automating application deployment processes and reducing time-to-production.\nCollaborated within an **agile** framework, participating in sprint planning and retrospectives to drive continuous improvement within development teams.\nFostered a culture of **team building**, enhancing synergy within cross-functional teams, which resulted in improved productivity and project outcomes.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Developed robust backend services using **Spring** and **REST API** for a high-performance e-commerce platform, ensuring scalability and high availability across key functionalities.\nDesigned and implemented unit tests with **JUnit** to enhance code quality and maintainability, achieving a test coverage rate of over **85%**.\nUtilized **GIT** for version control, streamlining collaborative development processes and ensuring smooth deployments.\nCreated microservices architecture to enhance modularity and scalability, facilitating independent deployment and updating of services.\nLeveraged **SQL** databases to manage data persistence and efficiency for high-traffic workflows, implementing optimized queries that improved performance by **30%**.\nIntegrated containerization with **Docker**, enhancing the development and deployment pipeline for maximum efficiency in staging and production environments.\nExecuted CI/CD practices with **Kubernetes** for automated deployments and scaling, resulting in reduced downtime and improved service reliability.\nCollaborated with cross-functional teams in an **agile** environment to drive ongoing improvements, enhance features, and ensure timely delivery of high-quality software solutions.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages:**\n\tPython, JavaScript/TypeScript\n\n **Backend Frameworks:**\n\tFastAPI, Flask, Django, Spring\n\n **Frontend Frameworks:**\n\tReact, Vue, Angular\n\n **API Technologies:**\n\tREST API, Swagger\n\n **Serverless and Cloud Functions:**\n\tAWS (Lambda), Azure (App Services)\n\n **Databases:**\n\tPostgreSQL, MySQL, MongoDB, Redis, SQL\n\n **DevOps:**\n\tDocker, Kubernetes, GitHub Actions, GitLab CI/CD, Helm, Terraform, Ansible\n\n **Cloud & Infrastructure:**\n\tAWS (ECS, RDS, S3), Azure (Blob), OpenShift\n\n **Other:**\n\tMLflow, Airflow, Kubeflow, Keycloak (OIDC, RBAC), JWT, OAuth2, Let’s Encrypt, Nginx, Certbot, microservices, agile, team building",
+  "apply_company": "APM Digital"
+}

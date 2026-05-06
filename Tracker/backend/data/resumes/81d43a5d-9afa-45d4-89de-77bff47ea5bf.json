@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Infrastructure Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Infrastructure Engineer with over 9 years of experience in leveraging **Microsoft365**, **Azure**, and **PowerShell** to design and implement effective IT solutions. Expert in **Intune**, **SharePoint**, and utilizing **Purview**, **EntraID**, and **RBAC** for secure infrastructure management. Proficient in **IaC** practices, utilizing **Terraform** and **Bicep** for streamlined and efficient deployments. Known for strong **troubleshooting** abilities and solid **analytical skills**, ensuring optimized performance and reliability across distributed systems. Versatile in collaborative environments, with a commitment to meticulous **documentation** and attention to detail, successfully leading projects to completion while enhancing development processes.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Infrastructure Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Implemented and optimized **Azure** services including **Microsoft365**, **Intune**, and **SharePoint** for infrastructure management, enhancing operational efficiency by 30%.\nDeveloped and maintained Azure Infrastructure as Code (IaC) using **ARM** and **Bicep** to streamline deployment processes across multiple environments.\nUtilized **PowerShell** scripting for automation of routine tasks, reducing manual effort by 25% and ensuring consistency in configurations.\nExecuted DevOps practices through automated CI/CD pipelines, decreasing deployment times by 40% and increasing overall team productivity.\nPerformed troubleshooting and problem resolution for infrastructure-related issues, utilizing **AzureMonitor** and **LogAnalytics** to ensure system reliability.\nEstablished and enforced Role-Based Access Control (RBAC) frameworks to secure resources and manage user permissions effectively.\nCollaborated with cross-functional teams to create comprehensive documentation for infrastructure setup and maintenance, improving information sharing by 20%.\nImplemented Azure security measures using **DefenderForCloud** and compliance checks to safeguard against common vulnerabilities.\nConducted regular audits and assessments through **Purview** to ensure data compliance and governance across cloud resources.\nLeveraged analytical skills to assess system performance, leading to optimizations that improved system response times by 35%.\nEngaged in team collaboration sessions to foster knowledge sharing and best practices in cloud infrastructure management.\nDeveloped and executed training plans for team members to enhance their understanding of **Terraform** as an infrastructure management tool.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Integrated **Microsoft365** tools to enhance team collaboration and document management, significantly improving project workflows.\nLeveraged **Azure** services for deploying cloud-based infrastructure, leading to a 15% increase in operational efficiency.\nAutomated processes using **PowerShell** scripts for seamless maintenance and configuration of servers, reducing manual efforts by 30%.\nDeployed **Intune** for secure device management across the organization, ensuring compliance with IT policies.\nImplemented **RBAC** for access control measures, enhancing security by refining user permissions across applications.\nUtilized **Terraform** and **ARM templates** for infrastructure as code (IaC), streamlining deployment processes and improving consistency.\nDesigned and executed monitoring solutions using **AzureMonitor** and **LogAnalytics**, enabling proactive troubleshooting and system health assessments.\nMaintained **SharePoint** for knowledge management, resulting in a 25% improvement in document accessibility and team collaboration.\nProduced comprehensive documentation for system architecture and configuration, ensuring clarity and ease of maintenance for future teams.\nConducted training sessions on **DevOps** practices, enhancing team capabilities in adopting continuous integration and delivery methodologies.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Leveraged **Azure** services for the implementation of automated builds and releases, significantly enhancing deployment speed by 30%.\nUtilized **PowerShell** for scripting and automation tasks, improving operational efficiency and reducing manual intervention by 25%.\nCollaborated with cross-functional teams to enforce **RBAC** principles, ensuring secure access control and compliance in systems.\nEnhanced documentation practices by creating comprehensive technical documents and user guides, facilitating smoother onboarding and knowledge transfer.\nExecuted migration efforts for legacy systems to **Microsoft365** solutions, seamlessly integrating with existing workflows.\nApplied **DevOps** methodologies in daily standups and code reviews, ensuring adherence to project timelines and standards.\nEngaged in troubleshooting activities to debug application issues and optimize performance, yielding a 15% increase in system reliability.\nEmployed analytical skills to assess system requirements and recommend improvements, aligning with evolving business needs.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Cloud & Infrastructure**\n\tAzure, Microsoft365, PowerShell, Intune, SharePoint, Purview, EntraID, RBAC, ARM, Bicep, Terraform, AzureMonitor, LogAnalytics, DefenderForCloud, IaC\n\n**Frontend Frameworks**\n\tHTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tAWS, Azure, CI/CD pipelines, DevOps\n\n**Other**\n\tUX/UI Design, Git, GitHub, Python, Redux, AnalyticalSkills, Collaboration, Documentation, Troubleshooting, AttentionToDetail\n\n**Messaging & Caching**\n\tApache Kafka, RabbitMQ, Redis\n\n**Testing Tools**\n\tNUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest\n\n**Blockchain**\n\tSolidity, Ether.js, Web3.js, Ethereum",
+  "apply_company": "Play'n GO"
+}

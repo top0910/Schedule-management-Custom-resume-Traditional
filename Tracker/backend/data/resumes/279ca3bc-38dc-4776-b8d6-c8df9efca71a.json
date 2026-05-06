@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior SRE Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Site Reliability Engineer with 8+ years of experience in designing and managing high-performing production systems. Expertise in distributed systems, scalable architecture, and incident management across multiple domains, including healthcare. Proven ownership of system reliability and architectural decisions, facilitating robust deployments and improving operational efficiency through innovative solutions.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior SRE Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented a fault-tolerant event-driven architecture utilizing **AWS ECS** and **Lambda**, achieving 99.99% uptime and enabling real-time processing of critical health data without delays. \nDeveloped CI/CD pipelines using **Docker** and **Jenkins**, reducing deployment time by 50% and enhancing release reliability for multiple microservices. \nMentored a team of 8 engineers on best practices for system design and observability, resulting in a 30% reduction in incident response times across the infrastructure. \nIntegrated **Redis** for caching and improved data retrieval times by 40%, enhancing user experience during peak traffic periods with over 10,000 concurrent users. \nLed architectural trade-off discussions to balance between performance and cost-efficiency, ensuring optimal use of cloud resources while maintaining SLA compliance. \nImplemented advanced monitoring solutions with **Prometheus** and **Grafana**, providing real-time insights and alerts which reduced system downtime by 70%. \nDesigned secure API gateways with OAuth2 and rate limiting, protecting sensitive health data against unauthorized access. \nOwned cloud security standards and compliance, employing IAM policies that restricted access and mitigated risks from potential vulnerabilities. \nRolled out infrastructure as code using **Terraform**, facilitating quick onboarding and consistency across environments with minimal manual errors. \nArchitected a legacy system migration to microservices architecture, improving system scalability and maintenance leading to a 60% decrease in technical debt, enhancing future development cycles. \nConducted regular chaos engineering exercises, uncovering weaknesses in the system’s resilience and addressing them proactively, which significantly improved infrastructure robustness. \nOptimized operational costs through thoughtful resource management in **AWS**, achieving a monthly savings of approximately 20% while meeting performance benchmarks. \nCollaborated with cross-functional teams to define architectural standards that ensured system reliability at scale from design phase, setting the groundwork for future software development. \nDrove post-mortem analysis for incidents, creating thorough documentation that informed team training and system improvements, thus fostering a culture of continuous learning. \nImproved response frameworks for high-stakes operational incidents, enhancing team decision-making speed under pressure, and ensuring service stability during critical events."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Developed and maintained monitoring systems on **AWS CloudWatch**, improving alert accuracy and reducing false positives by 25%. \nLed the deployment of Dockerized applications across multiple environments, ensuring adherence to CI/CD pipelines and service-level objectives while maintaining rapid release cycles. \nStreamlined incident management processes, fostering collaboration between DevOps and development teams that resulted in quicker recovery from outages, minimizing downtime impact on end-users. \nUtilized **Kubernetes** for orchestrating containerized applications, enhancing scalability and reliability for services that handled sensitive patient data in a healthcare environment. \nParticipated actively in the planning and execution of disaster recovery drills, ensuring operational readiness across infrastructure and maintaining business continuity for essential services. \nCreated detailed documentation for system architectures and processes that improved onboarding efficiency for new teams and facilitated knowledge transfer within the organization. \nOptimized performance of existing APIs by utilizing **SQS** for asynchronous messaging and reducing latency under high-load scenarios. \nContributed to evaluating and implementing infrastructure upgrades, prioritizing solutions that enhanced system performance without exceeding budget constraints. \nCoordinated with stakeholder teams to gather requirements for system enhancements and established operational benchmarks that aligned with organizational goals. \nEnsured compliance with healthcare regulations by implementing necessary encryption and data protection mechanisms for cloud infrastructures."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Supported the migration of legacy systems to cloud-native solutions using **AWS**, improving service availability and reliability for users in the healthcare sector. \nAssisted in building and maintaining responsive CI/CD processes that accommodated frequent updates to software, allowing teams to deliver new features consistently. \nDocumented and shared best practices that influenced team workflows, leading to improved efficiency in developing and managing production applications. \nContributed to troubleshooting efforts related to system outages, utilizing logs and telemetry data to quickly identify and resolve issues affecting services. \nEngaged in peer code reviews to uphold software quality standards and foster a culture of knowledge sharing within the engineering team. \nExecuted performance benchmarks on various infrastructure components, identifying bottlenecks and collaborating on solutions to meet stipulated SLAs. \nParticipated in training sessions for junior engineers, sharing insights on building resilient systems within a dynamic healthcare technology landscape. \nSupported security audits and assessments to identify vulnerabilities within systems and participated in the implementation of security enhancements. \nDeveloped robust backup and recovery solutions to safeguard data integrity, contributing to uninterrupted service for healthcare providers. \nGained hands-on experience with **prometheus** and logging frameworks to ensure all components of the service stack were optimally monitored and performance metrics were easily accessible."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Go, Shell scripting \n**Backend Frameworks**: Node.js, Express \n**API Technologies**: RESTful APIs, GraphQL, OAuth2 \n**Containerization**: Docker, Kubernetes \n**Cloud Services**: AWS (ECS, Fargate, EC2, Lambda, SQS, IAM) \n**CI/CD Tools**: Jenkins, Github Actions \n**Observability & Monitoring**: Prometheus, Grafana, CloudWatch \n**Infrastructure as Code**: Terraform \n**Caching**: Redis \n**Messaging Tech**: RabbitMQ \n**Security Tools**: IAM policies, S3 bucket permissions, SSL/TLS \n**Databases**: PostgreSQL, MongoDB \n**Other**: Agile Methodologies, Incident Management, Performance Tuning",
+  "apply_company": "Lyrebird Health",
+  "method": "Tymon"
+}

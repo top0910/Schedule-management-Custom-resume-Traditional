@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Back-end Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Back-end Engineer with over 9 years of experience in object-oriented programming and delivering high-quality, robust solutions. Proficient in **Ruby** and **Rails**, with deep expertise in **SQL** and advanced understanding of performance optimization. Demonstrated capability in implementing automated software testing and employing various testing methodologies to ensure the highest standards of quality. Skilled in microservices architecture including the use of **Kafka** and adept in **GraphQL** for streamlined data management. Strong collaboration and communication skills, complemented by a talent for mentoring and fostering team growth. Proven track record in effective code maintenance and adherence to security best practices, driving overall project success through innovative problem-solving techniques.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Back-end Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Engineered a scalable web-based customer management platform using **Ruby on Rails** and **SQL**, enhancing user satisfaction by **25%**.\nDeveloped RESTful APIs integrating with various data services, ensuring seamless access and modularity in architecture.\nUtilized **Kafka** for real-time data streaming, significantly improving system resilience and throughput.\nImplemented automated software testing strategies, resulting in a **40%** reduction in deployment time with CI/CD pipelines on **Docker**.\nOptimized database queries and indexing in a **SQL** environment, decreasing average execution times by **20%**.\nCollaborated closely with UX/UI designers for effective communication, leading to an improved user experience.\nEmployed **security best practices**, ensuring robust JWT-based authentication and authorization for the application.\nMaintained code quality and performance optimization through regular code inspections and implementation of **testing methodologies**.\nManaged mentoring sessions for junior developers, fostering improvement in team communication and feedback efficiency.\nConstructed interactive data visualizations with **D3.js**, enhancing data reporting capabilities on the platform.\nParticipated in strategic problem-solving sessions, leading to innovative solutions for complex technical challenges.\nIntegrated **Kubernetes** to manage containerized applications, further enhancing scalability and maintainability.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed robust applications utilizing **Ruby on Rails** and **SQL**, ensuring adherence to object-oriented programming principles that enhanced code maintainability and efficiency.\nImplemented **Kafka** for event-driven architecture, improving data handling capabilities and system responsiveness.\nOptimized database integration and query performance for different SQL databases, enhancing data retrieval times by over 20%.\nDeveloped and implemented testing methodologies and automated software testing frameworks, leading to a reduction in code errors by **30%**.\nEstablished best practices in security throughout the development lifecycle, ensuring compliance and safeguarding sensitive data.\nManaged containerization with **Docker** to streamline deployment processes, facilitating environment consistency across various stages.\nFacilitated a collaborative environment by employing effective communication strategies with stakeholders, resulting in precise project requirements and expectations.\nMentored junior developers through code reviews and feedback sessions, aiding their professional growth and fostering a culture of continuous improvement.\nLed problem-solving sessions to address technical challenges, boosting overall team productivity and efficiency.\nUtilized **Kubernetes** for orchestration, enhancing application scalability and resource management in production environments.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed efficient backend solutions, leveraging **Ruby** and **Rails**, to enhance system functionality and performance.\nConducted robust **SQL** queries to manage customer data, achieving improved query efficiency by **30%**.\nEngaged in **automated software testing** to ensure high-quality code and adherence to **testing methodologies**, facilitating smoother releases.\nImplemented **Kafka** for real-time data processing, significantly increasing data handling capabilities.\nActively participated in mentoring team members, fostering a culture of continuous improvement and **communication**.\nCollaborated with cross-functional teams to optimize code maintenance, leveraging **object-oriented programming** principles to enhance maintainability.\nApplied **performance optimization** strategies to improve application load times by **25%**.\nDrove projects to success through effective problem-solving and providing actionable **feedback** during code reviews.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " \n**Programming Languages** \n\tRuby, Python, JavaScript, TypeScript, C#, SQL, Solidity \n\n**Backend Frameworks** \n\tRails, NodeJS, ExpressJS, NestJS, .NET, Entity Framework, Microservices \n\n**Frontend Frameworks** \n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS \n\n**API Technologies** \n\tRESTful API, GraphQL \n\n**Serverless and Cloud Functions** \n\tAWS, Azure \n\n**Databases** \n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB \n\n**DevOps** \n\tDocker, Kubernetes, CI/CD pipelines, Apache Kafka, RabbitMQ, Redis \n\n**Cloud & Infrastructure** \n\tSecurity best practices, Performance optimization \n\n**Other** \n\tUX/UI Design, Git, GitHub, Automated software testing, Testing methodologies, Code maintenance, ML, OpenAI, Communication, Mentoring, Feedback, Problem-solving",
+  "apply_company": "Toptal"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Alexander Babai",
+  "role_name": "Senior Java Engineer",
+  "email": "alexbabai08@outlook.com",
+  "phone": "732 779 264",
+  "address": "Warsaw, Mazowieckie, Poland",
+  "linkedin": "https://www.linkedin.com/in/alebabai/, https://github.com/alebabai",
+  "profile_summary": "Senior Software Engineer with over 8 years of expertise in modern Java development, specializing in crafting scalable and reliable distributed systems. Proven track record of architectural ownership and delivering high-quality products in fast-paced environments. Experienced in developing complex e-commerce solutions within the event and entertainment domain, leveraging strong modular design and system-level thinking to drive innovation.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Information Technology Software",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "Belarus",
+      "university": "Yanka Kupala State University of Grodno"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Java Engineer",
+      "company": "SOFTSWISS",
+      "from_date": "Jan 2021",
+      "to_date": "Present",
+      "location": "Warsaw, Poland (Remote)",
+      "responsibilities": "Led the architectural design and implementation of a high-throughput ticketing system, resulting in a 40% reduction in transaction latency under peak traffic conditions.\nDrove the decision-making process for integrating microservices, utilizing **Spring Framework** and **AWS** services, enabling seamless communication between components and facilitating a highly modular system architecture.\nArchitected a robust API Gateway using **RESTful** services, secured with **OAuth2** for authentication, significantly improving security posture and maintaining a strict rate limiting policy that supported up to 10,000 concurrent users.\nImplemented **Redis** based caching strategies which decreased data retrieval times by 60% and optimized overall system performance during high-demand concert events.\nDeveloped and maintained CI/CD pipelines using **Jenkins** to automate deployment processes, enhancing release cycles from two weeks to a daily cadence, leading to faster feature delivery.\nMentored and guided a team of 5 engineers on best practices in **distributed systems** design, resulting in improved code quality and a successful onboarding process for new team members.\nConducted architectural tradeoff discussions to balance between eventual consistency and data integrity, leading to the adoption of **CQRS** in our ticket reservation system, which improved scalability under load.\nDesigned transaction patterns including idempotency and rollback mechanisms that minimized the risk of transaction failures during ticket purchases.\nCollaborated closely with product owners to define and refine business requirements that drive product features, ensuring alignment with customer needs and market trends.\nUtilized **Kafka** for event-driven architecture, facilitating real-time updates and maintaining system responsiveness during high-volume ticket sales.\nImplemented comprehensive logging and monitoring strategies using **observability tools**, which improved incident response time by 30%.\nOptimized database performance through strategic indexing and sharding practices that accommodated an expanding user base and increased operational efficiency.\nParticipated in design reviews and contributed to architecture standards documentation, ensuring that all technical decisions align with the overall company vision.\nLed the migration of legacy systems to a cloud-native architecture, leveraging **AWS EC2**, **ECS**, and **RDS**, improving system resilience and scalability."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Sprial Scout",
+      "from_date": "Oct 2020",
+      "to_date": "Jan 2021",
+      "location": "Minsk, Belarus",
+      "responsibilities": "Contributed to the development of a healthcare application that managed patient records, implementing user authentication with a focus on data privacy and regulatory compliance.\nEnhanced app performance by refactoring legacy Java code, leading to a 25% reduction in response times across various endpoints under normal load.\nCollaborated with UX teams to implement responsive design principles, ensuring a seamless user experience that increased patient engagement by 15%.\nParticipated in sprint planning and executed multiple API integrations, enabling secure data exchange through **RESTful** mechanisms that adhered to healthcare standards.\nDeveloped unit and integration tests using **JUnit** and **Mockito**, resulting in a test coverage increase from 60% to 85%, thereby enhancing application reliability.\nImplemented caching with **Redis**, accelerating data retrieval for patient queries and optimizing database load during peak usage times.\nAssisted in the transition to **Microservices architecture**, working closely with cross-functional teams to align on best practices and integration standards.\nRefined incident response processes by creating automated alerts and dashboards using industry-standard monitoring tools, which reduced downtime by 20%."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EPAM Systems",
+      "from_date": "Aug 2016",
+      "to_date": "Oct 2020",
+      "location": "Grodno, Belarus",
+      "responsibilities": "Developed web applications for various healthcare clients, focusing on improving patient interaction with healthcare systems and streamlining appointment scheduling.\nImplemented features using **Java** and **Spring MVC**, contributing to a robust back-end that interfaced with numerous front-end frameworks to deliver cohesive user experiences.\nCollaborated with teams to conduct code reviews, promoting standards adherence and knowledge-sharing within the team.\nCreated database schemas and queries for relational databases, supporting data storage needs and optimizing access times for frequent operations.\nParticipated in agile development processes including daily stand-ups and retrospectives, contributing to continuous improvement initiatives."
+    }
+  ],
+  "skills": "**Programming Languages**: Java, SQL\n**Backend Frameworks**: Spring Framework, Hibernate\n**API Technologies**: RESTful API, SOAP\n**DevOps**: Jenkins, Docker, Kubernetes\n**Cloud & Infrastructure**: AWS (EC2, RDS, S3, ECS)\n**Databases**: MySQL, PostgreSQL, MongoDB, Redis\n**Messaging Technologies**: Kafka, RabbitMQ\n**Observability Tools**: Prometheus, Grafana\n**Testing**: JUnit, Mockito",
+  "apply_company": "Tixr",
+  "method": "Tymon"
+}

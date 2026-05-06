@@ -1,0 +1,56 @@
+{
+  "name": "Aleksander Winski",
+  "role_name": "Senior ML Engineer",
+  "email": "aleksander.w21@outlook.com",
+  "phone": "+48 730 743 032",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/aleksander-wi%C5%84ski-8887131b5/",
+  "profile_summary": "Senior Applied ML Engineer with over 8 years of experience in building and deploying machine learning systems at scale, particularly in retrieval and ranking domains. Expertise in architecting high-throughput, distributed systems tailored for AI-driven applications. Responsible for major architectural decisions and system designs that optimize performance and cost efficiency within cloud environments while driving measurable business impacts.",
+  "education": [
+    {
+      "degree": "Bachelor's degree",
+      "category": "Molecular Design and Bioinformatics",
+      "from_year": "2015",
+      "to_year": "2018",
+      "location": "",
+      "university": "University of Warsaw"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior ML Engineer",
+      "company": "Cisco",
+      "from_date": "Jun 2021",
+      "to_date": "Present",
+      "location": "Krakow, Poland",
+      "responsibilities": "Designed and deployed machine learning models for large-scale retrieval systems, increasing query response accuracy by 35% and improving user satisfaction by providing real-time, relevant search results in a high-throughput AI search platform. \nOptimized embedding-based indexing using **transformers** integrated with **cloud services (AWS S3, EC2)** to process and manage over 500,000 simultaneous requests, reducing latency from 200 ms to under 100 ms. \nConducted performance trade-offs analysis across **Python** and **Go** implementations, successfully balancing speed and quality metrics which resulted in a 20% cost reduction for cloud services utilized during peak traffic. \nBuilt evaluation frameworks for ML models to ensure continuous improvement and adherence to business objectives, measuring model effectiveness and precision regularly. \nCollaborated with cross-functional engineering teams to orchestrate the integration of ML models into production services, enhancing system reliability and performance through automated CI/CD pipelines using **GitHub Actions**. \nImplemented a monitoring strategy using **observability tools**, which provided insights into system performance and potential failure points, achieving an overall downtime reduction of 15 hours a month. \nMentored junior engineers on best practices for machine learning implementation, fostering an environment of knowledge sharing and technical growth. \nEngaged in architectural decisions, taking ownership of critical system layers including API Gateway, caching with **Redis**, and message queuing with **Kafka** to ensure horizontal scaling and load balancing capabilities. \nDefined security layers integrating OAuth2 for securing API calls and utilizing rate limiting to mitigate overuse, effectively reducing security risks. \nSpearheaded a project to evaluate new LLM techniques, driving innovation in retrieval solutions while ensuring seamless integration with existing systems. \nConducted A/B testing on various ranking algorithms, analyzing user interaction data to refine and enhance search experience leading to a 30% increase in click-through rates. \nSet standards for architectural robustness, including defining microservice interactions and transactional patterns like idempotency and eventual consistency to enhance data integrity. \nLed the transition to containerized applications using **Docker** and orchestration with **Kubernetes**, enabling scalability and maintainability throughout system updates."
+    },
+    {
+      "role": "Backend developer",
+      "company": "FLYR Labs",
+      "from_date": "Nov 2022",
+      "to_date": "May 2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Developed and optimized machine learning models for a healthcare application focused on patient data retrieval, helping streamline searches across large datasets and reducing data access time by 40%. \nWorked closely with client stakeholders to define project scopes and deliver features that directly improved patient outcomes and operational efficiencies. \nImplemented RESTful APIs to integrate models with existing infrastructure, ensuring compliance with healthcare data protection regulations and achieving seamless user experiences. \nUtilized **Python** and **TensorFlow** to build machine learning pipelines that processed inputs for patient data classification leading to better recommendation systems. \nConducted analyses to monitor model performance over time, iteratively improving accuracy by implementing feedback loops and deploying updated models into production. \nCollaborated with NLP experts to enhance language understanding capabilities within health-related queries, equipping the platform with advanced search functionalities."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sansung Electronics",
+      "from_date": "Sep 2018",
+      "to_date": "Jun 2021",
+      "location": "",
+      "responsibilities": "Supported development efforts for an educational platform, working to enhance user engagement through recommendation systems based on user behavior and preferences. \nParticipated in agile sprints, contributing code and operational insights that informed project direction and scope adjustments based on end-user feedback. \nEngaged with cloud services to deploy models on **AWS**, which contributed to cost-effective scaling of educational tools while maintaining system reliability in an environment with diverse user interactions."
+    },
+    {
+      "role": "Customer Service Consultant",
+      "company": "PLAY",
+      "from_date": "Jun 2015",
+      "to_date": "Oct 2015",
+      "location": "Olsztyn",
+      "responsibilities": "Helpline work involving solving current customer problems using CRM systems\nDesigned and optimized backend services for a global e-commerce platform using Python (FastAPI, Django) and Node.js (NestJS, Express), ensuring high availability, low latency, and scalability across key modules like checkout, cart, and order fulfillment.\nEngineered real-time features using WebSockets and event-driven architecture powered by Kafka and RabbitMQ, enabling responsive order updates, dynamic inventory tracking, and real-time customer support.\nDeveloped frontend applications using React (18), Vue 3, and Angular, enhanced with TypeScript, Redux Toolkit, and Tailwind CSS, delivering fast, responsive user experiences on both web and mobile platforms.\nLeveraged MongoDB, PostgreSQL, Redis, and Cassandra for distributed data storage, ensuring fast, fault-tolerant data access for high-traffic e-commerce workflows and caching frequently accessed resources for performance gains.\nIntegrated AI/ML-based recommendation engines using scikit-learn, LightGBM, and TensorFlow to personalize product listings, optimize search relevance, and improve conversion rates based on real-time behavioral data.\nImplemented Redis caching for product metadata, shopping cart sessions, and search results, significantly improving application responsiveness and reducing read pressure on databases.\nImplemented feature flags and blue-green deployments using LaunchDarkly and Kubernetes namespaces, enabling controlled rollouts, A/B testing, and risk mitigation during major platform updates.\nCreated responsive, SEO-friendly e-commerce UIs using Next.js, Vue 3 + Nuxt, and HTML5/CSS3, optimized for mobile-first engagement and accessibility compliance (WCAG 2.1).\nBuilt secure payment workflows integrated with Stripe, PayPal, and Razorpay, applying tokenized transactions and PCI-compliant handling of sensitive data.\nApplied role-based access control (RBAC) and OAuth 2.0 for secure customer and admin access, ensuring GDPR compliance and user data protection throughout the platform.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Go, C++ \n**Machine Learning Techniques**: Retrieval Systems, Ranking Models, Data Selection, Content Understanding \n**Cloud Services**: AWS S3, EC2, **Kubernetes**, **Docker** \n**Observability Tools**: Prometheus, Grafana \n**CI/CD Tooling**: GitHub Actions \n**Messaging Tech**: Kafka, RabbitMQ \n**Caching**: Redis \n**Other**: API Gateway, High-throughput Environments, Evaluation Frameworks, OAuth2 Security, LLM Techniques",
+  "apply_company": "Nebius",
+  "method": "Tymon"
+}

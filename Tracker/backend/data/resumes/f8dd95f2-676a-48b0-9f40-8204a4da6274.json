@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Site Reliability Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Site Reliability Engineer with over 8 years of experience in building distributed systems and optimizing platform reliability. Expert in ensuring high availability, scalability, and performance of cloud-based applications through systematic monitoring and automation. Demonstrated ownership of architecture decisions while mentoring junior engineers across various high-throughput platforms within the SaaS domain.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Site Reliability Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Led the design and implementation of a highly available event-driven architecture utilizing **Kafka** for message brokering, which facilitated a 40% reduction in latency during peak usage hours while supporting a dataset of over 1 million transactions per day. \nEngineered and optimized a microservices-based solution focusing on API Gateway and caching mechanisms using **Redis**, which improved response times by 30% and enhanced system performance under 5000 concurrent users. \nDeveloped and enforced best practices for CI/CD using **GitHub Actions** and **Docker** containerization strategies, resulting in a 50% decrease in deployment times and enabling zero-downtime releases. \nSpearheaded incident management strategies and conducted comprehensive blameless postmortem analyses that led to a 25% enhancement in SLA adherence across multiple service level objectives (SLOs). \nMentored a team of 10 engineers, defining architectural standards and best practices that improved team velocity and code quality across background jobs and API integrations. \nImplemented robust monitoring and observability using **Prometheus** and **Grafana**, enabling real-time visibility into system health and reducing the time to resolution for system outages by 35%. \nDesigned secure API endpoints, ensuring adherence to **OAuth2** specifications with proper versioning and rate limiting, effectively reducing unauthorized access attempts. \nEvaluated architectural trade-offs between different caching solutions and data processing patterns, advocating for a balance between performance boosts and operational complexity. \nCoordinated between cross-functional teams to integrate security layers, utilizing IAM roles and policy adjustments to minimize risks associated with unauthorized access to sensitive data. \nDrove the infrastructure strategy forward using **Terraform** for infrastructure as code methodologies, enabling quick environment setups with a reproducibility guarantee for development and staging environments. \nConducted various load testing scenarios that confirmed the system's resilience to spikes exceeding 7,000 requests per minute without any SLA violations. \nIntegrated automatic scaling solutions using **Kubernetes**, ensuring optimal resource allocation according to real-time traffic demands and maintaining operational efficiency. \nDesigned multi-tenant data storage strategies using sharding and indexing techniques, improving data retrieval times by over 50% in analytical reports. \nCo-led the initiative to migrate legacy applications to a more modern tech stack, documenting migration paths, which culminated in a reduction of technical debt by 60%. \nDeveloped a comprehensive disaster recovery plan, including automated backup procedures and offsite replication to enhance data integrity and accessibility during outages. \nUtilized **Kubernetes** tools (Helm, GitOps) for seamless deployment patterns and enhanced consistency across environments."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Implemented monitoring tools with **Grafana** for a healthcare application, allowing the tracking of system health metrics, which reduced incident resolution time by 20% due to real-time alerts. \nWorked on CI/CD pipeline development utilizing **CircleCI**, automating testing and deployment processes that improved overall efficiency and time to market for critical updates. \nParticipated in performance tuning efforts for a back-end service that processed user data, achieving a 15% reduction in response time through optimized database queries and caching strategies with **Redis**. \nSupported security audits by implementing necessary configurations in the infrastructure using **Terraform**, ensuring compliance with industry standards and significantly reducing risks associated with data breaches. \nCollaborated closely with development teams to implement features within a microservices architecture, improving service isolation and deployment flexibility, allowing for faster iterations in product development. \nLed troubleshooting initiatives during high-traffic incidents, leveraging in-depth log analysis and monitoring data to identify root causes effectively, thereby preventing future occurrences. \nConducted regular training sessions for junior engineers, focusing on **Kubernetes** management and operational best practices, which enhanced the team's technical capabilities and project delivery. \nAssisted in creating extensive documentation for system architecture and processes, streamlining onboarding for new hires and ensuring knowledge continuity. \nContributed to designing infrastructure solutions that supported HIPAA compliance, thereby securing sensitive patient data while operationalizing cloud resources across environments. \nOptimized legacy systems for better performance and maintainability, which contributed to a quieter operational environment and improved customer satisfaction metrics."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Assisted in maintaining system uptime for healthcare applications by monitoring key performance indicators and ensuring service reliability. \nDeveloped bash scripts for automation of routine tasks, reducing manual errors and operational overhead, which positioned the platform for future growth. \nResearched and evaluated cloud technologies for storage solutions, ultimately improving data accessibility and performance benchmarks while keeping operational costs manageable. \nImplemented security protocols for sensitive data handling across multiple applications, ensuring encryption standards were maintained and compliance requirements met. \nCollaborated on team projects for setting up **AWS** cloud infrastructure, enhancing application resilience through a multi-region redundancy strategy. \nSupported the deployment of software updates and patches, following established release management processes that ensured minimal disruption to users. \nEngaged in cross-team initiatives to refine development practices, leading to higher quality code and fewer production incidents caused by deployment failures. \nParticipated in incident management meetings, providing insights into past outages and ensuring that lessons learned improved future responses."
+    }
+  ],
+  "skills": "Programming Languages: Python, Golang \nBackend Frameworks: Flask, Spring \nCI/CD Tools: GitHub Actions, CircleCI \nContainerization: Docker, Kubernetes \nCoding Strategies: Infrastructure as Code, Configuration Management \nMonitoring & Observability: Grafana, Prometheus \nCloud Services: AWS, GCP \nCaching: Redis \nMessaging Systems: Kafka \nOther: Terraform, Helm, Knative",
+  "apply_company": "AppOmni",
+  "method": "Tymon"
+}

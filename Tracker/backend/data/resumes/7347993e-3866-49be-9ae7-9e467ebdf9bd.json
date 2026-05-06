@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Platform Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Platform Engineer with over 8 years of experience in designing, implementing, and maintaining scalable distributed systems and infrastructure. Demonstrated ownership of architectural decisions, delivering solutions that balance performance, reliability, and cost across cloud environments. Experienced in building platform services that enhance operational efficiency in the healthcare domain, contributing to the mission of improving aging care through advanced technology.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Platform Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Designed and implemented a multi-layer architecture using **AWS** services and **Kubernetes**, enabling high availability and scaling capabilities for healthcare applications, handling traffic loads of over 200,000 requests per day with an average latencies reduced from 300ms to 150ms.\nLed architectural tradeoff discussions to select between **event-driven** or **RESTful** services, resulting in improved development speed while maintaining system reliability and decreased operational costs by 20%.\nMentored a team of 12 engineers in best practices for **Infrastructure as Code (IaC)** utilizing **Terraform**, enhancing deployment consistency across 15 environments with a 50% reduction in setup time.\nImplemented a CI/CD pipeline with **Jenkins** integrated with **GitHub Actions**, streamlining code promotion processes and achieving an 80% reduction in deployment frequency failures.\nUtilized **CloudWatch** and **DataDog** for observability across distributed systems, leading to proactive latency diagnosis and a significant drop in response times by 25% as issues are detected and resolved before impacting users.\nCreated a messaging backbone using **Kafka** that facilitated event-driven communication between 10 core microservices, improving application decoupling and enhancing system flexibility for future enhancements.\nManaged infrastructure costs effectively by employing containment strategies, achieving an operational cost savings of over $100,000 annually through right-sizing of cloud resource allocation.\nDefined security standards by implementing OAuth2 on API gateways thereby minimizing unauthorized access risks and ensuring compliance with healthcare regulations.\nControlled horizontal scaling through effective **load balancing** and database sharding strategies, enabling seamless capacity expansion that supported user growth from 1,000 to 10,000 active users within six months.\nArchitected database solutions employing **Redis** caching to minimize data retrieval times, resulting in a 40% reduction in read latency, crucial for delivering timely patient information.\nDeveloped foundational libraries in **Python** supporting application frameworks that lessen the complexity of integrations and promote best practices across engineering teams.\nPlayed a pivotal role in documenting architectural standards and creating repositories of reusable components which increased engineering transparency and improved collaboration across cross-functional teams.\nEngaged in performance tuning of core back-end services, implementing caching strategies which decreased resource consumption, yielding reduced latency and increased throughput of critical user transactions to 95%."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Spearheaded the deployment of containerized applications on **AWS ECS**, ensuring operational robustness and allowing for seamless scaling during peak demand periods within the healthcare ecosystem, improving uptime metrics from 98% to 99.9%.\nCollaborated closely with a team to define the architecture of service-oriented applications, adhering to **CQRS** principals reducing complexity for large-scale data processing tasks by up to 30%.\nDesigned monitoring solutions utilizing **Prometheus** and **Grafana** enhancing the observability for critical systems and ensuring real-time data analytics and health reporting.\nDrove improvement initiatives for deployment strategies using **ArgoCD** for GitOps-driven workflows, resulting in smoother production deployments and less than 2% rollback rates in initial stages.\nAdvanced the organization’s transition to **serverless** architectures, leveraging **AWS Lambda** functions that drove down operational costs while improving development agility.\nInstrumented performance benchmarks, employing stress tests that guided the optimization process ensuring that all services remained within SLO specifications under load conditions.\nDocumented best practices and facilitated workshops that elevated the skill level of junior engineers in utilizing **Kubernetes** and application health metrics, increasing team efficiency by approximately 30%.\nAnalyzed security vulnerabilities in CI/CD processes and rectified them by integrating automated vulnerability scanning tools, decreasing potential security incidents by 50%."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Participated in the design and maintenance of internal tools and services that enhanced the workflow for engineers which improved productivity by facilitating rapid prototyping.\nContributed to the development of a knowledge base for automated QA testing using **Selenium**, decreasing the number of critical bugs by identifying issues early in the development cycle.\nAssisted in transitioning legacy systems to microservices architecture, which allowed teams to deliver features faster while reducing overall maintenance overhead.\nEngaged with cross-discipline teams to discuss software goals, sharing insights on infrastructure and observability which influenced future project directives."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Java\n\n**Backend Frameworks**: Flask, Django\n\n**API Technologies**: REST, gRPC\n\n**Cloud & Infrastructure**: AWS (EC2, ECS, RDS, S3), Kubernetes, Docker\n\n**Databases**: PostgreSQL, Redis\n\n**DevOps**: Jenkins, GitHub Actions, Terraform, ArgoCD\n\n**Observability and Monitoring**: CloudWatch, DataDog, Prometheus, Grafana\n\n**Other**: Kafka, CQRS, Infrastructure as Code, Security Standards, Event-Driven Architecture, Load Balancing",
+  "apply_company": "Honor",
+  "method": "Tymon"
+}

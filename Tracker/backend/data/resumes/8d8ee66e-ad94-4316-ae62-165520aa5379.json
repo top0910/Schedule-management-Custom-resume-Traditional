@@ -1,0 +1,48 @@
+{
+  "name": "Oskar Pilarski",
+  "role_name": "Senior Go Engineer",
+  "email": "patrykjokel1@outlook.com",
+  "phone": "+48 787 958 032",
+  "address": "Lublin, PL",
+  "linkedin": "https://www.linkedin.com/in/oskar-b%C5%82a%C5%BCej-pilarski-321107407/",
+  "profile_summary": "Senior software engineer with 8+ years of backend engineering expertise, specializing in high-frequency iGaming platforms and distributed systems. Proven ownership in the architectural design of production-grade, scalable systems while ensuring correctness and security in real-money environments. Skilled in implementing deterministic and idempotent services, developing backend platforms with a focus on observability and reliability in regulated financial contexts.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2016",
+      "to_year": "2019",
+      "location": "UK",
+      "university": "The University of Manchester"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Go Engineer",
+      "company": "EPAM Systems",
+      "from_date": "2023",
+      "to_date": "Present",
+      "location": "Remote (Lublin, Poland)",
+      "responsibilities": "Led architectural design and built a core gameplay runtime in **Go**, implementing stateless workers to successfully execute complete game rounds, ensuring high throughput and accuracy that supported real-time transactions for the iGaming domain. \nDesigned and developed a tamper-evident append-only ledger adhering to financial regulations, effectively recording every game round and improving data integrity which demonstrated our commitment to compliance and trustworthiness.\nEngineered a robust game configuration system that managed game economics, bet limits, and currency mapping, resulting in increased flexibility and faster onboarding of new games to market.\nProduced simulation and verification tooling that validated game logic prior to production use, drastically reducing bugs in the live environment and contributing to our overall release velocity.\nConstructed a clean integration layer for partnerships, maintaining operator-specific behaviour at the edges while ensuring that core platform logic remained intact, streamlining partner integrations.\nDeveloped client-facing surfaces utilizing **WebSocket**, **REST**, and **gRPC** services ensuring responsive interactions between the gaming platform and users, which enhanced user experience and engagement.\nDrove architectural decisions that ensured systems were deterministic, idempotent, and auditable down to the individual round, enhancing operational reliability and meeting stringent regulatory standards.\nCollaborated closely with the platform team for deployment on **AWS (ECS)**, focusing efforts on product-specific code while optimizing service performance, resulting in reduced latency and better resource management.\nAdopted a contract-first development approach, emphasizing strong API contracts as the source of truth and implementing contract tests that improved the software quality and team collaboration.\nLed discussions on system security, implementing techniques like Oauth2 for APIs to reduce exposure to fraud and ensure data protection, ultimately enhancing user trust and fidelity.\nMentored junior engineers on system design principles and best practices in backend development, contributing to a culture of continuous learning and high engineering standards within the team.\nParticipated in code reviews with a strong emphasis on performance optimization and security considerations, boosting overall code quality and team efficiency.\nImplemented observability strategies using **monitoring** and **logging** frameworks that provided real-time insights into application performance, aiding in proactive troubleshooting and system health checks."
+    },
+    {
+      "role": "Software Engineer ",
+      "company": "Ailleron",
+      "from_date": "2021",
+      "to_date": "2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Designed, developed, and maintained backend services in a multi-tenant gaming environment leveraging **Go**, enhancing user experience through high-performance, low-latency interactions while effectively managing resource allocation across tenants.\nEngineered customizable game logic that led to increased operator satisfaction by allowing tailored gaming experiences while reducing integration times by over 30%.\nOptimized RESTful APIs for game transactions and player interactions, ensuring seamless engagement with the platform and achieving an uptime improvement of 15% post-launch.\nDeveloped and integrated observability tools, enhancing system reliability and enabling real-time alerting based on critical metrics, which decreased incident response times by 25%.\nImplemented data protection mechanisms, including encryption and secure storage solutions for sensitive user information, reducing potential data breaches and ensuring compliance with financial regulations."
+    },
+    {
+      "role": "Junior Software Engineer",
+      "company": "Qumak",
+      "from_date": "2019",
+      "to_date": "2021",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Developed backend services using **Go** within a healthcare-specific environment, focusing on ensuring system reliability and integrity under compliance standards while managing high-volume user transactions.\nContributed to the overall system architecture, enhancing scalability by implementing **caching** strategies to improve data retrieval times, leading to operational efficiencies and reduced server loads.\nCollaborated with front-end teams to integrate APIs, ensuring a seamless user experience while managing the design and documentation of APIs to facilitate future service integrations."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Java, Python \n**Backend Frameworks**: gRPC, REST \n**Databases**: PostgreSQL, MongoDB \n**DevOps**: Docker, Kubernetes, Jenkins \n**Cloud & Infrastructure**: AWS (ECS, EC2, RDS), Redis \n**Messaging Technologies**: Kafka, RabbitMQ \n**Observability**: Grafana, Prometheus \n**Security**: OAuth2, TLS/SSL, Data Encryption",
+  "apply_company": "Block Labs",
+  "method": "Tymon"
+}

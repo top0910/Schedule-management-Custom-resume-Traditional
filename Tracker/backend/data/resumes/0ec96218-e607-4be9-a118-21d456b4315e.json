@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Site Reliability Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6285863b9/",
+  "profile_summary": "Seasoned Senior Site Reliability Engineer with over 8 years of experience in high-throughput financial systems, specializing in distributed architectures and resilient infrastructure. Proven track record in architecting solutions that ensure performance and reliability in payments platforms, handling millions of transactions daily with a focus on low latency and high availability. Strong ownership in defining SLOs and implementing best practices for operational excellence while collaborating with cross-functional teams to drive system improvements within the fintech domain.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2013",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Site Reliability Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Owned the reliability, performance, and scalability of a high-throughput payments platform processing over 4 million transactions daily, leveraging robust architectural patterns to ensure strict consistency under failure conditions.\nLed the design and implementation of a multi-tier system architecture maximizing operational efficiency, employing message queues for reliable transaction processing while minimizing latency and ensuring high availability across geographically dispersed data centers.\nDefined and maintained service level objectives (SLOs) that improved reliability metrics by 30% over a year, establishing rigorous alerting mechanisms and reinforcing operational best practices with engineering teams.\nExecuted advanced observability strategies using distributed tracing and centralized logging to gain real-time insights into system health and performance, reducing MTTR by 45% during incident responses.\nImplemented infrastructure as code using **Terraform** to automate the deployment of scalable infrastructure, significantly decreasing provisioning time by 70% and reducing human error.\nEngineered automated workflows that included graceful degradation and retry logic across operational processes to ensure robust transaction completions, thus enhancing overall system resilience.\nParticipated in incident response management, ensuring quick resolution and conducting thorough postmortems to institutionalize corrective actions that prevented future issues, leading to enhanced system reliability.\nCollaborated closely with product teams to design system components with built-in reliability features while participating in code reviews and architecting sessions to align on best practices.\nEmployed **Kubernetes** for orchestrating container deployments, ensuring optimal resource utilization through scaling strategies that accommodated sudden traffic spikes without performance degradation.\nMentored junior engineers in SRE practices, fostering a culture of ownership and continuous improvement that led to increased team competency in managing site reliability challenges.\nUtilized monitoring tools such as **Prometheus** and **Grafana** to continuously assess system health, proactively identifying bottlenecks and improving system performance by promoting better decision-making based on data-driven insights.\nDesigned and implemented effective backoff strategies to manage retries for failed transactions, ensuring atomic transaction processing in compliance with financial regulations.\nEvaluated and improved system configurations in **AWS**, optimizing networking and IAM roles which significantly improved service latency and security posture.\nBuilt resilient incident playbooks that streamlined response times and brought incident resolution times down by 50%."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Participated in establishing the core architecture for a healthcare payment processing system that served over 500,000 users, focusing on reliability and scalability within a microservices framework.\nContributed to the migration of legacy systems to **AWS**, implementing best practices in cloud infrastructure while ensuring compliance and security measures were in place to protect sensitive health data.\nDesigned and implemented RESTful services capable of handling up to 2000 concurrent transactions, applying rigorous testing strategies that enhanced system uptime and reliability metrics.\nDeveloped automated CI/CD pipelines utilizing **Jenkins** which improved deployment frequency by 40% and reduced deployment errors through consistent automation processes.\nLed the team in implementing observability tools that provided greater insights into system usage patterns, enhancing performance tuning that contributed to a 25% increase in transaction handling efficiency.\nPlayed an integral role in defining system SLAs, resulting in improved client satisfaction ratings by ensuring that service delivery was consistently above agreement metrics.\nParticipated in cross-functional teams to tackle payment processing inconsistencies which improved transaction success rates by identifying root causes through thorough data analysis and deploying remediation strategies.\nBuilt strong collaboration with product owners to ensure that new features were designed with reliability considerations in mind, minimizing potential disruptions to service delivery.\nConducted performance assessments and advocated improvements that resulted in achieving system reliability goals during peak usage times and contributed to higher user retention rates in healthcare services.\nMentored peers on best practices related to infrastructure development and monitoring, which resulted in the faster onboarding of new engineers and overall team improvement in handling site reliability issues."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Designed foundational components of a healthcare-related application that processed patient data securely, emphasizing compliance with industry standards such as HIPAA and data encryption practices.\nImplemented key backend functionalities using **Python** to develop APIs that efficiently interacted with external databases, ensuring data integrity and user privacy while facilitating cross-system communication.\nWorked on the integration of third-party payment gateways, focusing on high availability and fault tolerance which resulted in smoother transaction experiences for end users across the platform.\nAssisted in the deployment of scalable **Docker** containers for microservices that enhanced resource management and deployment times across multiple environments.\nCollaborated with QA teams to establish comprehensive testing protocols that ensured application reliability and security, significantly reducing the number of post-deployment issues highlighted across user reports.\nParticipated in systems monitoring efforts using tools such as **ELK stack**, promoting proactive measures that avoided downtime and promoted service continuity in the healthcare environment.\nEnhanced user experience by optimizing API performance, achieving a response time reduction of over 50%, leading to better customer satisfaction metrics from end-users.\nDeveloped documentation for systems architecture and processes, ensuring thorough knowledge transfer and compliance with regulatory guidelines for future engineering teams.\nEngaged in regular tech debt assessments, proposing solutions that improved code quality and reduced overall maintenance costs for the healthcare application over time.\nAssisted in project planning and agile ceremonies to facilitate efficient project execution and promote team collaboration, resulting in timely feature releases and system upgrades."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Python, Bash\n\n**Cloud Services**: AWS (EKS, IAM, Networking, Scaling Patterns)\n\n**Containerization**: Docker, Kubernetes, Helm\n\n**Infrastructure as Code**: Terraform\n\n**Monitoring & Observability**: Prometheus, Grafana, ELK stack\n\n**CI/CD Tools**: Jenkins, GitHub Actions\n\n**API Technologies**: REST, GraphQL\n\n**Database**: SQL, NoSQL\n\n**Other**: Messaging (Kafka, RabbitMQ), Caching (Redis), Load Balancing, Performance Tuning, Incident Management",
+  "apply_company": "PawaPay",
+  "method": "Tymon"
+}

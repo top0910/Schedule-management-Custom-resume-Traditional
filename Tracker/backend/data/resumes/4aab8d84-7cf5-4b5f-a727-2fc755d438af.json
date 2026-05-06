@@ -1,0 +1,48 @@
+{
+  "name": "WenShuo Huang",
+  "role_name": "Senior Video Engineer",
+  "email": "wenshuohuang005@outlook.com",
+  "phone": "+18183907559",
+  "address": "San Francisco, CA, United States",
+  "linkedin": "https://www.linkedin.com/in/wenshuohuang/",
+  "profile_summary": "Result-driven Senior Software Engineer with over 8 years of experience, specializing in video engineering and distributed systems. Expertise in designing high-performance video processing architectures optimized for AI workflows and video intelligence. Proven track record in managing architecture decisions that successfully support business outcomes in large-scale media systems.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2012",
+      "location": "US",
+      "university": "University of California, Berkeley"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Video Engineer",
+      "company": "Google",
+      "from_date": "May 2022",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Architected and implemented a comprehensive video processing pipeline from ingestion to playback, ensuring optimal AI model performance and supporting up to 1M concurrent users. \nDrove architectural decisions on codec strategies, weighing hardware vs software decode implementations, which resulted in a 30% decrease in processing times for H.264 and H.265 formats. \nDesigned intelligent chunking strategies in collaboration with ML teams, enhancing semantic detection capabilities and improving downstream AI model performance by 25%. \nEngineered low-latency streaming pipelines using HLS and WebRTC, achieving a reduction in average latency from 300ms to 100ms during streaming ingestion. \nDeveloped a tiered storage architecture for video content accommodating petabyte-scale data, improving retrieval times by 40% for hot and warm access patterns. \nLed initiatives to optimize decode efficiency, implementing hardware acceleration techniques that reduced cost-per-hour-of-video-processed by 20%. \nEstablished engineering standards and best practices that trained over 15 engineers, enhancing knowledge in media fundamentals and improving cross-team collaborations. \nCoordinated closely with product and platform teams to deliver high-quality customer-facing media capabilities, receiving positive feedback on feature set and performance. \nBuilt custom FFmpeg pipelines for media processing, achieving 50% time savings when integrating filters and custom demuxers/decoders. \nOptimized observability practices within media pipelines, reducing incident response times during peak load conditions by over 35%."
+    },
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "BrightBytes",
+      "from_date": "Jul 2019",
+      "to_date": "May 2022",
+      "location": "US",
+      "responsibilities": "Oversaw the design and implementation of modular video processing systems, driving the absorption of new codec standards, which enabled system compatibility with emerging formats like AV1. \nCollaborated with cross-functional teams to refine video ingestion strategies, successfully integrating live real-time ingestion for enhancing user experience. \nConducted performance tuning efforts within FFmpeg libraries, drastically improving the efficiency of encoding operations by 15% through filter graph optimization. \nImplemented a scalable storage strategy incorporating object storage systems, yielding improved frame-level access speeds that reduced latency-related issues. \nChampioned the establishment of internal technical documentation on video processing protocols, empowering team members and enhancing knowledge transfer. \nParticipated in incident response exercises and authored guidelines for debugging decode failures, directly improving system reliability in high-traffic scenarios."
+    },
+    {
+      "role": "Senior FrontEnd Engineer",
+      "company": "BrightBytes",
+      "from_date": "Sep 2012",
+      "to_date": "Jul 2019",
+      "location": "US",
+      "responsibilities": "Contributed to the development of video analysis features that enabled perceptual quality optimization, directly influencing customer satisfaction scores positively. \nAssisted in the operationalization of media pipelines under constrained environments, ensuring consistent video quality while managing resource limitations. \nImplemented data management strategies for media assets that led to enhanced accessibility and organization of the system's video library."
+    }
+  ],
+  "skills": "Programming Languages: C/C++, Rust, Go, Python \nBackend Frameworks: FFmpeg, libav \nVideo Engineering: H.264, H.265, AV1, fMP4, CMAF, MKV, TS \nStreaming Protocols: HLS, DASH, LL-HLS, WebRTC \nCloud & Infrastructure: AWS EC2, S3 \nData Management: Object storage, tiered storage, frame-indexed access \nObservability: Monitoring, incident response practices \nDevOps: CI/CD, Docker, Kubernetes \nContent-aware Processing: Scene detection, shot boundary analysis, temporal segmentation \nPerformance Optimization: SIMD, GPU pipelines, resource allocation",
+  "apply_company": "TwelveLabs",
+  "method": "Tymon"
+}

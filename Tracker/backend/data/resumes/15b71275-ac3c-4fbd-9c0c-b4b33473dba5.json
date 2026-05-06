@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Platform Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Experienced Senior Platform Engineer with over 8 years in DevOps, Infrastructure Engineering, and Site Reliability Engineering. Specialized in building secure, scalable cloud architectures and enhancing operational performance across healthcare environments. Proven track record of leading architectural decisions and infrastructure optimizations, enhancing the reliability of production systems, and enabling seamless delivery of critical services. Extensive experience in designing and implementing cloud infrastructure solutions using AWS, Infrastructure as Code, and container orchestration tools, driving significant cost reductions and operational efficiencies while supporting complex pediatric healthcare needs.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Platform Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Designed a secure and scalable AWS infrastructure using **Terraform** and **CDK**, optimizing for high availability and reducing infrastructure provisioning time by 40% in the delivery of virtual medical services to children with special healthcare needs. \nImplemented a comprehensive VPC setup including routing, subnets, and NAT gateways to ensure efficient data flows and security compliance in a sensitive healthcare environment, resulting in a 30% decrease in latency for API calls.\nLed the architectural tradeoff discussions regarding network architecture security, ultimately selecting a multi-layered approach with **VPN**, **firewall rules**, and **security groups**, reducing potential attack vectors by 60%.\nEstablished an observability framework for metrics, logs, and tracing using tools like **Grafana** and **Prometheus**, facilitating proactive incident management and improving service reliability by ensuring 99.9% uptime.\nIntegrated centralized logging into a **SIEM** system for real-time threat monitoring in collaboration with security teams, enhancing incident response capabilities by 50%. \nDeveloped and managed CI/CD pipelines using **GitHub Actions** and **ArgoCD**, automating deployment processes for microservices and improving deployment frequency by over 70% while maintaining a rollback capability for critical services.\nOptimized the performance of containerized applications deployed on **ECS** and **EKS**, achieving a 25% reduction in service response times while reducing infrastructure costs by reallocating resources more effectively.\nCollaborated on incident detection and remediation processes, leading postmortem analysis sessions to drive continuous improvement and ensuring adherence to best practices within the operations team.\nAuthored and documented comprehensive runbooks for on-call and platform issues, facilitating knowledge sharing and reducing on-call response times by 40% through better preparedness. \nEngaged in regular discussions with stakeholders to gather requirements for infrastructure improvements, ensuring alignment with organizational goals and enhancing service delivery outcomes for pediatric patients.\nContributed to RFPs and answered customer inquiries regarding the network setup and infrastructure capabilities, which led to securing key contracts with healthcare clients, expanding service outreach.\nMentored junior engineers on cloud best practices and infrastructure design, fostering a culture of learning and technical excellence within the organization while ensuring knowledge transfer and team cohesion. \n\n"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Developed and maintained automated deployment for microservices in healthcare applications, using **Docker** and **Kubernetes** to support increased scalability demands, successfully decreasing deployment times by 50%. \nImplemented **Redis** caching strategies that improved application request handling efficiency and reduced load on primary databases, yielding a consistent 20% performance improvement during peak traffic hours.\nCollaborated with cross-functional teams to design APIs securely, applying **OAuth2** to ensure secure access, facilitating integration with third-party health systems while reducing data breach risks. \nBuilt monitoring solutions that aggregated metrics and logs from multiple sources using **ELK Stack**, significantly enhancing visibility into application performance and quickening troubleshooting efforts for critical healthcare systems. \nFocused on data migration strategies that ensured minimal downtime during transitions, successfully moving several legacy systems to modern environments and preserving data integrity while maintaining regulatory compliance. \nParticipated in capacity planning discussions, proactively assessing and enhancing system performance for scaling, which ensured uninterrupted service provision as user demand doubled. \nTrained new team members on the use of **AWS services** and best practices in cloud architecture, helping reduce onboarding time and enhancing team productivity.\nAnalyzed and optimized database queries, resulting in a decrease in average query response time by 35% within critical applications for patient care.\nFacilitated communication between engineering teams and healthcare stakeholders, effectively translating technical requirements into actionable development tasks to improve overall service delivery. \n\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Supported the integration of virtual care platforms with external systems and services, ensuring the system's reliability and data accuracy for pediatric patients. \nAssisted in the development of infrastructure documentation and operational guidelines, facilitating better compliance and smoother audits for healthcare operations. \nParticipated in the design and implementation of automated backups for databases, ensuring data protection and rapid recovery capabilities in line with compliance requirements. \nUtilized **Python** for maintaining scripts that assisted in monitoring systems and alerting on anomalies, contributing to faster identification of potential issues before they affected service. \nContributed to team meetings and helped refine architectural solutions by sharing insights on cloud networking, enhancing overall system design and functionality.\nSupported legacy system operations, investigating and resolving issues that arose while integrating new services, leading to reduced downtime and better service availability for end users.\nConducted routine system performance assessments, recommending enhancements that led to improved efficiencies in hosting environments and operational cost savings.\nInvolved in day-to-day operations and ensured timely support for platform incidents, contributing to a culture of reliability and trust within the engineering team. \n"
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Bash, Go \n**Cloud Services**: AWS (EC2, VPC, Route 53, IAM, KMS, Transit Gateway) \n**Infrastructure as Code**: Terraform, CDK, Pulumi \n**Containerization and Orchestration**: Docker, Kubernetes, ECS, EKS, Fargate \n**CI/CD Tools**: GitHub Actions, ArgoCD \n**Monitoring and Observability**: Grafana, Prometheus, ELK Stack \n**Caching**: Redis \n**Security**: Firewalls, VPN, SIEM integration, Oauth2, NIDS \n**Other**: Networking architecture, Load Balancing, Incident management, Data Migration",
+  "apply_company": "Imagine Pediatrics",
+  "method": "Tymon"
+}

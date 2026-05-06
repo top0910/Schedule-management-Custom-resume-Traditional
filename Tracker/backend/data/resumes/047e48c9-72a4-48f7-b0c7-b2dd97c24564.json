@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Frontend Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Frontend Engineer with 9+ years of comprehensive experience specializing in **React**, **TypeScript**, and modern frontend technologies. Proven track record in developing responsive applications utilizing **HTML5**, **CSS3**, **MobX**, and **Redux** to create user-centric design systems. Committed to implementing **CI/CD** practices and conducting thorough **Unit Testing**, **Integration Testing**, and **End-to-End Testing** to ensure high-quality deliverables. Adept at collaborating in cross-functional teams, leveraging accessibility standards, and maintaining version control to drive project success. Passionate about utilizing **AI Tools** and **GraphQL** for enhanced data visualization solutions.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Frontend Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Led the design and development of a web-based customer management platform using **React** and **TypeScript**, achieving a 25% increase in user satisfaction.\nEngineered a dynamic and responsive architecture utilizing **HTML5**, **CSS3**, and **Responsive Design** principles to create an intuitive user interface.\nImplemented CI/CD pipelines on **Azure DevOps**, enhancing deployment efficiency by 40% through automation.\nDeveloped robust and scalable web applications by integrating state management libraries such as **MobX** and **Redux**.\nCrafted high-quality code with a focus on unit, integration, and end-to-end testing, ensuring maintainability and reliability of the platform.\nUtilized **D3.js** and **Three.js** to develop a reporting engine for engaging and interactive data visualizations.\nIntegrated JWT-based authentication mechanisms to enhance security in user session management.\nCollaborated closely with UX/UI teams to refine design systems, adhering to **Accessibility Standards** that improve usability for all users.\nFacilitated version control best practices, ensuring seamless collaboration across cross-functional teams and maintaining code integrity.\nEngaged in continuous improvement of the product by employing AI tools and staying updated with the latest trends in **Data Visualization** and responsive development.\nMonitored system performance to optimize load times and system resilience, resulting in improved application efficiency.\nContributed insights and strategic planning for long-term architectural decisions and application scalability.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed a cloud-based project management tool using **React**, **Typescript**, and **.NET Core**, leading to a **15%** increase in team collaboration efficiency.\nCreated a microservices architecture with RabbitMQ for task orchestration and Apache Kafka for handling event-driven data streams, enhancing system scalability.\nIntegrated Redis as a caching layer to reduce latency in frequent API calls, resulting in a **25%** boost in system performance.\nDeveloped RESTful APIs with **.NET Core** and integrated them with a **PostgreSQL** database for real-time data access.\nBuilt and maintained **ReactJS** and **Tailwind CSS** components, yielding a **25%** improvement in user engagement on the platform.\nLed the effort to implement **CI/CD** pipelines using **GitHub Actions**, reducing production deployment errors by **30%**.\nManaged **MSSQL** and **MySQL** databases for data storage and retrieval, optimizing queries for better performance.\nCollaborated closely with stakeholders to define system requirements and development timelines, ensuring timely project delivery.\nCreated custom charts and graphs using **D3.js** for interactive project status tracking and reporting.\nConducted code reviews and mentorship sessions with junior developers, improving team productivity.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed dynamic user interfaces utilizing **React** and **TypeScript**, enhancing the overall frontend experience and achieving a user satisfaction score increase of 25%.\nImplemented state management solutions using **Redux** and **MobX**, improving data handling efficiency by 30%.\nCreated responsive and visually appealing web applications adhering to **HTML5** and **CSS3** standards, significantly improving user engagement metrics.\nContributed to the establishment of a **CI/CD** pipeline, reducing deployment time by 40% through automated testing and build processes.\nDesigned and executed unit and integration tests, achieving a code coverage of over **85%**, thus enhancing software reliability and quality.\nCollaborated with cross-functional teams to develop a comprehensive **Design System**, streamlining UI consistency across applications and increasing development speed by 20%.\nParticipated in code reviews and daily standups, promoting adherence to accessibility standards and improving team collaboration efficiency.\nProduced high-quality technical documentation and user guides for internal systems, optimized for knowledge sharing across teams, and achieved a reduction in training time for onboarding new developers.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "Programming Languages: HTML5, CSS3, JavaScript, TypeScript, Python\n\n\tBackend Frameworks: NodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n\tFrontend Frameworks: ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS, MobX, Redux, Responsive Design, Design Systems, Accessibility Standards\n\n\tAPI Technologies: RESTful API, GraphQL\n\n\tServerless and Cloud Functions: AWS, Azure, CI/CD pipelines\n\n\tDatabases: MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n\tDevOps: CI/CD, Version Control (Git, GitHub)\n\n\tCloud & Infrastructure: AWS, Azure\n\n\tOther: UX/UI Design, Testing Tools (NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest), Unit Testing, Integration Testing, End-to-End Testing, Data Visualization, Blockchain (Solidity, Ether.js, Web3.js, Ethereum), AI Tools",
+  "apply_company": "Blockdaemon"
+}

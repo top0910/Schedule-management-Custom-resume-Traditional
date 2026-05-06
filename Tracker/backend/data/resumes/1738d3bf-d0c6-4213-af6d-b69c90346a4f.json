@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Analytics Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior Analytics Engineer with 9+ years of experience in data modeling and analytics. Proven expertise in **dbt**, **BigQuery**, and **SQL** to drive data insights and optimize processes. Proficient in **Looker** and **LookML** for effective data visualization and reporting. Strong collaboration skills, adept at engaging with stakeholders to ensure alignment on project goals. Demonstrated success in implementing testing strategies and using **GitHub Actions**, **Fivetran**, and **Airflow** to streamline workflows and enhance data pipeline efficiency. Committed to delivering robust analytics solutions that empower decision-making and drive business growth.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Analytics Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Designed and developed data modeling frameworks using **dbt** and **BigQuery**, enhancing data reporting quality by 25%.\nImplemented robust SQL queries for data extraction and transformation, resulting in a 30% improvement in reporting efficiency.\nUtilized **Looker** for creating dynamic dashboards, facilitating data visualization and stakeholder management across teams.\nDeveloped efficient **LookML** models to streamline data analysis, reducing model complexity by 20%.\nCollaborated closely with cross-functional teams to gather requirements and deliver impactful analytics solutions that meet business objectives.\nDesigned CI/CD workflows using **GitHub Actions**, expediting deployment processes and reducing errors by 35%.\nAutomated data pipelines with **Fivetran** and **Airflow**, enhancing data ingestion reliability and speed by 40%.\nLed testing strategies to ensure data integrity and reliability, decreasing data-related issues by 50%.\nConducted workshops for stakeholders to improve data literacy and promote better data usage practices within the organization.\nUtilized agile methodologies for project management, ensuring timely delivery of analytics projects while maintaining high-quality standards.\nEmployed problem-solving techniques to address data discrepancies, leading to a 30% reduction in troubleshooting time.\nMaintained strong collaboration with UX/UI teams to enhance the usability of data tools, resulting in a better user experience.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Developed and optimized **SQL** queries for **PostgreSQL** and **MSSQL** databases, enhancing data retrieval efficiency and supporting real-time analytics.\nUtilized **BigQuery** for large-scale data processing, improving data handling capabilities during project cycles.\nImplemented **GitHub Actions** for CI/CD pipelines that minimized deployment errors by **30%**, ensuring seamless integration and delivery.\nCollaborated with cross-functional teams to define project requirements, enhancing **stakeholder management** and improving overall project delivery timelines.\nCreated dynamic data models and visualizations using **Looker** and **LookML**, driving better insights for decision-making processes.\nDesigned and implemented data pipelines using **dbt** and **Fivetran**, resulting in a **25%** increase in reporting efficiency and accuracy.\nEnhanced team collaboration through regular updates and feedback sessions, leading to a significant improvement in project execution.\nConducted knowledge sharing and mentorship sessions focusing on **testing strategies** and best practices, bolstering team skills and productivity.\nLed efforts to establish robust data modeling practices, ensuring that the architecture supported future scalability and performance goals.\nEmployed **Airflow** for orchestrating data workflows, significantly streamlining processes and increasing operational efficiency.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Utilized **BigQuery** and **dbt** for data processing and analysis, contributing to data modeling and improving data accessibility by 30%.\nDeveloped and maintained SQL queries to efficiently manage customer datasets, resulting in a 25% reduction in query execution time.\nCollaborated with stakeholders to define data requirements and implement analytical solutions, ensuring clarity in project objectives and timelines.\nImplemented **Looker** reports and dashboards using **LookML**, enabling enhanced data visualization for strategic decision-making.\nWorked closely with the DevOps team to automate deployment processes using **GitHub Actions**, leading to a 40% increase in deployment efficiency.\nProvided support for integrating external data sources through **Fivetran**, allowing seamless data ingestion for analytics purposes.\nParticipated in code reviews and testing strategies to uphold coding standards and project goals, fostering a culture of collaboration.\nContributed to team documentation and knowledge sharing, improving onboarding processes for new team members.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tPython, SQL, TypeScript\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks**\n\tHTML, CSS, JavaScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, BigQuery, dbt, Looker, LookML\n\n**Data Engineering**\n\tFivetran, Airflow, data modelling\n\n**DevOps**\n\tAWS, Azure, CI/CD pipelines, GitHub Actions\n\n**Cloud & Infrastructure**\n\tCloud Services (AWS, Azure)\n\n**Testing Tools**\n\tNUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, testing strategies\n\n**Messaging & Caching**\n\tApache Kafka, RabbitMQ, Redis\n\n**Other Skills**\n\tUX/UI Design, Git, GitHub, collaboration, stakeholder management, problem-solving, Blockchain (Solidity, Ether.js, Web3.js, Ethereum)",
+  "apply_company": "Pleo"
+}

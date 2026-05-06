@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Go Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in building resilient distributed systems and high-performance backends. Proven expertise in system architecture, focusing on security-first principles and establishing best practices. Experienced in designing and implementing scalable microservices and API-driven solutions within the AI and technology domains. Demonstrated ability to optimize system performance while maintaining high concurrency and data consistency, contributing to enterprise-grade solutions.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Go Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented a secure, microservices-based architecture using **Go** to support an AI Assistant. This system handles high concurrency by managing thousands of simultaneous API requests, resulting in a secure and efficient interaction protocol. \nEngineered durable execution layers and designed for fault tolerance, enhancing system uptime by reducing latency during peak demand by 30%. \nLed architectural trade-off discussions that determined the use of **Kubernetes** for orchestrating GPU clusters while achieving an average GPU utilization rate of 85%, thus maximizing resource efficiency. \nDeveloped a multi-layered API security framework using **OAuth2** and implemented PII data protection measures, resulting in a 40% decrease in potential data leak incidents. \nSpearheaded the integration of **LangSmith** into the RAG evaluation backend, providing real-time observability, which improved the traceability of model behavior by 25%. \nImplemented a series of optimized **Go routines** within the services, enhancing memory management and achieving a reduction in overall memory footprint by 20%, while maintaining high throughput. \nConducted extensive mentoring sessions with junior engineers on secure coding practices and **Kubernetes** management; directly contributed to the upskilling of 5 engineers, solidifying team capabilities in these areas. \nOversaw continuous integration and deployment pipelines using **GitHub Actions**, reducing deployment time by 50% while enhancing team productivity. \nCrafted policies using **Open Policy Agent** to enhance access controls for sensitive operations while reducing administrative overhead during credential management. \nExecuted performance benchmarks during critical testing phases, establishing a baseline for latency, which allowed for proactive capacity planning resulting in uptime SLA improvements. \nDesigned API endpoints considering optimal connection handling, achieving a 99.9% success rate in API request responses even during traffic spikes. \nLeveraged **vLLM** together with **llm-d** for local model performance tweaks; achieved a reduction in “Time to First Token” by 15% under concurrent load conditions. \nBuilt comprehensive documentation and training material for all aspects of the microservices architecture to streamline onboarding processes. \nIntegrated observational tooling to enhance logging and monitoring visibility, leading to proactive error management which reduced critical outage incidents by 30%. \nDeveloped and executed software testing strategies incorporating unit and integration testing practices focused on durability and resilience against failures to maintain operational excellence."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Engineered backend services for healthcare applications, focusing on high-performance and secure data handling through **Go** and **Docker** containers. Led efforts to optimize APIs for secure and authenticated access, improving data retrieval speed by 20% without compromising security protocols. \nCollaborated closely with data scientists to implement machine learning models, incorporating API gateway strategies for seamless access to predictive analytics, which resulted in improved client engagement. \nEnhanced application reliability through comprehensive monitoring strategies using tools such as **Prometheus**; achieved a 15% reduction in downtime due to proactive error detection. \nParticipated in architectural discussions that integrated microservices for better scalability, resulting in an overall performance improvement of 25% in transaction handling capacity. \nImplemented CI/CD pipelines through **Jenkins**, streamlining deployment processes which cut down release cycles by 30%, thus accelerating feature rollout timelines. \nManaged database interactions through well-optimized queries and indexing strategies, achieving a 50% reduction in query execution time on critical data sets. \nMentored junior developers in best practices for building scalable applications, fostering an environment of continuous improvement and learning within the team. \nOversaw the transition of existing applications to a microservices architecture, leading to improved system maintainability and operational costs reduction. \nDefined testing frameworks to ensure high-quality code delivery, which led to a significant decrease in post-release defects in applications. \nFocused on service level agreements (SLAs) and operational metrics to ensure compliance with industry standards, resulting in improved customer trust and satisfaction."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of healthcare software solutions utilizing **Go** and **Redis** for caching, which resulted in enhanced data retrieval speeds. Developed and maintained server-side applications ensuring they met performance requirements  for real-time data processing. \nEngaged in cross-functional team meetings to align technology initiatives with healthcare compliance standards, mitigating risks and improving product quality by understanding regulatory constraints. \nInvolved in deploying and managing containerized applications using **Docker**, leading to an efficient shared development environment and simplifying deployment processes. \nImplemented unit and integration testing using **Ginkgo** for continuous quality assurance, ensuring application performance and reliability. \nUtilized **Git** for version control and facilitated code reviews enhancing team collaboration and maintaining code quality. \nParticipated in optimizing existing code, achieving significant performance enhancements, which resulted in improved application responsiveness for end-users. \nAssisted with system architecture improvements that fostered better data consistency and reliability, thus improving overall operational performance. \nIntegrated logging and monitoring solutions, improving response times to system faults by providing detailed insights into application behavior. \nCollaborated with teams to troubleshoot production issues, leading to faster resolution times and increased system stability."
+    }
+  ],
+  "skills": "Programming Languages: Go, Python \nBackend Frameworks: **Go** Frameworks (Gorilla, Gin) \nAPI Technologies: OAuth2, RESTful APIs, gRPC \nServerless and Cloud Functions: Kubernetes, **Docker** \nDatabases: Redis \nDevOps: GitHub Actions, Jenkins, CI/CD pipelines \nCloud & Infrastructure: AWS (EC2, RDS, S3) \nAI Technologies: vLLM, llm-d \nObservability: LangSmith, Arize, Prometheus \nSecurity: Open Policy Agent, security-layer architecture",
+  "apply_company": "KissMyButton",
+  "method": "Tymon"
+}

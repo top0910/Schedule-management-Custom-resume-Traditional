@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Fullstack Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Fullstack Engineer with over 8 years of experience specializing in backend development and system architecture for high-throughput SaaS platforms. Demonstrated expertise in designing and implementing robust systems across the e-Mobility domain, particularly in developing transaction hubs and integrating modern protocols like OCPI. Capable of leading architectural discussions to modernize legacy systems towards microservice-oriented architectures while ensuring scalability and reliability.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Fullstack Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Developed a highly scalable, **Symfony**-based backend that serves as the core of the organization’s e-roaming and transaction hub, processing over 10 million transactions monthly.\nDesigned and implemented e-roaming integrations using industrial protocols such as **OCPI**, which connected over 200 charging networks across Europe, enhancing service availability and interoperability.\nArchitected a gradual migration from a monolithic system to a microservices architecture, reducing deployment time by 40% while increasing system reliability through effective CI/CD practices using **Github Actions**.\nCrafted and maintained versioned, **RESTful APIs** ensuring strict adherence to **OAuth2** security standards and implementing rate limiting to enhance service stability under peak load conditions.\nExecuted event-driven architecture principles, utilizing **Kafka** for message queuing, ensuring a responsive system capable of handling high concurrency while maintaining data consistency.\nDeployed **Redis** caching strategies to optimize data retrieval times, resulting in a 50% reduction in response latency across various services.\nParticipated actively in system architecture discussions that shaped the future of the company's SaaS ecosystem, influencing technical decisions and improving team workflows through knowledge sharing sessions.\nMentored a team of 5 engineers, establishing architecture design standards and best practices, resulting in improved code quality and reduced technical debt by 30%.\nImplemented security mechanisms through layered architecture, utilizing **API Gateway** for access management, thus reducing security risks associated with system vulnerabilities.\nUtilized **Docker** and **Docker Compose** to containerize microservices, ensuring consistent environments and streamlined deployment processes across multiple stages of development.\nDesigned system observability using **Grafana** and **Prometheus** for real-time monitoring and alerting, significantly reducing mean time to recovery (MTTR) during outages.\nEngaged in performance optimization of data access patterns, achieving 3x speed improvements by utilizing effective SQL indexing strategies.\nImplemented horizontal scaling techniques which effectively managed traffic increases by 200% without degradation of service.\nDeveloped testing strategies incorporating **Jest** and **PHPUnit** to automate unit and integration testing, enhancing code reliability and maintainability.\nContributed to improving API documentation quality through **OpenAPI**, which enhanced developer productivity by providing clear integration guidelines for service consumption.\nLed the architectural planning for an enhanced event-driven ecosystem shift, which is expected to increase transaction processing efficiency by 25% over the next fiscal year."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Enhanced system performance and resilience in a healthcare consulting environment by implementing microservices that improved data processing speeds in patient management applications.\nCollaborated in cross-functional teams to develop business logic in **PHP**, reducing transaction processing time by 30% for a high-volume patient registration service.\nFacilitated the migration to **Docker**-based infrastructure, leading to a streamlined deployment process and consistent development environments, cutting deployment time in half.\nContributed to the development of RESTful APIs with a focus on clean design principles, ensuring low latency operation and ease of integration for third-party services.\nActively participated in architectural discussions that shaped scalable healthcare applications capable of handling large datasets while remaining compliant with data protection regulations.\nImplemented caching strategies using **Memcached**, which improved response times for frequently accessed data, directly enhancing user experience for healthcare applications.\nDesigned and executed automated tests with **PHPUnit**, increasing code coverage to 80% and greatly reducing bug incidents in production environments.\nWorked on performance tuning and optimization of SQL queries, which reduced database query times from average of 200ms to under 50ms, improving overall system throughput.\nContributed to improving system reliability by introducing CI/CD practices with **Jenkins**, which decreased deployment failures by 20%.\nTrained junior developers on best practices for API development and microservices architecture, fostering a culture of knowledge sharing and continuous learning."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Participated in the development of a patient information system utilizing **Symfony**, enhancing data management capabilities in a healthcare setting by streamlining user workflows.\nInvolved in designing and creating REST APIs that facilitated seamless data exchange between the organization and external partners, ensuring high availability and security.\nAssisted in implementing effective data validation strategies that increased data integrity and reduced error rates in patient records processing.\nUtilized **Vue.js** for front-end enhancements, leading to a more intuitive user experience for healthcare professionals accessing critical patient data.\nEngaged in team-based agile methodologies, contributing to sprint planning and retrospectives, which enhanced team dynamics and project outcomes.\nCollaborated with database teams to ensure optimal indexing and query performance, minimizing data retrieval times for essential transactional processes.\nDeveloped essential backend components, focusing on maintainability and performance in transaction-heavy applications, contributing to system stability under load.\nParticipated in initiatives to shift legacy systems towards a more modern microservices approach, helping to define key architectural patterns that benefited future projects."
+    }
+  ],
+  "skills": "**Programming Languages**: PHP, JavaScript, SQL\n**Backend Frameworks**: Symfony\n**Frontend Frameworks**: Vue.js, Nuxt.js\n**API Technologies**: REST\n**DevOps**: Docker, Docker Compose, CI/CD\n**Cloud & Infrastructure**: AWS\n**Messaging Technologies**: Kafka, RabbitMQ\n**Data Stores**: Redis, SQL databases\n**Observability Tools**: Grafana, Prometheus\n**Other**: Event-driven Architecture, Agile methodologies",
+  "apply_company": "chargecloud",
+  "method": "Tymon"
+}

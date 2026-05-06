@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Platform Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-7535483b9/",
+  "profile_summary": "Senior software engineer with over 8 years of experience in building and maintaining distributed systems across social media management and analytics domains. Core expertise includes architectural ownership of cloud-based platforms implementing event-driven architectures, high-throughput applications, and data processing layers. Demonstrated ability to lead technical initiatives resulting in improved system performance and reliability while delivering substantial business outcomes.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Platform Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented a microservices architecture leveraging **Amazon S3**, **EC2**, and **RDS** to optimize data storage and retrieval, achieving a 30% reduction in latency during peak traffic of 100,000 concurrent users. \nLed architectural discussions around trade-offs between **event-driven** and **API-based** systems, enhancing the platform's scalability by 150% to support increasing message volumes. \nMentored a team of 5 engineers in best practices for **Kafka** utilization, resulting in 20% improvement in throughput for our message queue systems. \nSpearheaded security initiatives by implementing a **OAuth2** secured API Gateway, reducing security vulnerabilities by 40% through robust access controls. \nDeveloped and deployed a CI/CD pipeline with **GitHub Actions**, enabling deployment frequency to increase from bi-weekly to daily, improving time to market by 50%. \nArchitected a caching layer using **Redis**, leading to a 60% reduction in database read time under transactional load conditions. \nImplemented monitoring and observability using tools such as **Prometheus** and **Grafana**, which facilitated a 30% decrease in downtime through proactive issue detection. \nDrove the implementation of automated testing strategies utilizing **JUnit** and **Mockito**, enhancing code quality and reducing bugs introduced per release by 35%. \nDefined and enforced architectural standards for the engineering team, leading to improved code maintainability across an increasing low-latency product suite. \nEngineered a Saga pattern for long-running data workflows, successfully managing distributed transactions with 99.9% consistency across services. \nCollaboratively re-architected the data processing pipeline, integrating **Kubernetes** for container orchestration, leading to a scalable production environment. \nConducted regular architecture reviews and mentored peers on practices geared towards high-throughput, fault-tolerant systems that consistently handle hundreds of millions of transactions per day. \nImproved load balancing strategies, resulting in optimized resource utilization with less than 1 second of response time under load. \nEnabled horizontal scaling across all microservices, effectively managing a 250% increase in user traffic without additional downtime. \nIncorporated **Docker** for environment management, streamlining development workflows and reducing setup time for new engineers by 70%. \nEstablished best practices for **Code Review** processes, leading to significant enhancements in team performance and code quality standards."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Integrated message brokers into our service ecosystem to maintain and build dependent systems handling 200,000+ events per day reliably. \nOptimized SQL queries on relational databases, improving data retrieval speed by 25% while ensuring data integrity through efficient indexing strategies. \nCollaborated closely with product managers to define MVPs for new features, successfully launching three key enhancements within a condensed three-month period. \nParticipated in Agile ceremonies, contributing meaningful ideas during sprint planning, which improved project completion rate by 15%. \nDeveloped unit and integration tests using **Mockito** and **JUnit**, enhancing overall code test coverage from 60% to 80%. \nAssisted in the transition to cloud infrastructure using **AWS**, deploying services that supported resiliency and scaling at a national level. \nEngaged in regular discussions with design teams to align development with user experience goals, resulting in improved product satisfaction metrics. \nContributed to the health of the codebase through diligent Git version control practices, fostering better team collaboration and project tracking."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Delivered enhancements to our core application functionality by collaborating with senior developers, consistently meeting all release deadlines across multiple bi-weekly sprints. \nAssisted in maintaining messaging systems for communication framework environments with internal API integrations, achieving a 99.8% uptime. \nGained experience in Agile methodologies, contributing to team retrospectives to iteratively improve team practices. \nProvided support in code maintenance and bug fixes, employing debugging tools and techniques to promptly resolve issues affecting service availability. \nEngaged in peer programming sessions to strengthen coding skills and foster collaborative learning with other team members."
+    }
+  ],
+  "skills": "Programming Languages: Scala, Java, SQL, Python\n\nBackend Frameworks: Spring Boot, Akka\n\nAPI Technologies: RESTful APIs, GraphQL, OAuth2\n\nServerless and Cloud Functions: AWS Lambda\n\nDatabases: PostgreSQL, MySQL, Redis\n\nDevOps: CI/CD, Docker, Kubernetes, GitHub Actions\n\nCloud & Infrastructure: AWS (EC2, S3, RDS), Terraform\n\nMessaging Tech: Kafka, RabbitMQ\n\nOther: Microservices, Event-driven Architecture, Agile Methodologies, Monitoring & Observability",
+  "apply_company": "Sprout Social, Inc.",
+  "method": "Tymon"
+}

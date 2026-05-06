@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Systems Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Systems Engineer with over 8 years of experience specializing in embedded systems and hardware acceleration. Proven expertise in development and optimization of high-throughput, real-time processing systems. Demonstrated architectural ownership in designing embedded firmware for hardware accelerators and leading cross-functional teams to drive complex projects in telecommunications and connectivity domains.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Systems Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Developed and debugged MAPLE hardware accelerators, integrating Freescale B4860 platforms to enhance processing capabilities for 4G systems, which resulted in a 30% improvement in data transfer rates.\nLed architectural discussions regarding device driver implementations for SC3900 DSP cores, optimizing performance and ensuring seamless integration with existing systems, significantly reducing system latencies.\nDesigned and implemented DMA coordination mechanisms between master and slave components, improving memory access efficiency, and reduced processing bottlenecks during high-throughput operations.\nConfigured and troubleshot shared memory subsystems to ensure cache coherency between MAPLE accelerators and DSP cores, which eliminated performance issues and improved reliability of the system.\nDeveloped low-level device drivers for various MAPLE accelerators, ensuring robust communication with hardware for enhanced operational stability, leading to a 20% reduction in error rates.\nConducted performance analyses and debugging sessions to address memory corruption issues, improving system uptime and reliability by 15% through effective resolution of coherency problems.\nWorked closely with embedded firmware teams to design state machines for MAPLE modules, enhancing system functionality and providing more responsive operations.\nOptimized uplink scheduling strategies for MAPLE accelerators, ensuring efficient resource allocation and enabling support for concurrent processing on high-demand tasks.\nEngaged in rigorous testing of device drivers and firmware, leading to a successful deployment of firmware updates across all B4860 platforms with zero downtime.\nChampioned the integration of CoreNet Coherency Module by configuring and resolving conflicts within the system, achieving a significant enhancement in overall performance and stability during peak loads.\nCollaborated with DSP software teams to facilitate the deployment of new functionalities on the MAPLE systems, leading to an increase in feature-set completeness that drove business value.\nDefined architecture standards and developed roadmaps for system design, mentoring junior engineers and ensuring alignment with best practices within the embedded systems domain.\nImplemented observability tools and automated CI/CD pipelines that enhanced monitoring and deployment capabilities, leading to more predictable system updates and reduced mean time to recovery (MTTR).\n"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Engineered modifications to the MAPLE RISC micro-code, enhancing scheduling algorithms and state machine efficiency, which improved processing throughput and reduced latencies across various applications.\nAssisted in the debugging of hardware/software interactions for embedded systems, effectively resolving critical issues in real-time operational contexts, thereby ensuring the stability of telecommunications services.\nConducted evaluations of the MAPLE job scheduling processing workflows, and contributed to enhancements that aligned the system with emerging 4G standards, positioning the company as a leader in adaptive communication solutions.\nCollaborated with system engineering teams to design and implement architecture changes that supported evolving integration needs, resulting in smoother transitions between hardware and software components.\nPerformed comprehensive testing and troubleshooting of MAPLE hardware and software, reaching a failure mitigation rate of up to 25% compared to baseline performance metrics.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Participated in the development of embedded firmware for MAPLE systems, ensuring the successful execution of job configurations with minimal hardware interference and preserving system performance.\nContributed to system configuration efforts for SC3900 DSP cores, focusing on improving MMU setup processes which led to an increase in memory mapping reliability.\nImplemented basic debugging practices for minimal system hang scenarios, addressing operational inefficiencies and upgrading system frameworks to improve response times under load conditions.\n"
+    }
+  ],
+  "skills": "Programming Languages: C, C++, Python\nEmbedded Systems: B4860, SC3900, MAPLE\nHardware Protocols: DMA, MMU Configuration, AXI Interfaces\nDevelopment Tools: Version Control (Git), Debugging Tools (GDB)\nCloud & Infrastructure: AWS, Azure\nDevOps: CI/CD (Jenkins, GitHub Actions), Docker, Kubernetes\nObservability Tools: Grafana, Prometheus\nTesting: Unit Testing, Integration Testing, Performance Testing",
+  "apply_company": "ANDREW an Amphenol company",
+  "method": "Tymon"
+}

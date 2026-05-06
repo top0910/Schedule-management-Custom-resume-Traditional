@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior DevOps Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior DevOps Engineer with over 8 years of experience in delivering high-performance and scalable solutions within distributed systems. Proven track record in operating complex multi-cloud infrastructures, focusing on AWS environments, and implementing best practices in IaC and CI/CD methodologies. Expertise in architectural ownership and systems design, ensuring reliability and security across production-scale applications within the travel management domain.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior DevOps Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Led the design and implementation of a multi-account **AWS** infrastructure, optimizing resources across **EKS**, **RDS**, and **ElastiCache** environments, which supported over 2 million monthly active users, resulting in a 30% reduction in operational costs. \nOwned and maintained **Terraform** modules end-to-end, facilitating consistency through comprehensive module design, rollout, and deprecation, contributing to a streamlined infrastructure management process. \nImplemented GitHub Actions for CI/CD pipelines, automating application deployment and security scanning processes, achieving a deployment frequency increase from weekly to daily. \nInstrumented monitoring systems using **Sentry**, **CloudWatch**, and **Prometheus**, defining SLOs that directly addressed user pain points, which led to incident response times improving by 40%. \nEstablished a container vulnerability management strategy involving automated scheduled rebuilds of base images, ensuring compliance with critical CVE SLAs across all production images. \nDeveloped Kubernetes operations for **EKS**, focusing on resource tuning, **Helm** management, and RBAC, enhancing the stability of the systems by 25%. \nConducted root cause analyses on incidents and led post-mortem reviews, strengthening the incident response process and improving application uptimes. \nEngaged in ISO27001 compliance efforts, automating evidence collection and drift remediation to ensure alignment, which prepared the organization for successful audits. \nFostered a culture of blameless post-incident reviews, leading to actionable insights that decreased recurring issues by 15%. \nDrove initiatives to improve data security through layered security design strategies, including IAM roles and network configurations, significantly reducing security risks associated with data access. \nMentored junior engineers in best practices of infrastructure as code, leading knowledge-sharing sessions that improved the team’s delivery capabilities. \nDeveloped structured documentation processes to ensure all infrastructure changes adhered to compliance requirements, enhancing organizational readiness and accountability. \nOwned the roadmap for the DevOps team’s architectural decisions, prioritizing features that enhanced scalability and reduced system downtime. \nParticipated in design reviews, contributing to architectural tradeoffs discussions that balanced cost, performance, and security traits effectively. \nStreamlined CI/CD processes utilizing Docker and Kubernetes, enhancing the deployment process speed by integrating automation tools that loaded new features in less than half the typical time."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Designed and maintained cloud-based solutions within **AWS** focused on optimizing performance for high-demand **healthcare** applications, which increased system reliability under load conditions by implementing autoscaling strategies. \nLed the migration of legacy systems to a cloud-native architecture using **Terraform** and **Kubernetes**, resulting in a 50% decrease in operational expenditures. \nCollaborated with cross-functional teams to define and implement best practices for CI/CD, leveraging **GitHub Actions** to automate deployment processes enhancing release cycles by 60%. \nEnhanced data retrieval speed through effective **Postgres** database tuning strategies, which improved query response times from an average of 200ms to 80ms under peak load. \nImplemented monitoring solutions that yielded actionable insights into system performance, facilitating proactive interventions that increased overall application uptime to 99.9%. \nMentored junior developers on cloud principles and operation methodologies, fostering a culture of knowledge sharing and continuous improvement. \nUtilized incident response frameworks to address application performance issues promptly, improving response time metrics by implementing controlled incident review processes. \nDeployed **Elasticsearch** clusters to improve search and indexing functionalities within applications, resulting in a 40% increase in search efficiency for end-users. \nParticipated in security audits, shared insights into the configuration of infrastructure security measures that improved overall risk management across projects. \nConducted performance benchmarking for various utilities across platforms and actively contributed to better resources and architecture planning for operational efficiency."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Supported the deployment and management of applications using **Docker** and **Kubernetes**, which contributed to understanding container orchestration principles and streamlined application delivery. \nCollaborated with teams to integrate essential APIs, focusing on **RESTful** services that improved communication layers within the **healthcare** info-systems, enhancing user experience by reducing data entry times.  \nDeveloped testing strategies using industry-standard tools that improved code quality and application stability prior to production deployment, leading to a 20% reduction in post-release defects. \nEngaged in daily stand-ups with team members to ensure alignment on project deliverables, which fostered collaborative problem-solving and accelerative project timelines."
+    }
+  ],
+  "skills": "Programming Languages: Python, Go \nBackend Frameworks: Kubernetes, Docker \nAPI Technologies: RESTful Services, GraphQL \nDevOps: GitHub Actions, Terraform, CI/CD, IaC \nCloud & Infrastructure: AWS (EKS, RDS, ElastiCache), ElastiSearch \nMonitoring & Observability: Sentry, Prometheus, CloudWatch \nDatabases: Postgres, MongoDB \nSecurity: ISO27001 Compliance, Authentication, IAM \nOther: Infrastructure as Code, Incident Response, Auto-scaling",
+  "apply_company": "C Teleport",
+  "method": "Tymon"
+}

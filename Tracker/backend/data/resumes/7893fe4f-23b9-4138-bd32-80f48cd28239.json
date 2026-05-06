@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Software Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in the fintech domain. Proven capability in designing and implementing high-throughput, distributed systems while owning the software architecture and addressing complex engineering challenges. Expertise in building secure, scalable systems that integrate third-party APIs and leverage AI tooling responsibly for enhanced productivity. Committed to delivering maintainable, production-level code with a focus on system reliability and observability.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the architectural design and implementation of a distributed payment processing platform that successfully managed over 1 million transactions daily, ensuring high availability and low latency. Employed event-driven architecture, message queues using **Kafka**, and caching mechanisms with **Redis** to enhance performance and scalability.\nOversaw the complete software development lifecycle, incorporating CI/CD strategies with **Github Actions** and monitoring tools such as **Prometheus** to maintain system reliability and observability across microservices.\nDrove trade-off discussions to select appropriate technology stacks, balancing performance needs with maintainability, which resulted in a 30% reduction in API response times.\nMentored a team of 12 engineers, establishing architectural standards and guiding best practices in **Go**, which improved code quality across the entire codebase.\nDeveloped and maintained integrations with external fintech systems, enhancing the platform’s capabilities while ensuring compliance with security best practices that reduced vulnerability exposure by addressing the OWASP Top 10 risks.\nImplemented structured logging and distributed tracing to improve debugging and incident response times, leading to a reduction in Mean Time To Recovery (MTTR) by 50%.\nEngineered resilient API layers with versioning constraints and error handling mechanisms to ensure seamless communication with third-party services, significantly enhancing user experience.\nInitiated and drove the usage of AI-assisted development tools, critically evaluating generated code for correctness and alignment with project standards, effectively increasing productivity by 20%.\nDocumented technical architecture and operational procedures, creating clear architecture decision records (ADRs) that improved team knowledge sharing and onboarding processes.\nEnhanced system security through the implementation of TLS/HTTPS, certificate management, and focused threat modeling for high-risk components, reducing potential attack vectors.\nOptimized database performance through indexing strategies and database sharding, resulting in a 40% improvement in query response times for large datasets.\nIntroduced observability practices including metrics collection and alerting systems, thereby increasing system uptime to 99.99% over 12 months.\nFacilitated cross-team collaborations to gather requirements and feedback directly from stakeholders, ensuring the developed solutions met business needs and reduced time to market for features.\nArchitected a scalable containerized deployment using **Docker** and managed orchestration with **Kubernetes**, streamlining the deployment process and enabling horizontal scaling of services.\nLeveraged various performance analysis tools including **pprof** and **golangci-lint** to establish benchmarks and maintain high code quality, which contributed to consistent delivery of production-ready features."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Designed and implemented RESTful APIs for a healthcare application which supported 100,000 daily active users, focusing on system reliability and performance under peak loads. Integrated third-party service APIs, ensuring data consistency and resilience through strategic error handling and version control mechanisms.\nContributed to the establishment of CI/CD pipelines using **Jenkins**, facilitating rapid deployment cycles that improved the delivery of new features by 25%.\nImplemented session management and secure authentication mechanisms using **OAuth2**, enhancing user security and trust in application functionalities.\nImproved application performance through systematic profiling and code optimizations, leading to a 20% reduction in load times during high concurrency periods.\nCollaborated with cross-functional teams to define and document system functionalities and constraints, producing high-quality architectural documentation to align stakeholders around system capabilities.\nUtilized containerization principles using **Docker** for developing and isolating services, which enhanced the development workflow and reduced environment-specific bugs by 30%.\nParticipated in rigorous code reviews, instilling a culture of quality and maintainability within the team, resulting in a notable decrease in technical debt across the project.\nConducted root cause analysis during post-incident reviews to identify areas of improvement, enhancing system robustness and contributing to an overall 40% decrease in downtime incidents."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Developed and maintained a series of microservices for a healthcare management system, implementing business logic in **Node.js** and ensuring smooth interactions across services based on event-driven principles. Supported team activities in troubleshooting and debugging using tools such as **Postman** and **curl**, effectively resolving integration issues with third-party services.\nEngaged in peer code reviews and knowledge-sharing sessions to facilitate skill development within the engineering team, fostering an environment of continuous improvement. \nAssisted in gathering and clarifying project requirements in collaboration with end-users, which streamlined the development process and ensured the effective delivery of user-centric functionalities.\nBuilt automated testing procedures designed around TDD principles, enhancing code reliability and reducing the frequency of critical post-deployment bugs. Directed optimization initiatives that yielded improvements in processing speeds by 15% for key application features."
+    }
+  ],
+  "skills": "Programming Languages: Go, Node.js, Java \nBackend Frameworks: gin, chi, serverless \nAPI Technologies: REST, gRPC, OAuth2, JWT \nContainerization: Docker, Kubernetes \nCloud Services: AWS (EC2, ECS, RDS, S3) \nDevOps: Github Actions, Jenkins, CI/CD \nObservability: Prometheus, Grafana, Elasticsearch \nDatabase Technologies: PostgreSQL, MongoDB, Redis \nMessage Queues: Kafka, RabbitMQ \nSecurity: OWASP Top 10, TLS/HTTPS, input validation, secure coding practices",
+  "apply_company": "Advanced Payment Solutions",
+  "method": "Tymon"
+}

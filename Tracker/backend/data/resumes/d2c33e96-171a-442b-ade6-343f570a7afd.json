@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Software Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6296183bb/",
+  "profile_summary": "Senior Software Engineer with over 8 years of dedicated experience in building and scaling high-throughput systems and geospatial data processing platforms. Adept at defining system architectures, driving tradeoff discussions, and ensuring operational excellence in production-scale systems. Proven expertise in creating flexible, high-performance applications that power navigation solutions for large-scale users, with a focus on reliability and automation in the domain of location-aware services and navigation technologies. Extensive experience in leveraging modern C++, Linux, and distributed systems, driving data quality and improving processing efficiency significantly.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2009",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented a scalable routing data pipeline that processes raw geospatial data, optimizing tile generation to reduce processing times from days to hours, thereby improving overall system responsiveness and enhancing user navigation experiences.\nLed architectural decisions in redesigning microservices architecture, incorporating an event-driven pattern that facilitated seamless data integration and improved fault tolerance, contributing to a 40% increase in system reliability under high traffic conditions.\nDeveloped automated monitoring and observability tools using **Prometheus** and **Grafana**, providing real-time insights into system performance and enabling proactive incident resolution, significantly reducing downtime incidents to less than 1%.\nEstablished API gateway standards that enforced security protocols including **OAuth2** and ensured reliability through rate limiting and event-driven fallbacks, resulting in a substantial decrease in unauthorized access attempts.\nImplemented data caching strategies using **Redis**, which improved data retrieval times by 30% and contributed to better performance metrics under concurrent usage scenarios.\nMentored a team of 8 engineers on scalable system design principles, fostering an environment of knowledge sharing and continuous improvement, while also guiding them through the complexities of high-volume data processing challenges.\nConducted architectural trade-off discussions focusing on **cloud services** and messaging technologies like **Kafka**, leading to the integration of more efficient data flow mechanisms that supported high-availability requirements for navigation applications.\nUtilized infrastructure as code with **Terraform** to establish repeatable deployment processes that decreased setup time across environments by 50%, ensuring consistency and facilitating quick iterations in development.\nSpearheaded initiatives to integrate real-time traffic data into the routing pipeline, which enhanced routing accuracy and provided users with timely updates, impacting user engagement positively with a 25% increase.\nCollaborated with cross-functional teams to address challenges in data integrity and quality, successfully deploying automated systems that maintained a 99.9% data accuracy rate across all services.\nOptimized system configurations and deployment strategies for **Docker** and **Kubernetes**, leading to a 35% reduction in deployment times and increasing system resilience during peak loads.\nExecuted comprehensive testing strategies using **JUnit** and **CMake**, ensuring robust quality assurance across all developed components before production release, thus safeguarding against potential failures in routing solutions.\nChampioned the adoption of Agile methodologies within the development team, improving project velocity and promoting a culture of accountability and transparency in project tracking and delivery timelines.\nArchitected high-throughput event processing solutions using **CQRS** and **Saga** patterns, providing a resilient approach to handling complex workflows in user navigation services, reducing latency issues significantly.\n"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Streamlined data processing workloads by implementing a batch processing framework that improved efficiency in generating routing tiles from raw geospatial datasets, reducing processing latency considerably.\nContributed to the development of navigation applications incorporating real-time traffic data integration ensuring robust performance under varying load conditions while maintaining data quality checks via automated systems.\nLeveraged **C++** and Linux for optimizing performance-critical components of routing services, improving overall throughput metrics with effective use of parallel processing techniques.\nParticipated in system architectural reviews, aligning system evolution with business goals, ensuring new developments adhered to operational requirements and enhanced service delivery.\nCollaborated closely with cross-functional teams to troubleshoot and resolve data integrity issues effectively, thereby enhancing the overall user experience by ensuring reliable routing instructions were delivered consistently.\nImplemented logging and monitoring frameworks that captured essential metrics and provided insights into system health, facilitating timely interventions and preventing service degradation.\nResponsibly drove root cause analysis of performance bottlenecks in production environments, applying insights to optimize systems in a collaborative manner, ultimately reducing latency by 15%.\nAssisted in mentoring junior team members by reviewing code, providing constructive feedback, and encouraging inclusive knowledge sharing sessions that enriched team competency.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Worked on the development of navigation solutions that utilized geo-spatial data, actively ensuring quality through rigorous testing and validation methodologies to maintain high-quality service delivery.\nParticipated in prototyping new features for routing applications, implementing user feedback into development cycles to ensure product-market fit and user satisfaction.\nLeveraged existing technologies to build and improve data ingestion pipelines, enhancing the overall system's responsiveness and efficiency in generating routing tiles.\nEngaged in troubleshooting and support activities focused on enhanced service performance, collaborating across teams to identify and eliminate roadblocks in operational workflows.\nAssisted in the documentation of key processes and systems, providing clear guidelines to facilitate onboarding and maintenance of software and applications.\nDrove collaborative testing sessions with QA engineers to ensure delivered solutions met high standards of quality and performance expectations.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: C++, Rust\n**Operating Systems**: Linux\n**Distributed Systems**: Event-Driven Architecture, Fault-Tolerance, Service Discovery\n**Data Processing**: Geospatial Data Processing, Data Quality Management\n**Messaging Technologies**: Kafka, RabbitMQ\n**Caching**: Redis\n**Monitoring Tools**: Prometheus, Grafana\n**CI/CD Tools**: GitHub Actions, Jenkins\n**Containerization**: Docker, Kubernetes\n**Infrastructure as Code**: Terraform\n**Testing Strategies**: JUnit, CMake\n**Architectural Patterns**: CQRS, Saga",
+  "apply_company": "Mapbox",
+  "method": "Tymon"
+}

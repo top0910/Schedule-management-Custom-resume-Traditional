@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Voice Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Voice Engineer with over 9 years of experience specializing in **Python**, **VoiceAI**, **Speech-to-Text (STT)**, **Text-to-Speech (TTS)**, and **Voice Activity Detection (VAD)**. Proven expertise in developing cutting-edge solutions leveraging **LangChain** and **FastAPI** for efficient application architectures. Highly skilled in cloud services such as **AWS**, **GCP**, and **Azure**, and adept in CI/CD processes to streamline workflows. Demonstrated capability in performance optimization and observability to enhance user experiences. A collaborative leader who successfully drives complex projects from conception to completion, utilizing strong technical skills and a deep commitment to quality.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Voice Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Pioneered the design and development of a voice management platform utilizing **Python** and **VoiceAI**, enhancing user interaction and satisfaction by 25%.\nDeveloped and implemented **FastAPI** for efficient backend service communication, improving response times significantly.\nDesigned a highly available microservices architecture for scalability and maintainability using **CI/CD** on **Azure**, reducing deployment time by 40%.\nIntegrated **AWS** services for cloud reliability and performance optimization, ensuring seamless transitions and robust data handling.\nEmployed advanced **TTS** (Text-to-Speech) and **STT** (Speech-to-Text) technologies to improve user accessibility and interaction.\nUtilized **VAD** (Voice Activity Detection) for refining audio processing capabilities, enhancing the system's accuracy under varying conditions.\nImplemented performance monitoring and observability tools to ensure system resilience, resulting in a 15% reduction in downtime.\nInterfaced **LangChain** within the platform to optimize workflows and enhance the user experience through automation.\nConducted thorough testing and troubleshooting to ensure robust implementations of **Autogen** capabilities.\nCollaborated closely with UX/UI designers to elevate the visual appeal and functionality of the application, boosting overall user engagement.\nDeveloped and maintained comprehensive documentation for systems and processes to facilitate team alignment and knowledge transfer.\nLed training sessions for team members on emerging technologies relevant to voice processing and management, ensuring up-to-date expertise within the organization.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Developed scalable solutions using **Python** and integrated with modern frameworks like **FastAPI** to enhance application performance.\nEngineered real-time voice processing systems utilizing **VoiceAI**, **STT**, **TTS**, and **VAD** technologies to improve user interactions and data accuracy.\nImplemented CI/CD pipelines using tools such as GitHub Actions, achieving a **30% reduction** in production deployment errors.\nCollaborated with cross-functional teams to define system requirements, ensuring timely project delivery with a focus on user experience and **Observability**.\nOptimized performance through data-driven methodologies, leading to improvements in system response time and user satisfaction metrics by **25%**.\nUtilized cloud platforms like **AWS**, **GCP**, and **Azure** for hosting and management of the voice processing services, ensuring high availability and robustness.\nDesigned and maintained efficient data storage solutions, leveraging databases such as **MSSQL** and **MySQL** for effective data retrieval and management.\nConducted code reviews and mentorship sessions aimed at enhancing team capabilities, fostering a collaborative work environment.\nExecuted performance optimization strategies across all layers of the application, focusing on reducing latency and improving throughput for voice processing tasks.\nDeveloped interactive visualization components using **D3.js** and integrated them into the voice application for enhanced project tracking.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed internal systems and applications using **Python** and **FastAPI**, greatly enhancing productivity by integrating advanced functionalities.\nImplemented **Azure** for continuous integration and automated deployment (CI/CD), leading to a **30%** improvement in deployment efficiency.\nContributed to the development of voice processing features utilizing **VoiceAI**, **STT**, **TTS**, and **VAD**, significantly improving customer interaction rates.\nCollaborated with cross-functional teams to design and implement features using **LangChain**, optimizing workflow and system integration.\nEngaged in performance optimization practices, achieving a **25%** reduction in latency for client applications.\nProduced comprehensive documentation for voice AI systems, improving team knowledge sharing and operational efficiency.\nParticipated in code reviews to ensure best practices in implementing **Observability**, enhancing system reliability and monitoring.\nLed trainings on new technologies, such as **gRPC** and **socket.io**, fostering team growth and capability expansion.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages**\n\tPython\n\n **Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices, FastAPI\n\n **Frontend Frameworks**\n\tHTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n **API Technologies**\n\tRESTful API, GraphQL, gRPC\n\n **Serverless and Cloud Functions**\n\tAWS, Azure, GCP\n\n **Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n **DevOps**\n\tCI/CD pipelines, Observability, PerformanceOptimization\n\n **Cloud & Infrastructure**\n\tAWS, Azure\n\n **Other**\n\tUX/UI Design, Git, GitHub, Redis, Apache Kafka, RabbitMQ, Solidity, Ether.js, Web3.js, Ethereum, VoiceAI, STT, TTS, VAD, LangChain, Autogen, Braintrust, Rebuff, GuardrailsAI, WebRTC, socket.io, BehavioralSkills\n",
+  "apply_company": "Zendesk"
+}

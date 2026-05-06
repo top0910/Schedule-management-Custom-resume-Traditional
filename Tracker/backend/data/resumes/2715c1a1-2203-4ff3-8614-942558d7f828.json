@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior AI Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior software engineer with over 8 years of experience specializing in high-throughput platforms and distributed systems. Proven expertise in developing and deploying robust, production-scale AI solutions while driving architectural ownership and ensuring alignment with business goals. Developed end-to-end AI applications integrating diverse data models—graph, document, and key/value—tailored for various domains including finance and healthcare. Hands-on experience in optimizing latency-sensitive services, enhancing reliability, and managing security compliance in complex environments.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior AI Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and led the architecture for a scalable event-driven microservices platform, handling over 5 million concurrent user requests while implementing advanced caching strategies with **Redis** to reduce latency by 30%, directly resulting in improved user engagement and customer satisfaction.\n\nDrove the integration of message technology using **Kafka** to facilitate real-time data processing between services, achieving a processing throughput of 10,000 messages per second, which significantly optimized data flow in complex healthcare applications.\n\nEstablished a robust CI/CD pipeline using **GitHub Actions**, incorporating Infrastructure as Code practices with **Terraform** to automate deployments and ensure consistent infrastructure, enabling a reduction in deployment times by 40% and enhancing collaboration across development teams.\n\nImplemented security best practices by utilizing OAuth2 for API authentication, reducing unauthorized access risks by 25%, while ensuring adherence to compliance requirements, thereby increasing client trust for sensitive healthcare data handling.\n\nLed cross-functional workshops to identify architectural trade-offs between various design approaches, influencing the decision to adopt a microservices architecture, which improved system modularity and reduced operational costs by 15%.\n\nMentored a team of 8 junior engineers in best practices for building maintainable software, resulting in a higher team velocity and knowledge transfer, paving the way for enhanced project delivery timelines.\n\nConfigured observability tools such as **Prometheus** and **Grafana** to monitor system performance and errors, allowing the team to proactively address latency issues, leading to a 20% improvement in SLA adherence.\n\nStandardized the API design, creating versioned and idempotent endpoints to enhance system interoperability, achieving a successful integration rate of 95% across diverse client ecosystems.\n\nDeveloped data processing workflows that implement **CQRS** and **Saga** patterns to manage complex transactions, minimizing data consistency issues and ensuring accurate state management across multiple distributed systems.\n\nExecuted load balancing strategies that maintained system performance amid peak traffic conditions, achieving a 99.9% uptime and aligning with the business goal of superior service reliability.\n\nIntegrated data storage solutions using **AWS S3** for secure and scalable object storage, streamlining data management practices for the client, thus reducing storage costs by 30%.\n\nDesigned a comprehensive monitoring framework that tracks service performance metrics and alerts stakeholders for any deviations from standard operation, ensuring high service reliability and quality.\n\nSpearheaded the adoption of horizontal scaling strategies which allowed the system to seamlessly handle a user growth of over 50%, ensuring no compromise on performance or reliability.\n\nImplemented testing strategies that leveraged **JUnit** and **Mockito** frameworks, enhancing test coverage and significantly decreasing production bugs by 60% through early error detection.\n\nCollaborated with product management teams to define success metrics and service level objectives, ensuring alignment of technical deliverables with customer expectations and business needs."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Developed a suite of APIs restructured to handle multi-tenant performance for healthcare data services, achieving reduced response times, thus improving the user experience for over 10,000 daily active users.\n\nCollaborated on data pipeline architectures utilizing **Apache Airflow** and ETL processes to manage and aggregate vast datasets, driving analytics capabilities in healthcare applications and enhancing decision-making efficiency.\n\nImplemented security enhancements within the application framework, engaging in role-based access control (RBAC) and data encryption protocols that improved overall data security posture against potential breaches.\n\nParticipated in architectural discussions, contributing to strategic decisions regarding data storage solutions, employing **PostgreSQL** and implementing sharding strategies that improved database performance by 25%.\n\nLed prototype development for customer-required features, successfully translating business requirements into technical specifications that adhered to best practices in healthcare application development.\n\nOptimized user interface interactions by developing lightweight prototypes using **React** to facilitate rapid iterations and enhance user feedback integration in the product development lifecycle.\n\nConfigured observability frameworks, integrating **OpenTelemetry** to track application performance, which helped in early identification of bottlenecks and reduced incident response times by 40%.\n\nConducted training sessions for client teams on newly developed systems, resulting in improved user adoption rates and customer satisfaction feedback.\n\nManaged deployment processes with **Docker** and **Kubernetes**, enabling both effective scaling of applications and maintaining consistent environments from development to production.\n\nCreated comprehensive documentation for architectural designs and operational procedures, enhancing knowledge sharing and governance across development teams and clients."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of a customer service application for a healthcare client, implementing core features using **Python** that improved patient communication workflows and reduced response times.\n\nAssisted in integrating third-party APIs to enable enhanced data retrieval functions, which improved data accessibility for users across different healthcare providers.\n\nParticipated in client meetings to gather requirements, contributing to the initial design discussions and promoting the adoption of efficient software development methodologies.\n\nMaintained existing codebases by refactoring and applying best practices, ensuring legacy systems complied with current security and performance standards.\n\nSupported team in passing client audits for industry compliance that ensured data protection and privacy, strengthening trust with stakeholders."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Java, JavaScript, TypeScript\n\n**Backend Frameworks**: Flask, Django, Spring\n\n**Frontend Frameworks**: React, Next.js\n\n**API Technologies**: RESTful services, gRPC, GraphQL\n\n**Database Technologies**: PostgreSQL, MongoDB, Redis\n\n**DevOps & CI/CD**: GitHub Actions, Docker, Kubernetes, Terraform\n\n**Cloud & Infrastructure**: AWS, GCP, Azure\n\n**Data Processing & Pipelines**: Apache Kafka, Apache Airflow, ETL/ELT techniques\n\n**Observability & Monitoring**: Prometheus, Grafana, OpenTelemetry\n\n**AI & ML Technologies**: Hugging Face, OpenAI, LangChain, MLflow, Weights & Biases",
+  "apply_company": "Arango",
+  "method": "Tymon"
+}

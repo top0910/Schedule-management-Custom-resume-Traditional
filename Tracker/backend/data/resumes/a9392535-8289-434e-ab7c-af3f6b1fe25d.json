@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Founding Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Founding Engineer with over 8 years of experience in building high-throughput, distributed systems and cloud infrastructure. Core expertise in creating scalable architecture solutions and leading technical teams through critical design decisions that enhance performance and operational reliability. Proven ownership of system architecture in cloud environments, demonstrating a strong foundation in multi-tenant and multi-region architectures. I have designed and implemented large-scale production systems while evolving infrastructure software that drives efficiency and business growth.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Founding Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and optimized core platform infrastructure that integrated compute, storage, and networking components, enhancing operational efficiency by enabling seamless multi-tenant architectures without compromising on performance.\nLed the development of production-grade software using **Go** for the control plane, implementing efficient retrieval and reconciliation for over 1,000 concurrent sessions, ultimately reducing average response times by 30%.\nSpearheaded the architecture for distributed storage leveraging **Ceph/RADOS**, ensuring high availability and redundancy that supported a growing user base of 10,000+ customers across multiple regions.\nEngineered network designs employing **EVPN/VXLAN** technologies, allowing effective multi-region expansion and isolation, which fortified security and significantly increased customer trust.\nPioneered Kubernetes control plane internals to support smooth cluster lifecycle management, which optimized deployment times by 25% and reduced operational costs.\nConducted thorough reviews of existing infrastructure, identifying and mitigating potential bottlenecks leading to a scalable architecture that comfortably handles a five-fold increase in user load.\nMentored junior engineers in cloud operations, promoting best practices for infrastructure deployment and resilience building, yielding improved team performance and project delivery timelines.\nCreated Engineering Requirement Documents to translate concepts from ideation into actionable tasks, improving project clarity and execution efficiency within the engineering team.\nImplemented a CI/CD pipeline utilizing tools such as **GitHub Actions**, facilitating faster deployments and reducing downtime during release cycles by 40%.\nDefined architecture standards and spearheaded cross-team discussions to align technology adoption with strategic business objectives, ensuring risk awareness and proactive decision-making.\nUtilized monitoring tools for observability into the systems, incorporating strategies that reduced system downtime by 15% and improved SLA adherence rates.\nDeveloped transactional patterns ensuring idempotency and eventual consistency, enabling reliable infrastructure operations even during unexpected outages.\nEstablished security layers through OAuth2 implementations, significantly reducing risks of data breaches and enhancing overall trust in the platform.\nCollaborated closely with founders on architectural decisions, providing insights that steered the platform towards scalability and operational excellence under future growth scenarios.\nFacilitated hands-on experience with bare metal setup and management, ensuring optimal configurations and lifecycle management of the hardware used in production environments."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Engineered solution frameworks that supported high-volume transactions within a healthcare domain, managing over 500 transactions per second without latency issues.\nEnhanced system reliability through rigorous API design utilizing **gRPC**, ensuring all APIs adhered to best practices, achieving a 25% reduction in average response time.\nDirected cross-functional teams in migrating legacy systems to modern microservices-based architecture, increasing maintainability and enabling faster deployments.\nDeveloped a caching strategy with **Redis**, leading to a 40% improvement in data retrieval speed, addressing performance issues affecting customer satisfaction.\nImplemented CI/CD processes using **Jenkins**, thereby decreasing the deployment frequency from bi-weekly to daily, enhancing deployment reliability and operational agility.\nDesigned and executed integration tests that improved regression coverage by 35%, significantly reducing the number of production incidents and driving a culture of quality.\nCollaborated with product managers and stakeholders to define the technical vision for cloud-based solutions in the healthcare field, aligning business goals with engineering tasks.\nConducted post-mortem analyses of production incidents, facilitating an iterative learning process that improved team responsiveness to operational challenges.\nOptimized database indexing strategies to handle a large dataset size, resulting in a 20% enhancement in query performance for critical applications.\nCreated detailed architectural documentation, including system diagrams and API specifications, to facilitate clearer communication with clients and internal teams."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Developed and maintained applications in a microservices architecture in the healthcare sector, supporting key functionalities that managed patient records for thousands of users.\nContributed to the development of RESTful APIs, ensuring high availability while maintaining secure access controls through token-based authentication.\nAssured system performance by integrating fault-tolerant mechanisms, minimizing downtime and maintaining user satisfaction rates above 95%.\nCollaborated in agile development teams, utilizing **Scrum** methodologies to ensure timely delivery of key components of the healthcare platform.\nImplemented logging and monitoring solutions to track application health metrics, achieving a configuration that supports full-stack visibility and incident prevention.\nConducted code reviews and applied best practices within the team, which reduced code complexities and improved overall software maintainability.\nIdentified performance bottlenecks in data processing routines, leading to enhancements that processed datasets with a peak size of over 1TB efficiently.\nUtilized Docker for container management, allowing consistent deployment environments and addressing dependency issues across development teams.\nWorked with cross-disciplinary teams to define and refine user requirements, ensuring that engineering solutions remained aligned with real-world needs.\nTested and deployed application updates, actively using automated testing frameworks to ensure that changes could be safely introduced into production without impacting existing functionalities."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Rust\n**Cloud & Infrastructure**: AWS EC2, Kubernetes, Ceph/RADOS, Redis\n**APIs**: gRPC, RESTful APIs\n**DevOps**: GitHub Actions, Jenkins, Docker, Infrastructure as Code\n**Networking**: EVPN/VXLAN, BGP, Anycast\n**Monitoring Tools**: Prometheus, Grafana\n**Database Technologies**: SQL, NoSQL\n**Architectural Patterns**: Microservices, Event-driven architecture, Distributed systems\n**Security**: OAuth2, Token-based authentication\n**Testing Tools**: JUnit, Postman\n**Agile Methodologies**: Scrum, Kanban",
+  "apply_company": "enum GmbH",
+  "method": "Tymon"
+}

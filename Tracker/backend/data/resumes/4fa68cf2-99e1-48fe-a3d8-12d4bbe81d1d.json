@@ -1,0 +1,48 @@
+{
+  "name": "Damian Franciszek Pospiech",
+  "role_name": "Senior Software Engineer",
+  "email": "damianpos127@outlook.com",
+  "phone": "+48 732 143 608",
+  "address": "Mikolow, Poland",
+  "linkedin": "https://www.linkedin.com/in/damian-pospiech-48119a3a1/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience in building scalable, production-ready software solutions. Core expertise in backend architecture and cloud services, with a focus on high-throughput platforms and efficient systems designed for international aid and financial transactions. Demonstrated ownership of system designs, from architecture through deployment and monitoring, with a commitment to optimizing operations in the non-profit sector aimed at alleviating extreme poverty.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2007",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented an event-driven architecture for large-scale cash transfer systems that processed donor payments, reducing transfer time from days to hours, significantly increasing responsiveness to disaster relief needs.\nLed architectural discussions and tradeoffs between monolithic and microservices-based solutions, decisively improving system maintainability and resource allocation across global operations.\nDrove the development of a secure API gateway managing authentication with OAuth2, rate limiting, and versioning, enhancing security and ensuring robust access control throughout the application.\nArchitected a distributed message queue using **Kafka** ensuring reliable communication between services, enhancing system resiliency and fault tolerance, which handled over 100,000 concurrent transactions daily.\nDeveloped CI/CD pipelines using **GitHub Actions**, reducing deployment time by over 50%, allowing for quicker iterations and more frequent updates in response to operational feedback.\nImplemented monitoring and observability tools such as **Prometheus** and **Grafana** for real-time system performance tracking and alerting, leading to a 30% reduction in downtime and immediate detection of anomalies in production.\nEstablished best practices for transactional integrity, including idempotency and eventual consistency models, improving system stability and user experience during peak transaction periods.\nMentored a team of junior engineers, sharing architectural standards and promoting a culture of continuous learning and improvement within the engineering department.\nEnhanced database performance and scalability through careful indexing strategies and database sharding, achieving a 40% improvement in query response times under load.\nCollaborated with product and operations teams to align engineering efforts with field requirements, leading to user-informed features that increased recipient satisfaction by 25%.\nAdvocated for and implemented sustainable engineering practices, including thorough testing strategies using **JUnit** and integration testing, improving codebase maintainability and reducing bugs in production.\nConducted thorough root cause analysis on critical production issues, reducing incident resolution time by 60% through systematic debugging and proactive improvements to the codebase.\nFacilitated cross-functional sessions to gather user needs and provide technical insights, ensuring that features developed directly supported the operational goals of humanitarian aid delivery.\nDeveloped and deployed a feature enabling rapid cash transfers to recipients affected by crises, facilitating immediate financial assistance within 48 hours, which supported over 50,000 individuals within the first month of deployment.\nDesigned scalable cloud resources on **AWS** including EC2, S3, and RDS, improving infrastructure performance and reducing operational costs by 20% while enhancing system redundancies and reliability."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Grupa Azoty",
+      "from_date": "Oct 2015",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Developed a cloud-backed web application for payment processing that supported over 500,000 users, ensuring high availability even during peak donation seasons while integrating with external payment gateways and third-party services.\nEngaged in architectural refinements that improved scalability of backend services handling financial data, which resulted in over 40% improved transaction throughput during high-traffic events.\nImplemented security practices including data encryption both at rest and in transit, adhering to compliance standards, thereby reducing data breach exposure and increasing user trust.\nParticipated in scaling the team’s agile practices by enhancing sprint management processes, which improved project delivery timelines by 30% while fostering a collaborative team environment.\nContributed to the integration and successful deployment of application monitoring strategies, enabling proactive detection of performance bottlenecks leading to a 15% reduction in latency across key services.\nEngaged in rigorous code reviews, promoting high standards and maintaining code quality which improved the overall reliability of systems deployed to clients within the healthcare industry.\nCollaborated closely with product managers to translate user feedback into technical requirements, ensuring engineering efforts aligned with the operational strategy and user needs.\nIntegrated automated testing frameworks into the development lifecycle, achieving a coverage of over 75% which improved defect detection early in the development process, saving substantial rework costs."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "GoodCore",
+      "from_date": "Jan 2012",
+      "to_date": "Sep 2015",
+      "location": "UK",
+      "responsibilities": "Assisted in the development of a healthcare management software system that streamlined patient data processing, improving data retrieval times and enhancing service delivery efficiency.\nImplemented RESTful APIs to facilitate communication between components, reducing integration time with third-party services and increasing modifiability of the platform.\nWorked on database design, creating optimized models that enhanced data storage and retrieval operations, achieving a 30% performance boost in patient record workflows.\nContributed to the software testing efforts using **Jest** and manual testing techniques, ensuring that application releases met all requirements and functioned as expected in diverse operational settings.\nParticipated in architectural discussions influencing decision-making on technology stack choices, leading to the adoption of more robust frameworks that better suited enterprise needs.\nCollaborated within a small team to develop key features, enhancing the user experience and increasing client satisfaction by implementing user-driven design principles."
+    }
+  ],
+  "skills": "**Programming Languages**: Java, Go, C#, Python, Ruby\n\n**Backend Frameworks**: Spring Boot, Django\n\n**API Technologies**: REST, GraphQL, OAuth2\n\n**Cloud Services**: AWS (EC2, S3, RDS), Azure\n\n**Databases**: MySQL, PostgreSQL, MongoDB\n\n**DevOps**: GitHub Actions, Jenkins, Docker, Kubernetes\n\n**Observability Tools**: Prometheus, Grafana\n\n**Performance Optimization**: Load Balancing, Caching (Redis), Message Queues (Kafka, RabbitMQ)\n\n**Infrastructure as Code**: Terraform",
+  "apply_company": "GiveDirectly",
+  "method": "Tymon"
+}

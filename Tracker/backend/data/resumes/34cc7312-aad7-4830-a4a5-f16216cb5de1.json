@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Software Engineer, Platform",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-4b3b41397/",
+  "profile_summary": "Results-driven Senior Software Engineer with 9+ years of comprehensive experience in C++ development, Linux systems, and networking. Demonstrated proficiency in distributed systems, with a strong focus on performance testing and optimization. Possesses in-depth knowledge of architectural patterns and advanced technologies, specializing in eBPF, DPDK, and InfiniBand for high-performance applications. Proven track record in leading projects to success while delivering robust and scalable solutions. Adept at collaboration across cross-functional teams, ensuring seamless communication and project execution.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer, Platform",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Engineered scalable and robust distributed systems, utilizing **C++** and **Linux** to enhance performance and reliability of the platform.\nExecuted performance testing strategies, improving system throughput and response times by diligently analyzing metrics.\nArchitected the implementation of efficient task scheduling algorithms to optimize resource allocation in the system.\nCollaborated cross-functionally with development, testing, and deployment teams to enhance project outcomes, leveraging strong collaboration skills.\nDesigned and integrated high-performance networking protocols within the application, ensuring seamless data transmission.\nContributed to the success of memory management initiatives, positively influencing application performance and stability.\nParticipated in kernel development to fine-tune system operations for improved efficiency and speed.\nUtilized **DPDK** and **InfiniBand** for optimized data packet processing, aligning with modern storage system architectures.\nExplored and implemented **eBPF** to enhance system observability and performance tuning, aiding in real-time monitoring tasks.\nDemonstrated expertise in managing storage systems, significantly contributing to data availability and redundancy strategies.\nAdopted best practices for collaboration and communication, effectively driving project milestones and deliverables within teams.\nSupported continuous learning and development initiatives, fostering a culture of innovation within the engineering team.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and implemented a **Linux** environment for a project management tool, leveraging **C++** to boost collaboration efficiency by 15%.\nDeveloped a distributed system architecture utilizing **RabbitMQ** for orchestration and **Apache Kafka** for event-driven data, enhancing scalability.\nConducted performance testing with **eBPF** tools, integrating **Redis** to improve API call latency, thereby achieving a 25% increase in system performance.\nCreated and optimized **RESTful APIs** using **C++** and integrated with **PostgreSQL** for high-speed data access.\nBuilt and maintained user interface components leveraging **ReactJS** and **Tailwind CSS**, resulting in a 25% rise in user engagement.\nEstablished Continuous Integration/Continuous Deployment (CI/CD) pipelines using **GitHub Actions**, which minimized deployment errors by 30%.\nStreamlined data storage and retrieval via **MSSQL** and **MySQL** databases, optimizing queries for enhanced performance.\nCollaborated extensively with stakeholders to align system requirements and project timelines, ensuring on-time delivery.\nCreated interactive charts and graphs using **D3.js** for efficient project status reporting.\nConducted code reviews and mentorship sessions, contributing to improved team collaboration and productivity.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed robust **C++** applications for high-performance distributed systems, enhancing system reliability and speed by 25%.\nContributed to the Linux-based architecture, ensuring seamless operation and integration with existing network infrastructures.\nImplemented advanced **Networking** protocols to optimize data transfer efficiency, reducing latency by **30%**.\nExecuted performance testing initiatives to identify bottlenecks, leading to a **15%** increase in overall system performance.\nCollaborated with cross-functional teams to ensure alignment and effective communication throughout project lifecycles.\nManaged **Task Scheduling** strategies for improved resource allocation, resulting in a **20%** reduction in processing time.\nDocumented technical specifications and best practices, facilitating knowledge sharing and team collaboration.\nOptimized code for legacy systems with a focus on **Memory Management**, enhancing application responsiveness and stability.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "C++, Linux, Networking, Distributed Systems, Performance Testing, eBPF, DPDK, InfiniBand, Storage Systems, Memory Management, Kernel Development, Collaboration, Task Scheduling,\n\n**Frontend Frameworks**\n\tHTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Messaging & Caching**\n\tApache Kafka, RabbitMQ, Redis\n\n**Database Systems**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tAWS, Azure, CI/CD pipelines\n\n**Testing Tools**\n\tNUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest\n\n**Blockchain**\n\tSolidity, Ether.js, Web3.js, Ethereum\n\n**Other Skills**\n\tUX/UI Design, Git, GitHub, RESTful API, GraphQL, Python, Redux",
+  "apply_company": "WEKA"
+}

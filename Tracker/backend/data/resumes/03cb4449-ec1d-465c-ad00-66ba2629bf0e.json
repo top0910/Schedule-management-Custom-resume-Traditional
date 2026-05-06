@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Software Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6296183bb/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience in building distributed systems and high-throughput platforms, specializing in backend development and technical architecture ownership. Proven ability to design and implement scalable, event-driven architectures that optimize performance and enhance delivery of payroll solutions across multinational corporations. Adept at contributing to all phases of the software development lifecycle with a focus on system design, technical innovation, and best practices in cloud services.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2009",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the development of a highly scalable backend system utilizing **AWS (EC2, RDS, S3)** that processed payroll data for over 500,000 employees, achieving a processing time reduction of 30% through horizontal scaling strategies, load balancing, and API Gateway integration. \nDefined architectural standards for microservices architecture, incorporating **Kafka** for messaging, resulting in a significant improvement in system reliability and reduced latency by 40%. \nMentored a team of 8 engineers, fostering skills in **Docker** and **Kubernetes** for container orchestration, leading to lower deployment times and improved operational efficiency. \nDrove the implementation of **CI/CD pipelines using Github Actions**, ensuring a robust testing framework that reduced critical deployment errors by 25%. \nArchitected a data processing layer that enabled real-time payroll analytics, utilizing **Redis** for caching frequently accessed data, which decreased data retrieval times significantly and improved application responsiveness. \nCollaborated on tradeoff discussions between consistency and availability, successfully implementing **CQRS** and Saga patterns, thereby enhancing transaction handling and reducing data inconsistencies across distributed systems. \nImplemented comprehensive observability tooling solutions, including logging and monitoring frameworks, resulting in a 50% reduction in downtime and quicker recovery times from system failures. \nConducted risk assessments and established security layers with OAuth2 implementation that fortified sensitive payroll data and reduced risk exposure significantly. \nDesigned API services that were idempotent, versioned, and rate-limited, ensuring high availability and security of endpoints while maintaining system integrity. \nManaged architectural decisions on database sharding that improved read/write operations by 60% under heavy load conditions, enhancing user experience for payroll processing. \nExecuted performance testing strategies using tools like JMeter to confirm system reliability under varied traffic loads; achieved an SLA improvement of 20%. \nFacilitated cross-department collaborations that drove the alignment of payroll technology features with business needs, significantly enhancing stakeholder satisfaction and operational workflow."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Developed backend services in a healthcare context, utilizing **Node.js** and **Express** to build APIs that supported patient management systems, directly impacting a user base of over 100,000 individuals. \nEnhanced data access patterns by implementing an ORM layer with **PostgreSQL**, resulting in a 20% increase in query performance under significant data load. \nUtilized **RabbitMQ** for effective job processing and message handling, which improved the system’s throughput and resilience during peak loads. \nContributed to the design of a registration system with complex business logic, focusing on event-driven design that improved patient intake times and overall system efficiency. \nParticipated in the continuous evolution of the technical stack, evaluating and advocating for new tools and frameworks that aligned development operations with business growth strategies. \nOptimized codebase performance by identifying bottlenecks through profiling tools, leading to a reduction in server response times by 30%, which enhanced user experience. \nAssisted in implementing testing strategies, both unit and integration tests, that ensured a solid foundation for all system components, leading to improved software quality metrics."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Worked on backend development for a healthcare service, primarily focusing on the design and maintenance of RESTful APIs using **Java** and **Spring Boot** framework, facilitating seamless data interaction between various system components. \nImplemented security measures via API authentication and secured endpoints using JWT tokens to protect sensitive patient data and comply with regulations. \nParticipated in architecture discussions concerning database optimization strategies that improved application scalability and stability. \nSupported the development of a documentation system for APIs using Swagger, enhancing the developer experience for third-party integrations and reducing onboarding time for new partners. \nCollaborated closely with frontend developers to ensure a cohesive application experience, streamlining data flow and interactivity for end-users."
+    }
+  ],
+  "skills": "Programming Languages: Java, Node.js, Python \nBackend Frameworks: Spring Boot, Express \nAPI Technologies: RESTful APIs, GraphQL \nDatabases: PostgreSQL, MySQL, Redis \nCloud & Infrastructure: AWS (EC2, RDS, S3), Docker, Kubernetes \nDevOps: CI/CD with Github Actions, Jenkins \nMessaging Technologies: Kafka, RabbitMQ \nObservability Tools: Prometheus, Grafana \nTesting Strategies: JUnit, Mockito, Postman \nInfrastructure as Code: Terraform, Ansible \nTransactional Patterns: CQRS, Saga, idempotency, eventual consistency",
+  "apply_company": "Payslip",
+  "method": "Tymon"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Software Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in distributed systems and high-throughput platforms. Demonstrated expertise in system architecture ownership, focusing on scalability and reliability in production-scale systems. Proven ability to connect technical decisions to business outcomes in the transportation and logistics domain, utilizing event-driven architectures.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Led the design and implementation of a microservices architecture that enhanced the company's logistics platform's scalability, processing over 1 million requests per day with 99.9% uptime. Defined architecture standards and owned the roadmap for the integration of an API Gateway, ensuring secure, versioned, and idempotent APIs with OAuth2 authentication.\nDrove architectural tradeoff discussions that led to the migration to an event-driven architecture using **Kafka** and **RabbitMQ**, resulting in a 30% increase in throughput under peak load conditions.\nImplemented distributed caching strategies using **Redis**, significantly reducing latency from 200ms to 50ms, impacting customer satisfaction and overall system responsiveness.\nManaged the CI/CD pipeline using **Jenkins** and **GitHub Actions**, which improved deployment frequency by 40% and reduced rollback incidents by 25%.\nSpearheaded the observability improvement project, integrating **Prometheus** and **Grafana** for real-time monitoring, which enabled quicker anomaly detection and resolution times, reducing downtime hours by 35%.\nMentored a team of 5 engineers, fostering knowledge sharing around architecture best practices and enhancing team performance through collaborative design sessions.\nArchitected a fault-tolerance design utilizing the **Circuit Breaker Pattern**, which improved system resilience under failing dependencies and reduced system downtime by 50% during high failure rates.\nDynamically scaled services through **AWS ECS**, implementing auto-scaling policies based on traffic patterns which optimized resource utilization and reduced costs by 20%.\nImplemented data processing layers that adhered to eventual consistency and idempotency patterns, ensuring data integrity within the logistics workflow.\nConducted security audits focusing on API vulnerabilities; enhanced security layers with token-based authentication and misuse detection mechanisms, reducing security risks substantially.\nOptimized performance through database indexing strategies, improving query execution times by 40%, which was critical for accessing logistics data rapidly in real-time.\nDeveloped an Infrastructure as Code (IaC) strategy using **Terraform** which streamlined deployment processes and improved infrastructure setup time from weeks to hours.\nChampioned the adoption of CQRS (Command Query Responsibility Segregation) in the architecture, enabling improved performance and scalability in handling complex queries against the logistical datasets.\nDefined and documented architecture decisions and trade-offs, resulting in clearer communication across engineering teams regarding development standards and practices.\n"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Facilitated the integration of healthcare systems, delivering scalable solutions that improved patient data management by implementing microservices architecture focused on data synchronization across legacy systems.\nEnhanced API communication protocols, leading to a 25% increase in data transfer speeds while maintaining strict compliance with healthcare regulations.\nContributed to system performance improvements by optimizing data queries and introducing caching strategies with **Redis**, resulting in lower database load and faster response times for healthcare applications.\nCollaborated with cross-functional teams to develop and implement client-centric features that improved user engagement, directly impacting patient outcomes and satisfaction ratings.\nImplemented CI/CD practices with **GitLab CI**, which improved the deployment process efficiency and reduced the overall code integration time by approximately 35%.\nDesigned and maintained monitoring solutions using **ELK Stack**, enabling real-time insights into system performance and user behavior, which informed future enhancements and security audits.\nFacilitated knowledge sharing sessions, mentoring junior engineers on best practices for API design and backend development on healthcare compliance and security standards.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Developed healthcare applications with a focus on improving patient access to records through streamlined software solutions that minimized delays and errors in data retrieval.\nCollaborated with a team to deliver functionalities that enhanced patient engagement, leading to a measurable increase in user interaction and satisfaction metrics.\nParticipated in the conversion of a monolithic application to a microservices architecture, enabling more scalable and maintainable codebases that adapted swiftly to user requirements.\nImplemented unit testing strategies utilizing **JUnit** and integration testing frameworks, ensuring robust application performance with minimal defects before release.\nEngaged in daily SCRUM meetings to align with team priorities and deliver features on time, contributing to improved team efficiency and project timelines.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: Java, Python, JavaScript, SQL\n\n**Backend Frameworks**: Spring Boot, Flask, Node.js\n\n**API Technologies**: REST, GraphQL, WebSockets\n\n**Serverless and Cloud Functions**: AWS Lambda, Azure Functions\n\n**Databases**: PostgreSQL, MySQL, MongoDB\n\n**DevOps**: Jenkins, GitHub Actions, CI/CD, Docker, Kubernetes\n\n**Cloud & Infrastructure**: AWS (EC2, S3, ECS, RDS), Terraform\n\n**Other**: Redis, Kafka, RabbitMQ, ElasticSearch",
+  "apply_company": "C.H. Robinson",
+  "method": "Tymon"
+}

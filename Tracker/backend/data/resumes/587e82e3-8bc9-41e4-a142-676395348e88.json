@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior SRE Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior SRE Engineer with over 9 years of experience in Site Reliability Engineering and incident management. Proficient in **AWS** and **Kubernetes** to ensure high availability and scalability of applications. Adept at implementing robust observability solutions and automation strategies, leveraging **Python** and **Scripting** skills. Experienced in performing load and chaos testing to enhance system reliability. Skilled in **MySQL** and familiar with complex application architectures, including microservices. A collaborative team player, with proven ability to lead development projects, streamline processes, and deliver optimized performance results.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior SRE Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Led the implementation of **AWS** cloud services for infrastructure management, enhancing system reliability and performance.\nEngineered a **Kubernetes**-based container orchestration framework to improve application deployment and management, achieving 99.9% uptime.\nImplemented **Site Reliability Engineering** practices that improved operational efficiency and incident response times by 30%.\nDeveloped automated **Incident Management** processes, leading to a reduction in system downtime by 25%.\nEnhanced service metrics through advanced **Observability** tools, enabling proactive system monitoring and quick issue resolution.\nConducted **Load Testing** to ensure application stability under varying conditions, achieving performance benchmarks within 5% of specified targets.\nExecuted **Chaos Testing** strategies to identify system weaknesses, ensuring enhanced resilience against unexpected failures.\nAutomated configurations and deployments using **Configuration Management** tools, streamlining development workflows by 40%.\nCreated and maintained technical documentation, improving team communication and knowledge sharing across project phases.\nFacilitated cross-functional **Team Collaboration** efforts to synthesize system requirements and features, fostering an agile development environment.\nUtilized scripting in **Python** and **Bash** to automate repetitive tasks, increasing productivity and operational efficiencies by 20%.\nConducted regular reviews and updates of **Technical Documentation**, ensuring clarity and accuracy of system protocols.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed a cloud-based project management tool utilizing **AWS** and **Kubernetes**, resulting in a 15% increase in team collaboration efficiency.\nImplemented **Site Reliability Engineering** practices, managing **MySQL** and optimizing queries for improved data retrieval performance, leading to a 25% boost in system performance.\nCreated a microservices architecture leveraging **RabbitMQ** for task orchestration and event-driven data streams using **Apache Kafka**, enhancing system scalability.\nDeveloped and integrated RESTful APIs with **.NET Core** and **PostgreSQL** for real-time data access, facilitating seamless communication between services.\nBuilt and maintained user interface components using **ReactJS** and **Tailwind CSS**, achieving a 25% improvement in user engagement on the platform.\nExecuted CI/CD pipelines with **GitHub Actions**, significantly reducing production deployment errors by 30% through automation and continuous integration practices.\nCollaborated with stakeholders to define system requirements and timelines, ensuring timely project delivery and effective communication.\nConducted code reviews and mentorship sessions, fostering team collaboration and enhancing overall productivity within the development team.\nIntegrated **Bash** and **Python** scripting for automation and configuration management tasks, improving operational efficiency.\nUtilized **D3.js** to create custom charts and graphs for interactive project status tracking and reporting, enhancing observability of project metrics.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Implemented configuration management and automated deployment processes utilizing **AWS** and **Kubernetes**, enhancing system reliability and reducing deployment time by **30%**.\nDeveloped observability tools and strategies aligned with site reliability engineering principles, improving incident management efficiency by **25%**.\nConducted capacity management and load testing for applications, ensuring performance optimization during peak usage and achieving a **40%** reduction in resource consumption.\nCreated and maintained technical documentation for processes, enhancing knowledge transfer among teams and ensuring compliance with best practices.\nCollaborated with cross-functional teams to drive effective communication, fostering team collaboration that resulted in project completion ahead of schedule by **15%**.\nAutomated repetitive tasks using **Python** and **Bash** scripting, minimizing manual intervention and driving operational efficiencies.\nParticipated in chaos testing to proactively identify and mitigate system vulnerabilities, resulting in higher system resilience.\nEngaged in daily standups and project reviews to ensure alignment with team objectives and timely delivery of project milestones.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages**\n\t Python, JavaScript, TypeScript, C#, Kotlin\n\n**Backend Frameworks**\n\t NodeJS, ExpressJS, NestJS, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks**\n\t HTML, CSS, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\t RESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\t AWS, Azure\n\n**Databases**\n\t MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\t CI/CD pipelines, Kubernetes, Automation, Scripting, Configuration Management, Load Testing, Chaos Testing, Incident Management, Site Reliability Engineering\n\n**Cloud & Infrastructure**\n\t Observability, Capacity Management\n\n**Other**\n\t UX/UI Design, Git, GitHub, Redux, Messaging & Caching: Apache Kafka, RabbitMQ, Redis, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Technical Documentation, Communication, Team Collaboration",
+  "apply_company": "Affirm"
+}

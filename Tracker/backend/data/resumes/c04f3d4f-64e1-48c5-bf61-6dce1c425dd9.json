@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior AI Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-4b3b41397/",
+  "profile_summary": "Results-driven Senior AI Engineer with over 9 years of experience, specializing in **Python** and advanced **LLM** technologies. Proven expertise in **prompt engineering**, employing innovative strategies to optimize machine learning workflows. Proficient in frameworks such as **LangChain** and tools like **Hugging Face** to develop robust AI solutions. Adept at integrating **embeddings** and **vector databases**, including **Pinecone**, **Weaviate**, and **Chroma**, to enhance data-driven applications. Strong problem-solving abilities complemented by an experimental mindset, focusing on leveraging AI in fintech and compliant with regulated industries. Background in microservices architecture and distributed systems, fostering collaboration and leading successful development projects.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior AI Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Leveraged **Python** to develop and fine-tune large language models (LLM) for enhanced NLP functionalities, boosting model accuracy by **30%**.\nExecuted rigorous **prompt engineering** techniques to optimize model responses, resulting in a **20%** increase in user engagement.\nApplied **LangChain** for seamless workflow integration in AI processes, enhancing system performance and efficiency.\nUtilized **Hugging Face** libraries to implement state-of-the-art embeddings, improving data representation for downstream tasks.\nDesigned and implemented solutions for vector databases using **Pinecone** and **Weaviate**, enhancing data retrieval speeds by **40%**.\nCollaborated with cross-functional teams to employ Retrieval-Augmented Generation (RAG) strategies, streamlining information access across applications.\nConducted parameter tuning and experimental methodologies to identify optimal model configurations, leading to performance enhancements.\nDeveloped scalable architecture using cloud services for LLM deployment, ensuring system resilience and adaptability.\nEngaged in problem-solving workshops to create innovative solutions within regulated industries, adhering to compliance requirements.\nFostered an experimental mindset across teams, encouraging iterative testing and agile methodologies for rapid product iterations.\nImplemented and monitored AI applications, ensuring effective deployment within fintech environments to boost operational efficiencies.\nPresented findings and best practices in AI deployments to stakeholders, facilitating knowledge sharing and strategic planning.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and implemented a **Python**-based application integrated with **LangChain** and **Hugging Face** for developing LLM solutions, leading to a **30%** enhancement in resource optimization.\nEngineered prompt engineering strategies that streamlined the model training process, contributing to a **20%** reduction in development time.\nDeveloped and maintained vector databases leveraging **Pinecone** and **Weaviate** to efficiently store and retrieve embeddings, achieving a **25%** increase in data access speed.\nUtilized **Chroma** for advanced data analytics, allowing for real-time insights and improved data-driven decision-making.\nConducted rigorous parameter tuning and refined models to align with NLP standards, establishing benchmarks that improved model performance metrics by **15%**.\nCollaborated with cross-functional teams to define requirements for AI applications in fintech, ensuring compliance with industry regulations and deadlines.\nLed coding workshops and mentorship initiatives that improved junior developers' proficiency in AI technologies, enhancing team effectiveness.\nDeveloped solutions scattered around RAG strategies, applying them to various project modules for incrementally better outcomes.\nParticipated in problem-solving sessions, fostering an experimental mindset that encouraged innovative approaches to challenges.\nOversaw project timelines to ensure the delivery of high-quality AI solutions within specified deadlines, resulting in a **95%** on-time project completion rate.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Leveraged **Python** for developing machine learning models, enhancing data analysis capabilities and improving project outcomes by 25%.\nExecuted prompt engineering techniques to optimize user interactions with the system, driving engagement rates up by 15%.\nImplemented **LangChain** to streamline NLP processes, resulting in a **30%** increase in processing speed.\nDesigned and developed embeddings for enhanced data retrieval, integrating with **vector databases** such as **Pinecone** and **Chroma** to improve search accuracy by **20%**.\nConducted parameter tuning for advanced models, improving prediction accuracy by **10%**.\nApplied RAG (retrieval-augmented generation) methodologies, increasing the relevance of AI-generated outputs in client-facing applications.\nCollaborated with cross-functional teams to integrate AI solutions in compliance with regulations in fintech and other industries, ensuring application reliability.\nMaintained technical documentation for AI models and workflows, fostering knowledge transfer within teams.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages** \n\t Python, TypeScript, JavaScript \n\n **Backend Frameworks** \n\t NodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices \n\n **Frontend Frameworks** \n\t ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS \n\n **API Technologies** \n\t RESTful API, GraphQL \n\n **Serverless and Cloud Functions** \n\t AWS, Azure \n\n **Databases** \n\t MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, vector databases, Pinecone, Weaviate, Chroma \n\n **DevOps** \n\t CI/CD pipelines \n\n **Cloud & Infrastructure** \n\t Messaging & Caching: Apache Kafka, RabbitMQ, Redis \n\n **Other** \n\t UX/UI Design, Git, GitHub, LLM, prompt engineering, LangChain, Hugging Face, embeddings, RAG, parameter tuning, NLP, problem-solving, experimental mindset, AI in fintech, regulated industries, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Redux",
+  "apply_company": "ClearGrid"
+}

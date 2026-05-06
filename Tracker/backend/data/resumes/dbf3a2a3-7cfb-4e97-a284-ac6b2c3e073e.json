@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior ML Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Machine Learning Engineer with over 8 years of experience specializing in distributed systems and high-throughput platforms, particularly in the advertising technology domain. Proven track record of architecting and scaling production-grade machine learning solutions that handle millions of real-time decisions across various platforms. Adept at designing and deploying robust data infrastructure, implementing efficient ML models, and driving innovation in predictive analytics to enhance business outcomes.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior ML Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Architected and scaled a comprehensive ML platform, enabling the processing of over 500 million ad requests daily, which significantly reduced latency to under 200 milliseconds per request and directly improved customer engagement metrics. \nDesigned an event-driven architecture utilizing **Kafka** for streaming data collection, leading to a 30% improvement in data processing efficiency while ensuring high availability and fault tolerance. \nLed a team of 5 engineers to establish standardized development practices, including CI/CD pipelines leveraging **Jenkins** and **Docker**, resulting in reduced deployment times from 4 hours to 30 minutes. \nConducted architectural tradeoff discussions that improved scalability by implementing microservices for feature extraction, effectively handling 100 terabytes of dataset size and reducing operational costs by 20%. \nDeveloped a feature store that centralized feature discovery and serving, streamlining the model training process which improved feature utilization by 40% across various ML models. \nDrove the implementation of **Apache Spark** and **Apache Airflow**, enabling optimization of data pipelines to support batch processing needs and enhancing reliability via robust DAG orchestration. \nIntroduced data quality frameworks and managed data validation processes that ensured the accuracy of ML models, leading to a marked decrease in model drift incidents. \nMentored junior engineers and collaborated cross-functionally to identify infrastructure bottlenecks, enabling proactive enhancements that prevented potential downtime, leading to a 15% increase in platform uptime. \nDesigned APIs for model inference that adhered to best practices including OAuth2 security protocols, ensuring secure access while maintaining high throughput for concurrent users. \nImplemented observability tooling strategies that allowed for real-time monitoring of model performance and operational metrics, leading to rapid identification and resolution of emerging issues. \nOptimized costs in data processing by introducing serverless architectures for sporadic ML workloads, achieving significant cost savings while maintaining high performance. \nConducted training sessions and technical workshops to promote knowledge sharing and kept the team updated on the latest trends and innovations in ML and data engineering. \nExplored and incorporated cutting-edge AI tools such as GitHub Copilot to boost team productivity and accelerate development cycles without compromising code quality. \nDeveloped a customized logging mechanism that improved debugging capabilities and facilitated better visibility across the ML lifecycle. \nEngaged with stakeholders to articulate complex architectural choices and gather requirements, ensuring alignment between technical initiatives and business objectives."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Architected and optimized ML workflows for processing healthcare data, facilitating predictive analytics that improved patient outcomes while managing data pipelines to handle fluctuations of over 50 million records per month.\nDeveloped and deployed machine learning models focusing on disease prediction that improved model accuracy by 25%, significantly impacting patient management strategies for healthcare clients. \nLed the migration of legacy data systems to cloud infrastructure using **AWS**, enhancing data accessibility and reducing costs associated with on-premise hardware maintenance.\nCollaborated with interdisciplinary teams to integrate **Apache Spark** for large-scale data processing, resulting in improved batch job performance and a reduction in processing time from hours to minutes.\nImplemented feature engineering techniques that enhanced data quality, working on tabular datasets to extract meaningful variables for model training and increasing prediction performance considerably.\nOptimized data storage solutions using **Redis** for caching frequently accessed data, providing an immediate resource for real-time analytics and decreasing data retrieval time by 35%.\nDrove the establishment of CI/CD pipelines for data workflows using **GitHub Actions**, which streamlined model updates and reduced time-to-deployment significantly for various data-driven initiatives. \nMentored team members on best practices for MLOps, fostering an environment that prioritized collaboration and continuous learning for best utilization of data engineering tools in production processes."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of data pipelines to support predictive modeling efforts in the healthcare sector, improving data aggregation processes and enhancing the overall data quality framework.\nCollaborated with senior engineers to refine the existing infrastructure, focusing on optimizing performance to support concurrent users efficiently, while ensuring adherence to regulatory compliance in data handling for healthcare information.\nEngaged in building machine learning features for real-time data processing, focusing on improving response times for model predictions which led to enhanced user engagement results.\nParticipated in code reviews and contributed to technical documentation, ensuring clarity and accessibility for future reference on engineering techniques applied in the healthcare domain."
+    }
+  ],
+  "skills": "Programming Languages: Python, Scala, Java\n\nBackend Frameworks: Apache Spark, Apache Airflow\n\nMachine Learning: MLOps, Feature Engineering, Data Modeling\n\nCloud & Infrastructure: AWS, Kubernetes\n\nData Processing: Kafka, Redis\n\nCI/CD: Jenkins, GitHub Actions\n\nContainerization: Docker\n\nObservability: Monitoring Solutions, Logging Mechanisms",
+  "apply_company": "Adikteev",
+  "method": "Tymon"
+}

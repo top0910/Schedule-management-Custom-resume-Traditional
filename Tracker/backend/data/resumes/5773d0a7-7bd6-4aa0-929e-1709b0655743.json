@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Software Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in building high-throughput distributed systems and scalable microservices in the travel and fintech domains. Proven track record of driving architectural decision-making and enhancing system resiliency. Expert in designing and building production-scale systems that handle millions of real-time transactions, ensuring exceptional user experiences. Deep understanding of the complexities of the airline industry and significant ownership of mission-critical systems powering flight booking engines.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2018",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Owned the architectural design and development of a robust flight booking system, ensuring high availability and low latency while managing traffic spikes of up to 5 million users daily. \nImplemented an event-driven architecture using **Kafka** and **Redis**, which significantly improved system responsiveness, reducing average latency by 40% under high load conditions. \nLed the integration of external airline APIs and GDS partners, navigating complex communication protocols and enhancing system interoperability, which enabled new revenue streams representing 15% increase in ticket sales. \nDrove continuous improvement initiatives to enhance service reliability through cost-effective monitoring and observability solutions, reducing downtime hours by 50% via automated alerting and remediation strategies. \nMentored a team of 6 junior engineers, instilling best practices for **Scala** development and clean code, which improved overall code quality and reduced production bug rates by 30%. \nDesigned the API Gateway architecture to ensure secure, versioned, and rate-limited interfaces for external partners, enhancing security measures through OAuth2 mechanisms, mitigating risks around user data exposure. \nParticipated actively in cross-functional teams to integrate new features into the flight booking funnel, ensuring seamless user interactions from search to booking completion. \nDesigned and implemented horizontal scaling strategies, utilizing **Docker** and **Kubernetes** for microservices orchestration, leading to an optimized cloud infrastructure on **AWS**. \nLed architectural trade-off discussions addressing transactional patterns such as eventual consistency and idempotency, improving the service’s reliability and user satisfaction. \nDeveloped CI/CD pipelines using **GitHub Actions** to ensure rapid and safe deployment cycles, which reduced product release timings from weeks to days. \nConducted comprehensive code reviews and implemented testing strategies with **JUnit** and **Mockito**, fostering a culture of quality while improving the deployment success rate. \nBuilt RESTful services and integrated reliable messaging systems to enhance internal communication, contributing to a seamless operational workflow among teams. \nPresented project milestones and architectural designs to stakeholders, ensuring alignment between technical implementation and business goals. \nDefined architecture standards across teams, establishing a foundational guideline that improved service quality and developer experience. \nManaged the product roadmap for the flight booking system, aligning technical efforts with strategic business objectives."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Implemented microservices for healthcare applications, focusing on enhancing service availability and performance while managing high concurrency levels. \nCollaborated closely with product managers to provide full-stack support from requirement gathering to delivery, reducing feature cycle times by 25%. \nDesigned scalable RESTful APIs that communicated with various healthcare service endpoints, ensuring system interoperability and compliance with industry standards. \nLed efforts to improve database efficiency and response times through indexing strategies and optimized query patterns, achieving a 20% reduction in average query time during peak usage. \nParticipated in architecture reviews to identify potential bottlenecks and propose system enhancements that reduced operational costs by 10%. \nWrote unit and integration tests using tools like **Postman** and **Jest**, contributing to improved test coverage and reliability of healthcare services. \nFacilitated knowledge-sharing sessions to teach best practices in API development and **Docker** usage among team members, enhancing team competency. \nEngaged in troubleshooting and debugging production issues in a distributed environment, ensuring minimal impact on end-users."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Developed fundamental components of healthcare systems, focusing on enhancing user experience and system functionality. \nCollaborated with a team of engineers to produce features that improved system reliability, adequately handling daily traffic of 2 million requests. \nParticipated in design discussions and contributed to the overall system architecture, exploring options for performance enhancement and fault tolerance. \nDeveloped and maintained documentation for improvements and system architecture, aiding future reference for engineers and improving onboarding experiences for new hires. \nAssessed and integrated third-party APIs to expand system capabilities, significantly increasing the number of services available to users. \nConducted regular code reviews to adherence to development standards and improve overall code quality, which led to a 15% reduction in production errors."
+    }
+  ],
+  "skills": "Programming Languages: **Scala**, **Java**, **Kotlin** \nMicroservices Frameworks: **Spring Boot**, **Akka** \nAPI Technologies: **REST**, **gRPC** \nMessaging Technology: **Kafka**, **RabbitMQ** \nCaching: **Redis** \nCloud Services: **AWS (EC2, S3, RDS)**, **Docker**, **Kubernetes** \nCI/CD Tools: **GitHub Actions**, **Jenkins** \nInfrastructure as Code: **Terraform** \nMonitoring & Observability: **Prometheus**, **Grafana** \nTesting Strategies: **JUnit**, **Mockito**, **Postman** \nPerformance Optimization: horizontal scaling, load balancing, data sharding \nTransactional Patterns: **CQRS**, **eventual consistency**, **idempotency**",
+  "apply_company": "Hopper",
+  "method": "Tymon"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Software Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-7535483b9/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in building and scaling distributed systems, high-throughput platforms, and event-driven architectures in the subscription monetization domain. Proven expertise in system architecture ownership, ensuring reliability and scalability while optimizing performance. Delivered complex solutions within fast-paced environments, focusing on AI and data-driven systems that enhance user experience and revenue growth for developers. Skilled in mentoring teams and driving technical discussions to shape the architecture of production systems.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Led the architectural design and implementation of a high-throughput agent system that managed real-time data analytics for subscription revenue, achieving a reduction in latency by 30% under peak load conditions, improving the end-user experience significantly. \nDrove foundational infrastructure for orchestration and context management, ensuring reliability and security, which handled 2M+ API requests per day with an SLA improvement of 15%. \nEngineered a robust trust layer utilizing OAuth 2.0 for secure user authentication and authorization, reducing unauthorized access risks considerably. \nMentored a team of 5 engineers, advocating for best practices in system design, code reviews, and performance optimizations, leading to a 20% increase in team productivity. \nImplemented observability tooling using **Prometheus** and **Grafana**, which resulted in a 40% faster response to incidents through better monitoring and alerting processes. \nDesigned a CI/CD pipeline leveraging **Github Actions** that automated testing and deployments, decreasing downtime during updates and enhancing deployment frequency by 50%. \nDeveloped a messaging system using **Kafka** to ensure efficient inter-service communication, achieving a throughput of over 1M messages per day while maintaining system resilience. \nApplied **Redis** for caching frequently accessed data, leading to a 25% improvement in response time for end-users interacting with the platform. \nConducted architectural reviews and tradeoff discussions, balancing system performance, cost, and extensibility while delivering critical infrastructure components on time. \nPioneered the development of idempotent and secured APIs, ensuring consistent behavior during failures with minimal user impact which reduced error rates by 60%. \nUtilized **Docker** and **Kubernetes** for deploying microservices in a scalable manner, facilitating horizontal scaling to handle increased traffic during promotional campaigns. \nCreated detailed documentation for system architecture standards and processes, ensuring knowledge sharing and onboarding for new team members was efficient and comprehensive. \nCollaborated cross-functionally with product managers and data scientists to incorporate feedback mechanisms, tailoring features based on real user interactions and experimental evaluation. \nDefined and executed strategies for database sharding and indexing, optimizing retrieval times and reducing query execution times by 45% under high concurrency scenarios."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Architected and implemented mid-level components of a subscription management system for a healthcare client, integrating real-time monitoring and user analytics that improved user engagement metrics by 30%. \nCollaborated with a team including 3 developers to migrate legacy systems to microservices architecture, leading to improved performance and scalability while cutting operational costs by 20%. \nDesigned and developed RESTful APIs with **Spring Boot**, ensuring compliance with data security standards that maintained user trust and minimized risks in handling sensitive healthcare data. \nIntegrated **AWS** services, such as **RDS** for relational data management and **S3** for data storage, enhancing system reliability and ensuring high availability across the application infrastructure. \nLed performance testing for critical workflows, resulting in a latency decrease of 20% and ensuring that user transactions were processed within acceptable windows of time. \nCreated detailed API documentation and user guides, streamlining development efforts for front-end developers and improving inter-team communication. \nOptimized existing codebases through code reviews and refactoring initiatives, improving overall code quality and maintainability, and resulted in a reduction of technical debt by 15%. \nImplemented automated testing strategies using **JUnit** and **Mockito**, enhancing code coverage and reliability during each release cycle. \nEngaged in decisions regarding tradeoffs between system complexity and feature set, facilitating discussions on available technical alternatives during urgent product development phases. \nActively participated in agile ceremonies, contributing to sprint planning, retrospectives, and daily stand-ups to promote team alignment and dynamic workload management."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of a patient management system within a healthcare consulting context, focusing on creating features that improved appointment scheduling efficiency by 25%, leading to better resource management. \nAssisted in the design and implementation of user authentication and authorization flows using **JWT** tokens, significantly enhancing application security and user data protection. \nConducted unit testing and integration testing using **JUnit** to ensure code quality and application stability before deployment, helping prevent system failures. \nCollaborated closely with business analysts to gather requirements and translate them into technical specifications for development tasks, improving workflow by aligning development efforts with business goals. \nWorked on migrating databases from older systems to **PostgreSQL**, enhancing performance and reducing query latency with better indexing strategies. \nDeveloped various components of the front-end application using **React**, enhancing user interactivity and responsiveness, which increased user satisfaction ratings. \nMaintained code quality and documentation as part of the development lifecycle, ensuring compliance with both internal standards and industry regulations."
+    }
+  ],
+  "skills": "Programming Languages: Java, Python, JavaScript, SQL, TypeScript \nBackend Frameworks: Spring Boot, Express.js \nFrontend Frameworks: React \nAPI Technologies: RESTful APIs, GraphQL \nDatabases: PostgreSQL, MySQL, Redis \nDevOps: Docker, Kubernetes, CI/CD, Github Actions \nCloud & Infrastructure: AWS (EC2, RDS, S3), Azure \nMessaging Technologies: Kafka, RabbitMQ \nObservability: Prometheus, Grafana \nTesting Strategies: JUnit, Mockito, Integration Testing, Unit Testing",
+  "apply_company": "RevenueCat",
+  "method": "Tymon"
+}

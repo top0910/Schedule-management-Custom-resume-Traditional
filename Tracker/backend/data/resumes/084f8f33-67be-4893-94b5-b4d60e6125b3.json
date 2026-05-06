@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior ML Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in distributed systems and high-throughput platforms. Proven expertise in architecting resilient systems for processing large-scale geospatial imagery while enabling machine learning workflows. Experienced in building production systems with a focus on performance optimization, real-time data processing, and API development within both regulated environments and cloud infrastructures.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior ML Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Engineered a scalable **ML orchestration pipeline** that enabled model training and inference across distributed worker pools, achieving a throughput improvement of over 75% during peak usage scenarios.\nDesigned resilient, high-throughput services capable of processing **terabytes of geospatial imagery** using GPU-accelerated inference, reducing data processing time from weeks to mere hours.\nDeveloped versioned, **idempotent APIs** securing the interaction of AI models allowing clients to streamline complex detection workflows, which led to a 30% reduction in integration time for customer applications.\nCollaborated closely with **ML researchers** to transition state-of-the-art models into production environments, ensuring alignment between cutting-edge research and business needs.\nOptimized memory allocation and **GPU autoscaling** mechanisms leading to a 50% reduction in resource costs while improving inference speed, critical for large-scale imagery processing.\nImplemented **observability tooling** using Prometheus and Grafana, achieving improved system reliability with a 40% decrease in downtime through proactive monitoring.\nEstablished CI/CD pipelines employing **GitHub Actions** to automate deployment processes across various environments, enhancing overall team productivity and deployment speed.\nSpearheaded architectural trade-off discussions related to task queue management and asynchronous processing patterns, successfully balancing performance and resource utilization.\nMentored junior engineers in best practices for designing **distributed systems**, enhancing team capability and accelerating on-boarding processes.\nDefined architectural standards and contributed to the technology roadmap for future system enhancements, directly impacting project delivery timelines and client satisfaction.\nManaged a team of 5 engineers where I fostered knowledge sharing sessions focusing on **container orchestration** and cloud-native architectures, uplifting team skills in cloud service deployment.\nIntegrated **PostgreSQL** for optimized data modeling, effectively managing complex relational data pertinent to geospatial analytics APIs.\nDrove the transition to **Kubernetes** for service deployments, aligning infrastructure capabilities with project scalability requirements in line with business growth objectives.\nAddressed challenges of processing **geospatial data formats** such as GeoTIFF and COG to support diverse client requirements, thereby improving service adaptability.\nDesigned and implemented security layers ensuring data access was tightly controlled and monitored, reducing risk of breaches and ensuring compliance with data governance standards.\nEstablished performance benchmarks for API throughput during failure scenarios, ensuring resilient system behaviors under load, resulting in enhanced customer trust and satisfaction."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Contributed to the architecture of high-availability **data pipelines** for real-time health monitoring applications, ensuring low-latency data processing crucial for timely interventions.\nDesigned scalable systems using **Kubernetes** to automate deployment and scaling of microservices supporting healthcare applications, improving deployment efficiency by 40%.\nEnhanced data processing capabilities by integrating a **Redis** caching layer, resulting in a 60% decrease in repeated database calls and improved application responsiveness.\nParticipated in the design and implementation of **CI/CD practices** that supported continuous deployment and testing across multiple environments, significantly reducing manual release efforts.\nCo-developed intake processing modules that managed large inflows of health data, achieving system throughput improvements while adhering to strict compliance requirements.\nImplemented strategies to optimize resource scheduling and utilization within distributed environments, which directly reduced operational costs by 20% during peak load periods.\nSupported cross-functional teams in the deployment of complex **health data ingestion pipelines**, focusing on reliability and scalability to accommodate growing healthcare datasets.\nAssisted in the establishment of observability practices using ELK stack that enhanced application monitoring and issue resolution capabilities.\nMentored peer engineers in the adoption of **async programming** patterns, improving system responsiveness and providing guidance on best practices in distributed processing.\nEngaged in architectural discussions regarding trade-offs between microservices granularity and monolithic approaches, directly influencing project design choices and client satisfaction."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Developed backend services using **Python** for a healthcare platform, successfully delivering features within timelines and adhering to coding standards.\nCollaborated with team members to establish basic **data pipelines** that supported foundational health information gathering, enhancing the team’s operational capabilities.\nParticipated in regular code reviews ensuring best practices were upheld, fostering a culture of continuous improvement that benefitted team dynamism.\nContributed to API development allowing seamless connectivity between internal and third-party applications, ensuring compatibility and improving client integrations.\nWorked closely with QA teams to implement **testing strategies** aimed at enhancing product reliability, which resulted in reduced bugs in production environments.\nEngaged in routine transactions processing control discussions, which improved understandings of transaction patterns like **idempotency** and eventual consistency during development phases.\nSupported database schema design using **PostgreSQL**, ensuring data integrity and optimal performance for querying large datasets.\nAssisted in the development of project documentation, focusing on system architecture and deployment procedures to streamline the onboarding of new hires."
+    }
+  ],
+  "skills": "**Programming Languages**: Python \n**Backend Frameworks**: FastAPI \n**Databases**: PostgreSQL, Redis \n**Containerization**: Docker, Kubernetes (EKS, K3S) \n**Cloud Services**: AWS (EC2, ECS, S3), GPU infrastructure for ML inference \n**API Technologies**: REST, GraphQL \n**DevOps**: CI/CD (GitHub Actions), Observability tools (Prometheus, Grafana) \n**Others**: Async processing, Task Queues, Geospatial data handling",
+  "apply_company": "blackshark.ai",
+  "method": "Tymon"
+}

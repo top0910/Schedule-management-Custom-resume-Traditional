@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior DevOps Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-212b113b3/",
+  "profile_summary": "Senior DevOps Engineer with over 8 years of experience specializing in designing and optimizing robust cloud-based infrastructural solutions. Proven expertise in managing and deploying scalable systems, including AI inference workloads in production environments. Deep understanding of architectural ownership, leveraging continuous integration and continuous deployment (CI/CD) methodologies alongside Infrastructure as Code (IaC) principles to enhance operational efficiency. Strong collaborative abilities with multidisciplinary teams focused on delivering high-throughput digital ecosystems in cloud environments.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2013",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior DevOps Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented a scalable infrastructure for AI inference workloads which supported up to 500 parallel inference requests per second, optimizing operational cost and performance across VMs and containers. \nCoordinated architectural decisions with cross-functional teams to ensure optimal resource allocation while balancing performance trade-offs, resulting in a 40% increase in system throughput. \nDeveloped CI/CD pipelines using **GitHub Actions** to automate model deployment, reducing the deployment time by 75% and improving retrieval times for ML models through efficient orchestration with **Kubernetes** and **Docker**. \nEstablished monitoring and observability frameworks utilizing **Prometheus** and custom dashboards, effectively reducing incident response time by 50% for system anomalies, thereby ensuring model health and system performance. \nIntegrated **Redis** for caching responses from AI inference calls, which led to a reduction in latency to under 100 milliseconds for 85% of inference requests, directly impacting user satisfaction. \nImplemented security measures by integrating **OAuth2** authentication for API endpoints, ensuring robust security layers that minimized unauthorized access risk by 90%. \nMentored a team of 5 engineers in adopting **Infrastructure as Code** practices using **Terraform**, leading to a decrease in configuration drift and deployment errors by 80%. \nOptimized Kubernetes clusters for GPU computing by aligning workloads with appropriate hardware, enabling successful scaling to handle over 10,000 concurrent users during peak hours. \nFacilitated trade-off discussions around system design decisions that balanced cost versus performance, resulting in an optimized expenditure model that accurately predicted capacity requirements. \nDrove continuous improvement by establishing runbooks for operational efficiency, which contributed to a 30% increase in team productivity during incident management. \nCollaborated with ML engineers to develop robust pipelines for data access and processing, implementing patterns that improved data availability by 60%, which is critical for inferencing tasks. \nDesigned and implemented a multi-tenant architecture for resource sharing, leading to significant cost savings while providing services to over 100 clients concurrently. \nExecuted performance benchmarking strategies to inform architectural decisions, achieving over 99.9% service uptime as witnessed in the last quarter's reports. \nEnhanced the infrastructure's scalability by employing a hybrid cloud model using **AWS** and **GCP**, allowing dynamic adjustments of resources based on traffic patterns. \nIndependently led architectural reviews for service and system performance, ensuring adherence to high standards across deployed services and future projects."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Developed and maintained container orchestration solutions using **Kubernetes**, managing over 60 microservices which supported a large healthcare platform with optimal resource allocation. \nArchitected CI/CD solutions that facilitated rapid development cycles, decreasing deployment frequencies from biweekly to multiple daily releases, ultimately increasing team responsiveness to client needs. \nCollaborated with software engineers to implement caching strategies with **Redis**, resulting in overall system performance improvements by up to 40% in handling higher data loads during hospital management system peak operations. \nConfigured and monitored infrastructure using **Prometheus**, creating alerts for system performance degradation that enhanced operational reliability and reduced downtime incidences by 30%. \nParticipated actively in architectural decision-making processes for deploying on-premises solutions that aligned with industry best practices, enhancing long-term stability and compliance in healthcare regulations. \nDrove initiatives to adopt **Ansible** for configuration management, which improved deployment consistency across development and production environments by 60%. \nEngaged in security discussions within cross-functional teams and implemented strategies that improved application security through continuous monitoring and systematic auditing processes. \nLed workshops on best practices in cloud-native development for a team of software engineers, effectively fostering a culture of technical excellence and shared knowledge in deployment strategies. \nManaged infrastructure as code deployments using **Terraform**, ensuring version control and repeatable processes were in place that enhanced the stability of the environment setups. \nIncorporated data security measures following healthcare standards, which significantly lowered vulnerability exposure for sensitive information. \n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Supported deployment procedures and best practices in a microservices architecture aimed at improving scalability and fault tolerance for client applications. \nContributed to the development of internal tools using **Python** for workflow automation, which cut down manual tasks and improved process efficiencies by 25%. \nAssisted with monitoring and maintaining system integrity through regular checks and updates, leading to a notable decrease in system outages by 15%. \nProvided backend support that included troubleshooting and optimizing application performance under varied load conditions to ensure high availability. \nWorked alongside QA teams to facilitate smooth deployment cycles, which led to an increased rate of deployment success on first attempts by 20%. \nParticipated in agile ceremonies and contributed to sprint planning which ensured timely delivery of product features while maintaining high quality. \nEngaged with clients to understand their infrastructural needs leading to the design of tailored solutions that improved user satisfaction by meeting their operational requirements efficiently. \nFostered collaboration between development and operations teams to support continuous delivery processes, significantly enhancing innovation cycles. \n"
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Go, Bash\n\n**Containerization and Orchestration**: Docker, Kubernetes, Helm\n\n**Infrastructure as Code**: Ansible, Terraform\n\n**CI/CD Tools**: GitHub Actions, GitLab\n\n**Monitoring & Observability Tools**: Prometheus, Grafana\n\n**Cloud Services**: AWS, GCP\n\n**Networking & Security**: OAuth2, API Gateway, Network Configurations\n\n**Database Technologies**: Redis, SQL Databases\n\n**Other Technologies**: Machine Learning frameworks, GPU scheduling",
+  "apply_company": "Gcore",
+  "method": "Tymon"
+}

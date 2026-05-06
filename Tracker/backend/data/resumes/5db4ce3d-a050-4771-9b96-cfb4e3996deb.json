@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Anti-Detection Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://linkedin.com/in/rodrigo-santos-545bb8124",
+  "profile_summary": "Senior Anti-Detection Engineer with over 8 years of experience specializing in bypassing and reverse engineering in web data pipelines. Proven expertise in developing scalable, high-throughput systems, including session infrastructure and stealth browser technologies. Architected robust solutions for enterprise clients across ecommerce and AI/ML domains, focusing on incident response, system resilience, and latency optimization while maintaining stringent security protocols.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Anti-Detection Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Delivered advanced bypass solutions for protection stacks including WAF and CAPTCHA, which increased extraction success rate by 30% amid evolving security protocols. Designed a resilient session infrastructure handling persistent identities and multi-step authentication flows, reducing authentication failures by 40%.\nExecuted reverse engineering of complex JavaScript structures to isolate token generation processes, which effectively lowered the time to implement new bypasses by 50% and improved operational efficiency.\nMonitored and optimized bypass health in production environments, identifying block-rate spikes and implementing alerting mechanisms that reduced incident response time by 25%.\nOwned incident response protocols for extraction failures and ensured documentation standards were met, enabling seamless handover of processes to other engineers, thereby increasing team efficiency by 20%.\nCreated internal tooling for packaging token APIs and fingerprint modules, significantly enhancing shared components' reusability across projects, reducing development time for future bypass solutions by 35%.\nCollaborated on refining scraping infrastructure, leading to the implementation of distributed workers and optimizing retry logic, which improved data collection throughput by 45% under high-load scenarios.\nImplemented stealth browser tools within headless automation contexts which provided a 15% increase in successful data extractions without detection by sophisticated security measures.\nConducted rigorous testing and verification against various WAF bypass solutions including DataDome and Cloudflare Turnstile, achieving compatibility across multiple environments, which ensured operational continuity for clients.\nDesigned and executed structured experiments tracking cost-per-1k-records across multiple fingerprint permutations, which facilitated data-driven decision-making for process optimizations and resource allocation.\nConceived browser fingerprinting algorithms integrating behavioral emulation techniques, leading to a significant reduction in the detection rates of scraping activities by enterprise clients.\nLed cross-functional engagements with product and data teams to provide insights on leveraging the scraping infrastructure effectively, resulting in a 20% decrease in developer workload for scraping projects.\nManaged and led initiatives to improve security measures across scraping activities, including deobfuscating JavaScript for token generation, which resulted in reduced security risks on client platforms.\nImplemented CI/CD for deployment of bypass updates reducing integration errors by 30%, thereby stabilizing production systems more effectively.\nAnalysed and diagnosed TLS and TCP fingerprinting discrepancies, providing mitigation strategies that aligned production environments with user-level execution, ensuring seamless data extraction operations."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Developed and executed WAF bypass strategies, enabling extraction methodologies to navigate complex security obstacles that improved uptime by 40% in client deployments.\nImplemented dynamic analysis methodologies for JavaScript programs to ensure consistent and secure data scraping processes, resulting in a 20% reduction in rework due to misalignments in token usage.\nCollaborated with cross-functional teams to transition headless automation flows into efficient request-based pipelines, significantly decreasing network overhead and latency in data acquisition.\nLed initiatives to improve metrics tracking around successful requests versus failures, operationalizing data logged through Docker containers, which informed ongoing optimization discussions.\nContributed to optimizing backend architectures with Python and Go, enhancing responsiveness of data pipelines and lowering operational costs by 15% through improved resource management.\nDesigned caching mechanisms utilizing Redis to minimize repetitive data fetches, resulting in a 30% improvement in data retrieval times for large-scale requests.\nFormulated comprehensive testing strategies for new features in reverse engineering workflows, incorporating unit testing and code reviews that enhanced code reliability and maintainability across the team.\nSuccessfully guided a team of junior engineers in understanding advanced scraping techniques, significantly reducing their onboarding time and increasing the overall productivity by 25%.\nSpearheaded documentation initiatives for existing scraping processes, which standardized onboarding practices and improved process adoption across teams."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of scraping solutions in JavaScript focusing on effective data collection mechanisms for client deliverables in fast-paced environments.\nSupported backend functionalities using Flask to streamline data handling procedures, which enabled quicker turnaround times for team projects.\nParticipated in conducting security assessments of server infrastructures focusing on identifying potential vulnerabilities, fostering improved data protection practices within the team.\nEngaged in collaborative software development cycles, helping implement new features based on client feedback that enhanced user experience while ensuring feature viability.\nAssisted in the deployment of microservice architectures to isolate backend functionalities which streamlined data processing and improved resource efficiency across the application landscape."
+    }
+  ],
+  "skills": "Programming Languages: Python, Go, JavaScript\n\nAnti-Detection & Fingerprinting: WAF Bypass (DataDome, Cloudflare Turnstile, Imperva), Fingerprinting (JA3/TLS, TCP, HTTP, HTTP/2)\n\nReverse Engineering: JS Deobfuscation, Mobile API Analysis (SSL Pinning Bypass), Wireshark, HTTP Toolkit\n\nBackend & Infrastructure: Asyncio, Aiohttp, HTTPX, FastAPI, Flask, Scrapy, Pandas\n\nDevOps: Docker, AWS Lambda, ELK Stack\n\nCaching: Redis\n\nMonitoring: Internal Tooling, Metrics Tracking",
+  "apply_company": "SOAX",
+  "method": "Tymon"
+}

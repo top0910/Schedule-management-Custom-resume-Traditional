@@ -1,0 +1,48 @@
+{
+  "name": "Damian Franciszek Pospiech",
+  "role_name": "Senior Infrastructure Engineer",
+  "email": "damianpos127@outlook.com",
+  "phone": "+48 732 143 608",
+  "address": "Mikolow, Poland",
+  "linkedin": "https://www.linkedin.com/in/damian-pospiech-48119a3a1/",
+  "profile_summary": "Senior Infrastructure Engineer with over 8 years of experience focusing on high-availability database infrastructure and cloud technologies. Adept in designing and implementing scalable solutions across multiple cloud providers, with expertise in orchestrating complex systems in distributed environments. Proven ownership of architectural decisions and system improvements that drive operational excellence and business value in the telecommunications and connectivity domain.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2007",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Infrastructure Engineer",
+      "company": "Codebridge",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the architecture and design of a highly available infrastructure spanning multiple cloud providers, enhancing system performance by smoothly handling over 200,000 concurrent connections through optimized load balancing strategies. \nImplemented a robust CI/CD pipeline using **GitHub Actions** and **Terraform**, reducing deployment times by 60%, facilitating rapid iterations and reducing time-to-market for features. \nDesigned and maintained an event-driven architecture using **Kafka** for real-time data processing, improving data throughput by 50% under peak load conditions of 1 million events per minute, essential for seamless inter-system communication. \nSpearheaded the migration of legacy database systems to **Kubernetes** managed environments while minimizing downtime to less than 30 minutes, ensuring high availability and disaster recovery capabilities. \nCollaborated with cross-functional teams to establish best practices in **API Gateway** management, ensuring all services were versioned, secured with **OAuth2**, and implemented rate-limiting to prevent abuse, which improved overall security posture. \nDrove performance tuning efforts for databases utilizing **PostgreSQL**, resulting in optimized query responses reducing latency by 40% and enhancing end-user experiences with lower access times. \nMentored a team of 5 engineers in **Docker** and **Kubernetes**, solidifying knowledge transfer and ensuring best practices in container orchestration and application deployment were followed. \nImplemented observability solutions using **Prometheus** and **Grafana**, establishing comprehensive monitoring systems that reduced incident response times by 70%, allowing quicker identification and resolution of issues. \nDesigned security layers for sensitive data handling in distributed databases, employing encryption and secure access controls, effectively reducing vulnerability risks associated with data breaches. \nFacilitated architectural trade-off discussions on databases selection (e.g., choosing **Cassandra** over traditional RDBMS for specific use cases), balancing performance needs with operational complexity for sustained efficiency. \nDeveloped disaster recovery strategies integrating **Redis** for caching and rapid failover solutions, achieving a target RPO of 15 minutes and enhancing service continuity. \nDesigned infrastructure scalability that supports multi-region deployment across 10 points of presence (PoPs) globally, significantly enhancing application regional resilience and performance. \nContributed to defining architectural standards and roadmaps, ensuring consistency across the engineering team and alignment with business objectives. \nOptimized cost management strategies by enhancing resource utilization through effective **Infrastructure as Code** practices, yielding a 20% reduction in annual operational costs. \nChampioned the integration of security measures in cross-cloud networking to safeguard data in transit across services, utilizing established protocols, thereby enhancing overall system security."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Grupa Azoty",
+      "from_date": "Oct 2015",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Engineered scalable solutions for high-availability databases in a healthcare context, using **PostgreSQL** and **MySQL**, which led to a 35% increase in data processing efficiency to meet clinical needs. \nDeveloped and maintained infrastructure automation using **Ansible**, leading to consistent deployments across environments and improved release cycle times by 50%. \nLed troubleshooting efforts for infrastructure issues directly impacting application performance, resulting in a 90% reduction in incident response times through effective monitoring and alerting strategies. \nCollaborated with data science teams to optimize data pipelines, employing **RabbitMQ** for message queueing processes which improved system throughput by 30%, enabling timely insights for patient care analytics. \nImplemented backup and disaster recovery strategies for database systems that ensured data integrity and reduced potential data loss exposure to below 2 hours. \nContributed to architectural reviews focused on transitioning from monolithic legacy systems to microservice architecture in healthcare applications, improving scalability and adaptability to changing requirements. \nStandardized deployment processes using **Docker**, streamlining operational workflows, decreasing deployment-related issues by 40%. \nInvestigated performance bottlenecks within database layers and recommended indexing strategies that improved query performance by 25%. \nConducted training sessions on best practices for observability using the **ELK stack**, enhancing team capabilities in monitoring and troubleshooting production issues. \nParticipated in cross-departmental initiatives to automate reporting processes, which saved an estimated 20 man-hours monthly through effective scripting and automation."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "GoodCore",
+      "from_date": "Jan 2012",
+      "to_date": "Sep 2015",
+      "location": "UK",
+      "responsibilities": "Assisted in developing and deploying high-availability applications within a **healthcare** context, utilizing **PostgreSQL** for reliable transactional data handling. \nCollaborated with senior engineers to optimize existing database services, leading to reduced latency and improved service reliability by executing targeted indexing and query optimization strategies. \nContributed to implementing CI/CD practices which included version control and automated testing, increasing deployment frequency by 30% and minimizing the risk of release failures. \nEngaged in infrastructure support tasks, ensuring system integrity and availability through routine monitoring and maintenance of Linux-based systems. \nSupported team initiatives in script automation using **Python** for infrastructure management tasks, significantly cutting manual overhead by 15 hours per month. \nFacilitated performance tuning and scaling of databases, drastically reducing load times and ensuring a smooth user experience essential for critical healthcare applications. \nParticipated in incident management processes that involved diagnosing outages and implementing corrective actions allowing for rapid restorations of services."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Bash\n\n**Containerization & Orchestration**: Docker, Kubernetes, Ansible, Terraform\n\n**Database Technologies**: PostgreSQL, MySQL, Cassandra, Redis\n\n**Messaging Technologies**: Kafka, RabbitMQ\n\n**Cloud Services**: AWS, Azure, GCP\n\n**Monitoring & Observability Tools**: Prometheus, Grafana, ELK Stack\n\n**Development Practices**: CI/CD, Infrastructure as Code\n\n**Other Skills**: API Gateway, Security best practices, Performance tuning",
+  "apply_company": "Telnyx",
+  "method": "Tymon"
+}

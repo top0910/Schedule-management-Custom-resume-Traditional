@@ -1,0 +1,48 @@
+{
+  "name": "WenShuo Huang",
+  "role_name": "Senior Video Engineer",
+  "email": "wenshuohuang005@outlook.com",
+  "phone": "+18183907559",
+  "address": "San Francisco, CA, United States",
+  "linkedin": "https://www.linkedin.com/in/wenshuohuang/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in video and media engineering, focusing on high-throughput production systems and intelligent video processing. Proven track record of designing and implementing robust architectures for video ingestion, decoding, chunking, storage, and playback pipelines tailored for AI-native applications. Expertise in ensuring performance optimization while balancing cost and quality across distributed systems in the video domain.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2012",
+      "location": "US",
+      "university": "University of California, Berkeley"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Video Engineer",
+      "company": "Google",
+      "from_date": "May 2022",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Architected and implemented a comprehensive video processing pipeline that optimized ingestion, decoding, chunking, storage, and retrieval processes, resulting in a 30% reduction in processing time across large-scale video datasets while enabling AI model performance for real-time applications.\nLed architectural trade-off discussions regarding codec support, choosing between H.264 and AV1 based on quality metrics, achieving a cost efficiency improvement of $0.02 per video processed.\nDesigned a low-latency streaming pipeline using HLS and WebRTC, which reduced the data ingestion latency by 50% and provided immediate access to AI-driven insights for ongoing video analysis.\nDeveloped intelligent content-aware chunking methodologies incorporating semantic analysis, improving downstream AI model performance by ensuring relevant video segments were prioritized for processing.\nSpearheaded the creation of a scalable storage architecture accommodating petabyte-scale video datasets, leveraging a tiered storage strategy that balanced hot and cold data access while enhancing retrieval speeds by 60%.\nAuthored and standardized video engineering best practices, mentoring a team of 12 engineers on codec internals, optimizing decoder efficiency through GPU acceleration with NVDEC technologies, fostering a culture of excellence in video processing.\nImplemented comprehensive observability tools, enabling quick incident response and proactive monitoring of media pipelines, which reduced incident response times by 40% in production environments.\nCollaborated closely with machine learning teams to develop preprocessing strategies, linking the decisions on resolution and frame-rate adaptations to tangible improvements in model training results.\nEngineered custom integrations with FFmpeg and libav, harnessing superior filter graphs and demuxers that accelerated video processing tasks by a factor of three compared to standard methodologies.\nOversaw cross-functional partnerships with product teams to translate AI video analysis outputs into actionable customer features, successfully improving user engagement by 25%.\nChampioned performance tuning protocols, applying SIMD principles and memory layout optimization in C/C++ to sustain processing speeds under high load conditions.\nDelivered innovative solutions to complex video format challenges by extensively testing and debugging decoding failures at scale, which ensured seamless playback experiences with reduced downtime.\nFacilitated the design of intelligent resource allocation mechanisms in media processing, maximizing pipeline parallelism and achieving a 20% decrease in overall operational costs.\nMaintained rigorous documentation for video engineering methodologies, serving as the internal subject matter expert and resource for ongoing educational initiatives.\nContributed to open-source projects expanding FFmpeg’s capabilities by integrating new codec support, enhancing community interest and adoption of cutting-edge processing features.\nExecuted strategic oversight of video processing pipelines across enhanced environments, ensuring adaptability in constrained settings without compromising quality standards."
+    },
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "BrightBytes",
+      "from_date": "Jul 2019",
+      "to_date": "May 2022",
+      "location": "US",
+      "responsibilities": "Designed and developed scalable server-side applications utilizing Python that processed streaming video data for healthcare analytics, ensuring compliance with data regulations while improving data throughput by 25% across platforms.\nFunctioned as a lead engineer in a cross-functional team focused on building a microservices architecture for video analytics, which enabled independent deployments and reduced release timelines by over 30%.\nCollaborated with product management to define video service features allowing for dynamic streaming adjustments based on user requirements, which directly improved user satisfaction metrics.\nOptimized existing video processing scripts and pipelines for runtime efficiency, achieving a 40% reduction in resource consumption while maintaining application performance standards under high load conditions.\nCoached junior engineers on best practices in video processing, implementation of test-driven development (TDD), and debugging techniques enhancing team productivity.\nIntegrated caching strategies with **Redis** for intermediate video storage needs which improved retrieval latency by 35%, contributing to more responsive application features in high traffic scenarios.\nConducted thorough performance analysis on ML pipelines, establishing benchmarks for video processing latency and throughput, resulting in documented strategies that improved future project efficiencies.\nCoordinated with other engineering teams to ensure alignment on coding standards and security best practices, contributing to an overall elevation of the technical quality of deliverables.\nInvestigated and implemented asynchronous processing in video ingestion architectures, reducing bottlenecks that impacted real-time data availability.\nSpearheaded initiatives to evaluate new technologies aimed at enhancing video encoding processes, including implementing experimental formats that reduced data sizes significantly."
+    },
+    {
+      "role": "Senior FrontEnd Engineer",
+      "company": "BrightBytes",
+      "from_date": "Sep 2012",
+      "to_date": "Jul 2019",
+      "location": "US",
+      "responsibilities": "Contributed to the development of video delivery platforms through hands-on programming in **Python** and **Java**, focusing on optimizing transcoding processes for educational content delivery.\nAssisted in debugging complex video streaming issues, creating robust solutions that resolved playback failures for over 90% of reported incidents in production.\nCollaborated in automation efforts for CI/CD pipelines using **Docker** and **Kubernetes**, reducing the deployment time for video processing applications significantly.\nParticipated in the development of REST APIs for video content distribution, ensuring security standards were met through OAuth2 implementations, resulting in enhanced user trust and system integrity.\nGained experience in integrating video processing with various external systems and databases, increasing interoperability and data flow between components in the overall infrastructure.\nSupported data-driven decisions on video content offerings by analyzing user engagement statistics, significantly influencing product feature developments."
+    }
+  ],
+  "skills": "**Programming Languages**: C, C++, Rust, Python\n\n**Backend Frameworks**: FFmpeg, libav\n\n**API Technologies**: RESTful, HLS, DASH, WebRTC\n\n**Databases**: Redis\n\n**Cloud & Infrastructure**: AWS EC2, S3, ECS\n\n**DevOps**: Docker, Kubernetes, CI/CD, Testing Strategies\n\n**Other**: GPU-accelerated video processing, Video encoding, Decoding strategies, Cost optimization",
+  "apply_company": "TwelveLabs",
+  "method": "Tymon"
+}

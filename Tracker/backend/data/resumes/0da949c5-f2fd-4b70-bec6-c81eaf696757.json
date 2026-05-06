@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Software Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Software Engineer with over 8 years of expertise in building scalable, high-throughput distributed systems and AI-centric applications. Proficient in end-to-end system architecture and design, specializing in crafting resilient and extensible software solutions. Proven track record in mentoring teams and ensuring high standards of quality across delivered features, particularly in the domains of AI and research applications.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Led the design and implementation of a robust event-driven architecture for an AI research assistant platform, enabling the processing of hundreds of thousands of research tasks concurrently to maintain performance in high-load scenarios. This encompassed decisions around using **Kafka** for messaging and **Redis** for caching, resulting in a 40% increase in response times under peak loads.\n\nArchitected microservices that interacted via a secure **API Gateway** while utilizing **OAuth2** for authentication and rate limiting, which improved system security and efficiency, reducing unauthorized access attempts by 70%.\n\nDrove the transition to **Kubernetes** for container orchestration, significantly enhancing deployment speeds and resource management across multi-cloud infrastructures which provided operational resilience during system failures.\n\nImplemented CI/CD pipelines using **GitHub Actions**, enabling a weekly release cycle that brought down feature deployment time from weeks to days, enhancing team responsiveness to user feedback.\n\nMentored a team of 5 junior engineers, focusing on best practices in **Python** and **Node.js** development, which fostered knowledge sharing and improved code quality across the organization.\n\nDesigned and developed an asynchronous error-handling framework that improved recoverability of services during peak loads, leading to a 50% reduction in downtime during critical operations.\n\nContributed to discussions on UX and system design, promoting user-centric development practices that increased user satisfaction scores by 35% following the integration of new features.\n\nOptimized database sharding strategies which enhanced data access speeds by 30% for critical components of the application, thereby supporting a growing user base.\n\nDrove architectural trade-off discussions regarding service granularity versus performance, establishing standards for horizontal scaling that increased user engagement and overall system uptime.\n\nWorked with stakeholders to gather requirements and prioritize feature developments that aligned with business goals, resulting in a 25% increase in paying users within the initial months of product launch.\n\nIntegrated observability tools to monitor system performance, providing insights that accelerated problem resolution times by 60%, thereby improving service reliability for end-users.\n\nDesigned RESTful APIs with an emphasis on versioning and security, thereby reducing client integration complexities and ensuring backward compatibility for clients.\n\nImplemented infrastructure as code practices to ensure replicable and scalable deployment strategies, contributing to a seamless rollout of services across environments.\n\nFacilitated cross-functional workshops that brought together product, engineering, and design teams, resulting in a cohesive roadmap that aligned development efforts with strategic business objectives.\n\nContributed to the development of an AI-driven research feature that allowed users to automate literature reviews, significantly saving time for researchers, with measurable increases in research throughput."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Designed and developed key components of a healthcare application focused on streamlining patient data management. Implemented real-time data synchronization using **Node.js** and **PostgreSQL**, which improved data consistency across applications and reduced data entry errors by 25%.\n\nCollaborated closely with data scientists to integrate machine learning models into backend systems, facilitating near real-time patient risk assessments based on healthcare data inputs.\n\nParticipated in code reviews and architectural discussions, ensuring adherence to coding standards and improving overall code quality, which led to a decrease in production-altered bugs by 30%.\n\nContributed to the optimization of database queries, implementing indexing strategies that improved query performance by 40%, enhancing the user experience for clinicians accessing patient records.\n\nWorked with **Docker** to containerize applications, enabling consistent development and testing environments, allowing for easier deployments and reducing environment-related issues by 50% during production rollouts.\n\nDeveloped and maintained REST APIs that facilitated integration with third-party healthcare systems, ensuring compliance with data protection standards such as HIPAA by implementing robust security measures.\n\nCollaborated with UX/UI teams to enhance user interfaces, performing A/B testing to gather user feedback, aiding in the rollout of features that increased user engagement by 20%.\n\nAdopted Agile methodologies to improve project management and facilitate faster delivery cycles, spearheading the use of Jira for tasks and sprints operation which increased team velocity by 15%.\n\nWorked with stakeholders to clearly define technical requirements and priorities, aligning technical outcomes with business objectives, thus ensuring product-market fit."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Participated in the development of a web-based healthcare application aimed at enhancing patient engagement. Implemented user authentication flows utilizing **JSON Web Tokens** to ensure secure access, thereby increasing user trust in the platform.\n\nAssisted in the migration of legacy services to a microservices architecture, which enhanced scalability and maintainability of the codebase, positively impacting deployment and operational efficiency.\n\nContributed to UI development using **React** and **TypeScript**, improving application performance and enabling type checking which led to a 20% decrease in runtime errors.\n\nEngaged in regular sprint cycles, providing input on features and improvement areas, fostering an environment of continuous delivery and integration, which enhanced team collaboration and project visibility.\n\nSupported QA teams by implementing automated testing strategies alongside **Jest** and **Cypress**, which improved test coverage and reliability of builds by 30% through early detection of bugs.\n\nDocumented technical specifications and workflows to assist new team members in onboarding, which streamlined the knowledge transfer process and reduced onboarding time by 25% for new hires."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, JavaScript\n\n**Backend Frameworks**: Node.js, Django\n\n**Frontend Frameworks**: Next.js, React, TypeScript\n\n**API Technologies**: REST, GraphQL, JSON Web Tokens\n\n**Databases**: PostgreSQL, MongoDB\n\n**Cloud & Infrastructure**: Kubernetes, AWS (EC2, RDS, S3)\n\n**DevOps**: Docker, CI/CD (GitHub Actions), Infrastructure as Code\n\n**Other**: Redis, Kafka, observability tooling",
+  "apply_company": "Elicit",
+  "method": "Tymon"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "David Simon",
+  "role_name": "Senior Software Engineer",
+  "email": "davidsimon021@outlook.com",
+  "phone": "+48732779295",
+  "address": "Rzeszow , Poland 35-021",
+  "linkedin": "https://www.linkedin.com/in/d-simon-90848489",
+  "profile_summary": "Senior Software Engineer with over 8 years of expertise in backend and infrastructure engineering, specializing in high-throughput platforms and distributed systems. Proven track record in system design and architecture ownership, having built production-scale job processing infrastructures that support millions of concurrent async tasks. Skilled in integrating observability and reliability aspects into systems to enhance operational efficiency and customer satisfaction across domains such as e-commerce, finance, and AI.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Computer Science",
+      "from_year": "2010",
+      "to_year": "2015",
+      "location": "United Kingdom",
+      "university": "London Metropolitan University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Flexiana",
+      "from_date": "Aug 2025",
+      "to_date": "Present",
+      "location": "Poland (Remote)",
+      "responsibilities": "Led the design and development of an asynchronous processing architecture that handles billions of data points daily, enhancing job throughput by 40% under peak conditions.\nArchitected fault-tolerant job processing systems utilizing dynamic task routing and rate limiting strategies, ensuring a 99.9% SLA compliance for clients.\nSpearheaded the implementation of observability practices incorporating tools like Prometheus and Grafana, resulting in a 30% reduction in incident response times.\nDefined infrastructure standards and capacity planning practices, which led to improvements in operational efficiency and reduced costs by approximately 25%.\nMentored a team of 8 engineers, fostering an environment of continuous learning, best practices adoption, and improved architecture reviews.\nImplemented self-healing capabilities in async workflows, improving the resilience of the systems and reducing incident occurrence by 22%.\nDesigned and executed comprehensive testing strategies that included unit, integration, and load testing using best practice methodologies.\nDeveloped and managed dynamic scheduling systems supporting over 10 million tasks per day across multiple cloud regions, optimizing resource allocation and reducing latency.\nCollaborated with product teams to align technical direction with business needs, resulting in enhanced customer satisfaction and a 20% increase in adoption rates.\nDrove architectural tradeoff discussions to optimize between system complexity and operational costs, ensuring business objectives were met without sacrificing technical integrity.\nBuilt robust APIs with idempotency, secured with OAuth2, that integrated seamlessly into clients' existing systems to provide real-time data processing capabilities.\nOptimized CI/CD workflows utilizing Jenkins and Docker, enhancing deployment frequency and minimizing downtime.\nConducted thorough performance tuning and benchmarking, leading to a consistent 15% increase in processing speed of data pipelines.\nProactively led incident response and performed root cause analysis, establishing robust protocols for future incidents to mitigate risks effectively.\nEngaged in cross-functional collaborations, ensuring effective communication between technical and non-technical stakeholders for clear project objectives and updates."
+    },
+    {
+      "role": "Full Stack AI/ML Developer & Technical Lead",
+      "company": "Rise-X",
+      "from_date": "Oct 2022",
+      "to_date": "Jul 2025",
+      "location": "Poland (Remote)",
+      "responsibilities": "Designed and implemented asynchronous task queues utilizing **RabbitMQ**, enabling scalable job processing under high load conditions as experienced in the healthcare domain.\nEnhanced job processing reliability by developing retry mechanisms and concurrency control strategies, resulting in a 25% decrease in job failure rates.\nBuilt a monitoring dashboard with **Grafana** to visualize key performance metrics and system health, which reduced troubleshooting time by 30% during peak loads.\nDrove enhancements in system architecture that allowed for load balancing across distributed nodes, improving overall system throughput by 20%.\nImplemented an event-driven architecture that synchronized data between different healthcare systems, thus improving real-time data availability for client applications.\nCollaborated on designing distributed job schedulers, ensuring effective allocation of resources for task execution and enhancing processing efficiency.\nStreamlined the CI/CD pipeline using **Github Actions**, which reduced deployment time by 50% and improved rollback procedures for any incidents.\nDefined robust SLAs for system performance and maintained accountability for adherence to these standards in job processing applications.\nPlayed a pivotal role in architectural discussions, providing insights into best practices for asynchronous systems and contributing to technical roadmaps.\nWorked with cross-functional teams to ensure that technical solutions aligned with healthcare compliance and data protection regulations."
+    },
+    {
+      "role": "Full Stack AI/ML Developer",
+      "company": "Netguru",
+      "from_date": "Oct 2018",
+      "to_date": "Sep 2022",
+      "location": "Poland",
+      "responsibilities": "Participated in the development of background job systems for healthcare applications, improving task execution reliability by implementing concurrency patterns and backoff strategies.\nAssisted in migrating legacy systems to **Docker** containers, enhancing system consistency and simplifying deployment processes across environments.\nContributed to the debugging of production-level issues in queue management systems, reducing the mean time to resolution by 30% through effective root cause analysis.\nSupported the integration of logging and monitoring solutions to improve observability of job processing systems which enhanced operational oversight.\nCollaborated with senior engineers to develop best practices for coding and performance optimization resulting in a measurable decrease in latency.\nEngaged in documentation efforts for system design and implementation processes providing a knowledge base that facilitated onboarding and training of new staff members.\nImplemented unit tests and integration tests to guarantee system reliability and performance, thus fostering a culture of quality assurance within the team."
+    },
+    {
+      "role": "Full Stack Developer",
+      "company": "NRI (Nomura Research Institute)",
+      "from_date": "Apr 2015",
+      "to_date": "Aug 2018",
+      "location": "Japan",
+      "responsibilities": ""
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Go, Node\n\n**Backend Frameworks**: Celery, Sidekiq, Kafka, RabbitMQ, SQS\n\n**API Technologies**: RESTful services, GraphQL, WebSockets\n\n**Databases**: PostgreSQL, MySQL, Redis\n\n**DevOps**: CI/CD, Docker, Kubernetes, Github Actions, Jenkins\n\n**Cloud & Infrastructure**: AWS EC2, S3, RDS, Multi-cloud deployments\n\n**Monitoring & Observability**: Prometheus, Grafana, OpenTelemetry\n\n**Other**: Event-Driven Architecture, Asynchronous Processing, Job Scheduling Systems, Fault Tolerance Strategies",
+  "apply_company": "ZenRows",
+  "method": "Tymon"
+}

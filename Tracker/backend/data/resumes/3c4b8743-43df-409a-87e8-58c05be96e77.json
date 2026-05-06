@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Security Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Security Engineer with 9+ years of experience in designing and implementing security solutions with a strong focus on SIEM, SOAR, EDR, XDR, and **AWS**. Proficient in leveraging advanced technologies such as **Kubernetes** and **Python** to enhance security frameworks and streamline incident response processes. Adept at utilizing tools like **Crowdstrike** and developing Infrastructure as Code to bolster security postures. Bringing a strong background in problem-solving and effective communication to collaborate across teams and lead critical security projects. Highly skilled in ensuring robust security measures and the optimization of development processes in cloud environments.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Security Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Led incident response efforts and implemented **SIEM** solutions, enhancing security incident detection and reducing response times by 30%.\nDeveloped and executed **SOAR** strategies to automate security operations, leading to a **40%** increase in efficiency in threat management.\nDeployed **EDR** tools to monitor endpoints, ensuring real-time visibility and protection across the network.\nArchitected a threat detection system using **XDR**, promoting comprehensive visibility and containment of security threats.\nUtilized **AWS** services and integrated **Kubernetes** for scalable container management, improving deployment speeds by **25%**.\nImplemented CI/CD pipelines using Azure DevOps, achieving a **40%** reduction in deployment time and ensuring continuous delivery of security updates.\nConducted vulnerability assessments and incident handling, applying **Crowdstrike** solutions to streamline threat hunting.\nUtilized Python for automation scripts, significantly enhancing the incident response workflow and system monitoring.\nMaintained compliance with **MDM** policies by developing and enforcing data security protocols that improved mobile device management.\nCollaborated effectively with cross-functional teams to ensure clarity in communication and problem-solving during security incidents.\nFunctioned as a self-motivated team lead, driving agile practices and continuous improvement in security processes.\nImplemented Infrastructure as Code principles to automate cloud infrastructure deployment, reducing manual errors and improving scalability.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "- Developed and implemented **AWS** cloud solutions to enhance project security, contributing to a **20%** increase in incident response efficiency.\n- Architected and deployed a **Kubernetes** infrastructure for running scalable applications, resulting in a **30%** improvement in resource utilization.\n- Established **CI/CD** pipelines utilizing **GitHub Actions**, leading to a **25%** reduction in deployment-related incidents.\n- Utilized **Python** and **Rust** for scripting and automating security tasks, effectively streamlining workflows across teams.\n- Integrated **Crowdstrike** endpoint detection and response (EDR) solutions to fortify security posture, achieving **40%** faster threat detection.\n- Developed incident response protocols that improved problem-solving capabilities in team workflows, ensuring compliance with industry standards.\n- Conducted risk assessments and built strategies for **DLP** implementation, enhancing data security measures significantly.\n- Engaged in stakeholder communication to define project requirements and timelines, fostering a collaborative approach to project delivery.\n- Mentored junior engineers in security best practices and tools, bolstering overall team performance and knowledge.\n- Analyzed and reported on security incidents using **Google Chronicle**, improving reporting accuracy by **15%**.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Enhanced incident response capabilities by implementing a **Cloud Control Framework** that streamlined alerts and notifications, integrating with various **SIEM** solutions.\nDeveloped automation scripts in **Python** to facilitate **CI/CD** processes, reducing deployment time by **30%**.\nCollaborated with cross-functional teams to develop and implement **AWS** infrastructure, enhancing system reliability and uptime.\nUtilized containerization strategies with **Kubernetes** to manage applications efficiently, improving resource allocation by **25%**.\nConducted comprehensive threat analyses and deployed **EDR** solutions to safeguard enterprise systems.\nEngaged actively in Agile project management methodologies to drive projects and ensure timely delivery, boosting team collaboration.\nProvided training sessions on security best practices and **DLP** strategies to enhance the security posture of the organization.\nDocumented technical processes and system integrations, facilitating knowledge transfer across departments.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "Programming Languages:\n\tPython, Rust, JavaScript, TypeScript\n\n**Backend Frameworks:**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks:**\n\tHTML, CSS, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies:**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions:**\n\tAWS, Azure, CI/CD pipelines\n\n**Databases:**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps:**\n\tKubernetes, CI/CD\n\n**Cloud & Infrastructure:**\n\tAmazon Web Services (AWS), Cloud Control Frameworks, Infrastructure as Code\n\n**Other:**\n\tUX/UI Design, Git, GitHub, Redux, Blockchain, Solidity, Ether.js, Web3.js, Ethereum, Messaging & Caching, Apache Kafka, RabbitMQ, Redis, Testing Tools, NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, SIEM, SOAR, EDR, XDR, Crowdstrike, MDM, DLP, Google Chronicle, Web Application Firewall, Agile, Incident Response, Problem-solving, Communication, Self-motivation",
+  "apply_company": "Prima"
+}

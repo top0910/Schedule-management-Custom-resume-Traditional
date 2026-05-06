@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Data Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior Data Engineer with over 9 years of experience in **data processing** and **data integration**. Proficient in leveraging **AWS** technologies including **Lambda**, **Kinesis**, **DynamoDB**, and **Redshift** to design and implement scalable solutions for complex data workflows. Skilled in crafting and optimizing **ETL** processes, performing data cleansing, and driving **business intelligence** initiatives. Expertise in building robust data warehouses using **Athena** and enhancing reporting capabilities. Known for strong problem-solving skills and effective communication, enabling seamless collaboration across teams to deliver impactful results.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Led the design and development of data processing pipelines on **AWS** utilizing **Lambda** and **Kinesis**, enhancing data handling efficiency by 30%.\nDeveloped ETL processes to optimize data integration and cleansing from multiple sources into a cohesive **data warehouse**.\nImplemented **Redshift** for scalable data storage and high-performance analytics, reducing data retrieval times by **40%**.\nIntegrated **DynamoDB** for real-time data access, improving system performance and reducing latency by **25%**.\nBuilt and maintained CI/CD pipelines to automate deployments and streamline updates, increasing release frequency by **50%**.\nExecuted complex data analysis tasks to drive business intelligence initiatives, resulting in actionable insights that improved decision-making processes.\nDesigned and developed comprehensive reporting systems to support business operations, including interactive dashboards using **reporting** tools.\nCollaborated with cross-functional teams to ensure seamless data flow and integration, enhancing communication and collaboration efforts within the team.\nUtilized **data processing** techniques to enhance data quality and reliability, ultimately reducing error rates in reports by **15%**.\nImplemented security measures including JWT-based authentication for sensitive data handling.\nCreated visualizations with **D3.js** and **Three.js** to present analytical data interactively and effectively, increasing user engagement.\nEngaged in problem-solving sessions to address technical challenges during project development, contributing to a culture of innovation.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Leveraged **AWS** services, specifically **Lambda** and **Kinesis**, to enhance data processing workflows, achieving a **20%** reduction in data processing time.\nDesigned and developed a **data warehouse** solution using **Redshift**, improving data retrieval times by **30%** for analytical reporting.\nImplemented **ETL** processes to enable seamless data integration from various sources, optimizing data cleansing and aggregation practices.\nCreated robust reporting frameworks using **Athena** for real-time data analysis, improving business intelligence insights and decision-making capabilities.\nDeveloped custom dashboards for project tracking utilizing **D3.js**, enhancing visualization and user engagement by **25%**.\nFacilitated effective communication and collaboration with stakeholders to define data requirements and deployment timelines, ensuring on-time project delivery.\nManaged databases including MSSQL and MySQL, optimizing queries for better performance achieving a **15%** improvement in data retrieval efficiency.\nConducted code reviews to maintain high-quality standards and provide mentorship for junior developers, fostering team skill growth and collaboration.\nBoosted system performance by integrating **Redis** for caching, yielding a **25%** improvement in response times for API calls.\nDesigned comprehensive data integration strategies to support business intelligence initiatives, resulting in streamlined workflows and improved data accuracy.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Led the implementation of **data processing** strategies, significantly improving data handling efficiency by 30% across diverse projects.\nOptimized **data warehouse** solutions utilizing **AWS Redshift**, resulting in a 25% faster data retrieval and analysis time.\nDeveloped and managed **ETL** processes for seamless integration of data from various sources into the central repository.\nExecuted **AWS Lambda** functions to automate data processing workflows, enhancing operational efficiency and reducing manual intervention by 40%.\nCollaborated on team initiatives to ensure robust **data cleansing** and **data analysis** procedures, leading to improved data quality across the organization.\nUtilized **AWS Kinesis** for real-time data streaming and processing, enabling more timely insights and business intelligence reporting.\nParticipated in cross-functional teamwork, effectively communicating project milestones and collaboratively addressing challenges to meet objectives.\nProduced comprehensive technical documentation and user guides to support ongoing **data integration** efforts, enhancing team knowledge transfer and project continuity.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages** \n\tPython, JavaScript, TypeScript\n\n **Backend Frameworks** \n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n **Frontend Frameworks** \n\tHTML, CSS, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS, Redux\n\n **API Technologies** \n\tRESTful API, GraphQL\n\n **Serverless and Cloud Functions** \n\tAWS, Lambda, Kinesis, Athena, SNS, SQS, Redshift\n\n **Databases** \n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n **Data Processing Technologies** \n\tETL, data warehouse, data integration, data cleansing, data analysis, business intelligence, reporting\n\n **DevOps** \n\tAWS, Azure, CI/CD pipelines\n\n **Cloud & Infrastructure** \n\tAWS, Azure\n\n **Other** \n\tUX/UI Design, Git, GitHub, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, problem solving, communication, collaboration",
+  "apply_company": "ELEKS"
+}

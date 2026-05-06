@@ -1,0 +1,48 @@
+{
+  "name": "Damian Franciszek Pospiech",
+  "role_name": "Senior Full Stack Engineer",
+  "email": "damianpos127@outlook.com",
+  "phone": "+48 732 143 608",
+  "address": "Mikolow, Poland",
+  "linkedin": "https://www.linkedin.com/in/damian-pospiech-48119a3a1/",
+  "profile_summary": "Experienced Senior Full Stack Engineer with over 8 years of expertise in developing scalable applications. Adept at designing backend APIs and frontend interfaces for distributed systems in the AI data infrastructure domain. Known for owning architecture design decisions and delivering production-ready software solutions that directly impact high-throughput platforms, demonstrating accountability and leadership within engineering teams. Proven track record of optimizing system performance and reliability across complex applications.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2007",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "Codebridge",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented an event-driven architecture to support backend APIs processing data from over 500,000 contributors, facilitating seamless data flow and improving system responsiveness by reducing latency from 200ms to 50ms under peak load.\nLed architectural trade-offs and established standards for API security using OAuth2, significantly reducing unauthorized access risks through improved access control measures.\nDeveloped a scalable PostgreSQL schema with partitioning and indexing strategies to manage a dataset exceeding 10TB, leading to 40% faster query response times across various business use cases.\nDrove the integration of background task processing using Celery to handle image and video processing tasks, achieving processing time reductions from 30 minutes to under 10 minutes per task.\nSpearheaded the adoption of Docker for containerization, producing a CI/CD pipeline with GitHub Actions and Jenkins which accelerated deployment cycles from bi-weekly to daily, enhancing team productivity and product iterations.\nImplemented caching strategies with Redis that reduced overall API response times by approximately 60%, optimizing user experience for real-time data access.\nMentored junior engineers on system design and development practices, fostering a collaborative environment that improved team coding standards and increased onboarding efficiency.\nFacilitated cross-functional discussions to align business requirements with technical implementation, driving product features directly linking to user demands.\nOrchestrated the shift towards observability with Prometheus and Grafana, establishing monitoring for microservices that decreased downtime by ensuring proactive detection and resolution of system issues.\nParticipated as a key contributor in architecture discussions, focusing on scaling strategies such as horizontal scaling and load balancing to ensure systems can handle increased user demand without degrading performance.\nDeveloped RESTful APIs adhering to design principles which ensured versioning and idempotency, resulting in a more robust service offering for clients interacting with the data processing platform.\nCollaborated with AI teams to refine data collection methodologies, ensuring that the data pipeline was both efficient and reliable, thus enhancing the quality of datasets provided to end clients.\nImplemented Infrastructure as Code using Terraform to streamline deployment environments, facilitating rapid provisioning and configuration management which enhanced operational efficiency.\nEvaluated and enhanced CI/CD processes, significantly improving the speed of testing and deployment while maintaining a high standard of quality assurance through automated testing practices.\nFostered relationships with cross-functional teams ensuring smooth communication that accelerated project timelines and enriched the development process."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Grupa Azoty",
+      "from_date": "Oct 2015",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Contributed to the development of an enterprise-wide health management system, which facilitated the collection and management of patient data from multiple clinics, supporting over 10,000 concurrent users.\nImplemented RESTful APIs using Python and Flask to connect frontend applications to a backend database, ensuring high availability and securing sensitive data with encryption protocols.\nOptimized SQL queries in PostgreSQL for better performance, achieving a 35% improvement in data retrieval times for large datasets utilized by healthcare professionals.\nDesigned logical database structures to improve data integrity and implemented indexing strategies that reduced query execution time, which enhanced user satisfaction across internal teams.\nCollaborated with cross-functional teams to plan and execute data migration projects, ensuring minimal downtime and data loss, thus maintaining operational continuity during transitions.\nUtilized Docker for environmental consistency across development and production, which minimized discrepancies and deployment failures during rollouts.\nEngaged in agile ceremonies, participating in sprint planning and retrospective meetings that enhanced project transparency and team collaboration.\nConducted code reviews to ensure adherence to best practices, improving code quality and maintaining a maintainable codebase that promotes collective ownership.\nDeveloped unit and integration tests that increased test coverage to 80%, leading to a reduction in bugs and enhanced production stability.\nParticipated in user training sessions for new features implemented, ensuring that client users were well-equipped to utilize system capabilities effectively."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "GoodCore",
+      "from_date": "Jan 2012",
+      "to_date": "Sep 2015",
+      "location": "UK",
+      "responsibilities": "Assisted in the development of a patient management system, focused on simplifying user interactions with healthcare data.\nWrote efficient API endpoints using Flask, which resulted in smoother data flows and improved interfacing with client-facing applications.\nEngaged in database management practices, including schema design and performance tuning of PostgreSQL databases, enhancing application response times for healthcare providers.\nCollaborated with UI/UX designers to build interactive components in React, which improved user engagement and satisfaction scores from 60% to 85% post-launch.\nWorked with QA teams to establish testing protocols for applications ensuring that all features were functional and met business specifications before deployment.\nGained experience with asynchronous task queues using Celery, dispatching background tasks that freed up system resources and improved application responsiveness.\nHelped troubleshoot production issues, participating in root cause analysis that resulted in faster resolutions of client concerns and increased user trust.\nContributed to documentation efforts, producing detailed developer guides that improved onboarding experiences for newcomers and promoted project continuity.\nMaintained regular communication with stakeholders for feature updates and system changes, fostering positive relationships and aligning technical solutions with business goals."
+    }
+  ],
+  "skills": "Programming Languages:Python, SQL\nFrameworks:FastAPI, Flask, React\nDatabases:PostgreSQL\nDevOps:Docker, CI/CD, GitHub Actions, Jenkins, Terraform\nAPI Technologies:RESTful APIs, OAuth2\nBackground Job Processing:Celery\nCaching:Redis\nCloud Services:S3-compatible storage",
+  "apply_company": "Hub.xyz",
+  "method": "Tymon"
+}

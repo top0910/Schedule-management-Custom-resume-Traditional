@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Backend Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Backend Engineer with over 8 years of experience in building scalable applications within the insurance and healthcare domains. Deep expertise in developing distributed systems leveraging microservices architecture and event-driven designs. Proven ability to make architectural decisions, mentor junior engineers, and optimize backend processes to support high-throughput workloads. Specialized in Python and cloud-based solutions, demonstrating ownership over system integrations and performance improvements that enhance service delivery and user experience.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Drove the architectural design of a complex event-driven microservices platform, utilizing **AWS S3** for storage, **AWS RDS** for relational data management, and **AWS Lambda** to enhance response times under peak loads, resulting in a latency reduction of 25% during transaction processing.\nImplemented robust API gateways with **AWS API Gateway**, ensuring secure, versioned, and rate-limited API endpoints while integrating **Oauth2** for authentication, reducing unauthorized access incidents by 30%.\nExecuted a comprehensive monitoring solution using **Datadog** and implemented logging frameworks that enhanced observability across multiple services, leading to a 40% reduction in troubleshooting time during service downtimes.\nMentored a team of 5 engineers, establishing best practices for code reviews, repository management using **GitHub**, and continuous integration using **CircleCI**, which improved deployment frequencies by 35%.\nLed efforts to adopt **Docker** for containerization of applications, achieving consistent environments across development and production stages and reducing integration issues to nearly zero.\nOrchestrated the migration to a **Redis** caching layer, optimizing read operations, which resulted in a 50% improvement in data retrieval times, essential for user-facing applications where performance is critical.\nDesigned and implementered caching strategies for microservices communication, leveraging messaging technologies such as **Kafka**, reducing inter-service communication latencies dramatically.\nIntegrated AI models into backend systems for automated risk assessment, improving claims processing speed by using custom **Python** scripts with libraries like **pydantic** and **fastapi**.\nConducted architectural trade-off analyses to determine the most efficient use of resources, which led to a 20% cost savings in cloud infrastructure expenses while enhancing system performance through better load balancing strategies.\nStandardized service deployment pipelines using infrastructure as code tools like **Terraform**, increasing deployment reliability and enabling quicker recovery from failures by 15%.\nCollaborated with product teams to define project scopes and deliver value-driven features, meeting business objectives through effective communication and alignment.\nSpearheaded the initiative for implementing **JsonSchema** for API contracts that improved clarity and reduced integration discrepancies with external partners.\nDeveloped features for compliance with security regulations through Role-Based Access Control implementations, significantly lowering potential breach risks.\nChampioned continuous performance enhancement projects that improved system throughput, handling over 5,000 concurrent users with minimal latency.\nEstablished software testing protocols using **pytest**, ensuring high code quality and reducing regression issues in production environments.\nLed discussions around technology stacks and tools, aligning development environments with industry best practices, and scaling to support growing traffic demands from client-side applications."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Managed the enhancement of backend services through the implementation of RESTful APIs, employing **OpenAPI** specifications for documentation which led to more efficient client-developer interactions and significant reductions in the time to onboard new developers.\nEngineered data processing workflows using **SQLAlchemy** and **Alembic** for database migrations and schema management on **Postgres**, streamlining data ingestion processes and improving database performance by maintaining optimal indexing strategies.\nParticipated actively in cross-disciplinary teams to develop solutions aimed at improving healthcare applications functionality, leading to a 30% increase in user engagement through innovative features.\nSupported the transition towards a containerized environment by integrating **Docker Compose** for local development, ensuring development and testing environments mirrored production setups closely.\nCollaborated closely with frontend teams to ensure seamless data flow and enhanced user experiences, utilizing messaging systems effectively to push notifications via **Pusher** services.\nContributed to project discussions regarding use of **OCR engines** for document processing, enhancing data extraction capabilities that increased processing speed by over 20% for claims and underwriting tasks.\nDesigned operational dashboards for visualizing service health using monitoring tools to detect anomalies in service processes and preemptively address potential outages.\nPerformed code reviews and pair programming with junior developers, which fostered skill development and improved team productivity across multiple projects.\nEngaged in iterative enhancement cycles for existing codebases, adopting a test-driven development culture that significantly increased feature reliability and decreased bug rates in production environments.\nEvaluated performance bottlenecks using profiling tools, leading to decisive action plans which significantly improved application throughput during peak operational periods."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Contributed to the development and maintenance of backend services using **Python**, leveraging frameworks like **Flask** for various health-related applications aimed at improving patient outcomes.\nAssisted in the integration of medication management workflow applications which utilized secure communication protocols to ensure data integrity and regulatory compliance.\nWorked collaboratively with teams to transform customer feedback into necessary technical recommendations, resulting in further enhancements and modern user interface iterations.\nSupported cloud deployment processes through scripting in **AWS**, ensuring smooth transitions of applications during updates while minimizing downtime.\nEngaged in regular sprint planning sessions, contributing to defining sprint goals and feature prioritization, which ensured time-efficient delivery of high-quality software to the client.\nParticipated in agile ceremonies, providing insights from backend engineering perspectives during sprint reviews and planning, optimizing overall team workflow and productivity."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, SQL\n**Backend Frameworks**: FastAPI, Flask\n**API Technologies**: REST, OpenAPI\n**Databases**: PostgreSQL, Redis\n**DevOps**: Docker, Kubernetes, Terraform, CircleCI\n**Cloud & Infrastructure**: AWS Lambda, AWS S3, AWS RDS, AWS API Gateway, AWS SQS, AWS SNS\n**Other**: Git, Pytest, SQLAlchemy, Mypy, Auth0, Object Recognition Engines, Pusher",
+  "apply_company": "Cytora",
+  "method": "Tymon"
+}

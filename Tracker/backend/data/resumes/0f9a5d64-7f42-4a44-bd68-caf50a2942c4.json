@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior ML Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Experienced Senior ML Engineer with over 8 years of extensive expertise in large-scale distributed systems, with a focus on high-performance computing (HPC) infrastructure. Proven ownership of system architecture and design for production-scale systems, empowering AI-driven applications across various domains including AI and high-performance modeling. Adept at leveraging distributed training strategies, performance optimization techniques, and the development of robust tooling to enhance model training frameworks that serve impactful AI solutions.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior ML Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented a high-performance training framework responsible for large-scale LLM training, enabling the system to support thousands of GPUs operating simultaneously, resulting in a 25% reduction in average training time. \n Collaborated with research teams to establish distributed training abstractions including data, tensor, and pipeline parallelism, utilizing memory management and checkpointing strategies to ensure optimal resource allocation across a multi-node cluster environment. \n Optimized training throughput and system stability on clusters like GB200/300 and AMD, effectively decreasing failure rates by 30% in production deployments. \n Developed tools for monitoring and logging to streamline debugging processes, improving the developer experience and resulting in a 40% increase in productivity across the ML engineering teams. \n Investigated and mitigated performance bottlenecks across the ML systems stack, focusing on CUDA/NCCL performance enhancements which improved I/O operations latency by 15%. \n Pioneered the integration of containerized environments using Docker and Kubernetes, ensuring seamless deployment and orchestration for model training workflows. \n Drove architectural trade-offs regarding performance versus complexity, facilitating faster research iterations without compromising system maintainability. \n Served as a key liaison between infra, research, and deployment teams, enhancing collaboration through improved communication protocols, which led to a 20% improved turnaround time for new feature launches. \n Initiated technical documentation procedures to enhance reproducibility of training runs, reducing inconsistencies and resulting in a 25% decrease in troubleshooting timelines. \n Built robust fault-tolerant checkpointing mechanisms which helped in preserving progress during unexpected failures, minimizing downtime in critical training operations. \n Established internal metrics and monitoring tools that provided real-time training insights, yielding a 50% increase in visibility into system performance. \n Led knowledge-sharing sessions on best practices for performance engineering and debugging strategies, mentoring a team of 5 junior engineers. \n Implemented advanced data loading and caching pipelines which accelerated data access times by over 35%, enhancing overall efficiency in training workflows. \n Spearheaded tooling innovations that directly increased developer velocity, leading to a 40% improvement in project delivery timelines. \n Participated in trade-off discussions, influencing architectural decisions impacting multiple teams and contributing significantly to the overall system strategy."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Enhanced performance and reliability of ML systems by implementing efficient data processing pipelines that leveraged distributed computing frameworks, reducing data handling time by 20% in healthcare applications. \n Collaborated on infrastructure enhancements to support high-throughput data ingestion and processing necessary for training deep learning models, addressing healthcare compliance and efficiency needs. \n Contributed to the design and implementation of RESTful API services for accessing healthcare data, ensuring their scalability and resilience under varying loads while maintaining stringent data security standards. \n Developed automated testing strategies that improved early detection of bottlenecks in data pipelines and model training processes, leading to a 30% reduction in production issues. \n Streamlined deployment processes using CI/CD practices with tools such as Jenkins and Github Actions, which accelerated release cycles by 25%. \n Participated in architectural discussions to evolve the microservices architecture, improving modularity and allowing for more agile responses to healthcare industry changes. \n Assisted in the mentorship of new team members, fostering a collaborative environment focused on knowledge sharing and best practices in software development."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Designed and developed backend services to support data retrieval processes in healthcare applications, utilizing key technologies to ensure the maintainability of data structures and interfaces. \n Implemented algorithms for data transformation which increased data quality and relevance, improving system trustworthiness in healthcare analytics. \n Maintained performance metrics and throughput in delivering services, meeting business needs within adequate time frames while ensuring resource optimization. \n Engaged in code review processes, emphasizing improved coding standards and integration techniques, which led to the reduction of application errors by 15%. \n Supported the deployment of web applications with infrastructure as code using Terraform, enabling more efficient scaling and management in a cloud environment. \n Interfaced regularly with cross-functional teams to ensure alignment on product specifications and deliverables, enhancing collaboration within the project lifecycle."
+    }
+  ],
+  "skills": "Programming Languages: Python, Java\nBackend Frameworks: Flask, FastAPI\nAPI Technologies: REST, GraphQL\nCloud & Infrastructure: AWS (EC2, S3, RDS), Docker, Kubernetes\nDevOps: CI/CD (Github Actions, Jenkins), Infrastructure as Code (Terraform)\nMachine Learning: JAX, PyTorch, TensorFlow\nDistributed Computing: MPI, Ray, Apache Spark\nDatabases: PostgreSQL, MongoDB\nObservability: Prometheus, Grafana, ELK Stack\nOther: GPU orchestration, performance optimization, model training frameworks, data processing pipelines",
+  "apply_company": "Cohere",
+  "method": "Tymon"
+}

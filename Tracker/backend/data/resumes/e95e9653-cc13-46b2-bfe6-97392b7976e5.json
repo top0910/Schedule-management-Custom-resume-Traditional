@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Backend Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Backend Engineer with over 8 years of experience specializing in building high-performance distributed systems. Demonstrated expertise in developing scalable, event-driven architectures and data-intensive applications for various domains, notably healthcare and fintech. Proven ability to own architectural decisions, lead high-stakes product developments, and enhance system reliability through effective observability and CI/CD practices.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed an event-driven architecture employing **Kafka** to manage and process millions of events per day, directly improving data processing speed by 40% and ensuring real-time accuracy in financial applications. \n\nLed architectural discussions evaluating trade-offs among message queues, caching strategies (**Redis**), and cloud services (**EC2**, **S3**) for a high-concurrency environment that serves over 500,000 users simultaneously. \n\nMentored a team of 5 software engineers, establishing coding standards and architectural best practices aimed at enhancing software quality and team productivity. \n\nOptimized APIs to be **RESTful**, **versioned**, and secured through **OAuth2**, decreasing response times by 30% while ensuring compliance with financial sector data security regulations. \n\nImplemented horizontal scaling techniques and load balancing strategies that reduced system downtime from 6 hours monthly to less than 30 minutes, ensuring high availability of services. \n\nDeveloped a robust CI/CD pipeline using **Jenkins** and **GitHub Actions**, automating deployments and reducing deployment times by 70%, which allowed for rapid iteration of features. \n\nCreated comprehensive observability practices using **Prometheus** and **Grafana**, enabling proactive system monitoring and reducing mean time to recovery (MTTR) by 50%. \n\nEngineered transactional patterns focusing on **idempotency** and **eventual consistency**, improving user experience by guaranteeing data reliability during challenging network conditions. \n\nManaged the design of **PostgreSQL** schemas that accommodated growth of datasets by 200% year over year, while optimizing complex queries to enhance performance during peak traffic times. \n\nIntegrated **Docker** and **Kubernetes** for containerization, allowing for seamless application deployments and resource allocation based on real-time usage metrics. \n\nInitiated regular code reviews and architecture evaluations to foster a culture of continuous improvement and ensure alignment with product goals. \n\nDeveloped insightful documentation to streamline onboarding processes, significantly reducing the ramp-up time for new engineers by 40%. \n\nCollaborated cross-functionally with product management and mobile engineering teams to align API specifications and ensure data consistency across platforms. \n\nPioneered initiatives that encouraged the use of AI tools in troubleshooting and automation, resulting in a 20% reduction in tasks requiring manual intervention. \n\nChampioned security measures at every layer of the architecture, employing encryption mechanisms to safeguard sensitive user data, which resulted in zero detected breaches during audits."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Architected and developed a series of microservices that improved system performance for healthcare applications, increasing the throughput by 150% while reducing latency to under 200 milliseconds per request. \n\nImplemented caching strategies using **Redis**, which optimized data retrieval times for frequently accessed datasets, resulting in a 40% reduction in database load during peak user hours. \n\nLed a project that integrated an Observability toolkit, increasing system monitoring capabilities and providing real-time insights into application performance for over 300,000 users. \n\nCollaborated with data engineers to define data ingestion pipelines using **gRPC**, allowing for efficient communication between services and significant improvements in data processing times. \n\nParticipated in architectural review sessions that assessed new technologies and frameworks for potential integration, providing insights based on previous implementations and their performance metrics. \n\nContributed significantly to the deployment of CI/CD strategies using tools like **Jenkins**, which improved the release cycle from bi-weekly to weekly updates without sacrificing quality. \n\nOptimized existing queries in **PostgreSQL**, leveraging index strategies which resulted in a 25% enhancement in query performance under heavy read scenarios. \n\nEngaged in comprehensive testing strategies, ensuring high test coverage for critical backend services which directly contributed to maintaining a 99.9% uptime SLA."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Developed features for a mobile healthcare application that improved user engagement by 30%, utilizing **Go** to build efficient API endpoints that processed user data seamlessly. \n\nContributed to database design decisions, focusing on **PostgreSQL** performance enhancements by implementing partitioning on large tables, which improved query performance under load. \n\nAssisted in the transition of services to a cloud-based architecture leveraging **EC2**, which decreased operational costs by 15% through improved resource utilization. \n\nCollaborated closely with frontend teams to refine API contracts that enhanced user experience and streamlined data flow, increasing overall application responsiveness. \n\nEngaged in rigorous pair programming sessions to uphold code quality and facilitate knowledge sharing, enabling junior developers to ramp up effectively. \n\nParticipated in team retrospectives to propose improvements in development workflows, ultimately resulting in a 15% increase in team velocity."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Python \n\n**Backend Frameworks**: microservices \n\n**Database Technologies**: PostgreSQL \n\n**API Technologies**: REST, gRPC \n\n**Messaging Technologies**: Kafka, RabbitMQ \n\n**Caching**: Redis \n\n**DevOps**: Docker, Kubernetes, CI/CD, Jenkins, GitHub Actions \n\n**Infrastructure**: EC2, S3 \n\n**Observability**: Prometheus, Grafana \n\n**Other**: Event-driven architecture, security practices (OAuth2), distributed systems, automation tools",
+  "apply_company": "BlueThrone",
+  "method": "Tymon"
+}

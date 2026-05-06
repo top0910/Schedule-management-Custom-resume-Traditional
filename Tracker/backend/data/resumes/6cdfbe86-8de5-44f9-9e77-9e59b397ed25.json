@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Physics Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://linkedin.com/in/rodrigo-santos-545bb8124",
+  "profile_summary": "Senior software engineer with 8+ years of expertise in developing high-throughput platforms and distributed systems. Proven ability in architectural ownership and design decisions for scalable, event-driven architectures that improve performance and reliability in complex environments like AI and machine learning. Adept at leveraging extensive STEM background and deep analytical skills to solve intricate problems, utilizing robust documentation practices to drive innovation and enhance the development lifecycle.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Physics Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed an event-driven architecture for AI training initiatives, owning the entire system design and architectural decisions which improved overall scalability to handle 10,000 concurrent users by implementing a microservices architecture deployed on AWS with ECS and CloudFormation.\nLed a team of 8 engineers in defining architecture standards and guidelines, ensuring alignment to project goals which reduced development costs by 30% while maintaining high-quality standards across multiple software releases.\nDesigned and optimized multiple APIs for seamless integration with Large Language Models (LLMs), ensuring endpoints were versioned, rate-limited, and secured with OAuth2 to protect sensitive data while interfacing with external clients.\nImplemented Kafka for reliable message queuing, ensuring an idempotent messaging process that allowed for a 40% reduction in data duplication incidents during large-scale data processing, enhancing system reliability.\nEstablished a comprehensive CI/CD pipeline using Jenkins that automated testing and deployment processes, reducing lead time for feature releases from weeks to days, enabling faster technology adoption.\nEnhanced observability in systems through integration of monitoring solutions like Prometheus and Grafana, allowing real-time performance tracking that identified bottlenecks and improved overall latency by 25%.\nOptimized caching strategies utilizing Redis to reduce response times from the database by 60%, effectively improving user satisfaction and engagement metrics on data-intensive applications.\nConducted trade-off discussions on implementing eventual consistency vs strong consistency models which informed the architecture decisions for high-volume transactional systems, ensuring that business needs were met without compromising performance.\nImplemented robust security layers including HTTPs, JWT for token-based authentication, and database encryption methods, mitigating risks associated with data breaches and enhancing overall system integrity.\nDefined and enforced best practices for API design and documentation, substantially improving the clarity and usability of endpoints utilized by external developers, facilitating lower integration times by 40%.\nMentored junior engineers through technical guidance and code reviews, fostering a culture of knowledge-sharing that improved team productivity through increased code quality and reduced onboarding times for new hires.\nAnalyzed system performance metrics and provided actionable insights which led to infrastructure scaling strategies that improved system reliability and handled surges in user traffic by allocating resources dynamically during peak loads.\nCreated modular documentation practices adhering to modern scientific standards which enhanced knowledge transfer and technical clarity across team deliverables, significantly improving project documentation compliance.\nUtilized Docker and Kubernetes for container orchestration, ensuring consistent environments for development, testing, and production which reduced environment-related issues by 50%.\nDrove the implementation of transaction processing patterns such as Saga and CQRS, successfully enabling Distributed Event Sourcing across the architecture, which increased resilience to system failures during peak operations."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Developed and maintained microservices within a healthcare application, architecting scalable backend components using **Spring Boot** and **PostgreSQL** that improved data retrieval times for healthcare professionals by 30%.\nParticipated in architectural discussions, contributing to the design of fault-tolerant systems that effectively managed user sessions and data consistency through the introduction of event sourcing methodologies, leading to improved data accuracy and user experience.\nCollaborated with cross-functional teams to define API specifications, authored comprehensive documentation to facilitate ease of integration for partners, thereby promoting faster onboarding and utilization of the service by 20%.\nEmployed RESTful principles in API design ensuring security measures were optimized through Oauth2 tokenization, significantly mitigating risks associated with unauthorized data access within the healthcare domain.\nUtilized **Jenkins** to create CI/CD pipelines that integrated automated testing and deployment processes, leading to a 25% reduction in production issues and enhancing overall deployment frequency.\nConducted performance evaluations on existing systems, recommending and implementing optimizations that reduced processing latency by 15%, which translated directly into better user interactions with the system.\nSupported documentation processes by aligning them with industry standards in medical software, ensuring compliance and clarity necessary for regulatory audits and technical reviews.\nIntegrated cloud services such as **Amazon S3** for data storage management which contributed to a more efficient handling of stored patient data, reducing operational costs by 20% per quarter.\nImplemented caching strategies utilizing **Redis**, achieving a significant decrease in repeated read operations from the database and enhancing the application responsiveness for end-users.\nFacilitated Agile methodologies within project teams, ensuring the application of SCRUM principles led to a more effective sprint execution and increased deliverable throughput, enhancing overall team morale and performance."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of a healthcare application by implementing core features using **Java** and **Angular**, resulting in improved user engagement for clinicians through enhanced functionalities.\nSupported the development of back-end processes integrated with database systems, leading to better data reliability and performance optimizations that improved user workflows by 15%.\nEngaged in peer code reviews and collaborative debugging efforts, enhancing code quality through shared insights and knowledge, while ensuring adherence to coding standards and best practices.\nAssisted with database optimization using **PostgreSQL**, which led to significant improvements in query performance, contributing to faster reporting times for healthcare analytics.\nParticipated in the creation and updating of technical documentation, which improved authoring compliance and streamlined information dissemination across teams, resulting in reduced onboarding times for new developers by 35%.\nWorked with Agile teams, contributing to sprint planning and retrospectives which led to improved project estimation accuracy and overall team cohesiveness in achieving project goals."
+    }
+  ],
+  "skills": "Programming Languages: Java, Kotlin, Python, SQL\n\nBackend Frameworks: Spring Boot, Spring Cloud\n\nAPI Technologies: REST, GraphQL, Oauth2\n\nCloud & Infrastructure: AWS (EC2, ECS, S3), GCP\n\nDevOps: Docker, Kubernetes, Jenkins, Terraform\n\nObservability: Prometheus, Grafana, ELK Stack\n\nDatabases: PostgreSQL, MongoDB, Redis\n\nOther: Kafka, Message Queuing, Agile Methodologies, CI/CD, Event-Driven Architecture",
+  "apply_company": "TransPerfect",
+  "method": "Tymon"
+}

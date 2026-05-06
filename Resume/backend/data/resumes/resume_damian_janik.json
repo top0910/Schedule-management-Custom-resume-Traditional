@@ -1,0 +1,46 @@
+{
+  "name": "Damian Janik",
+  "role_name": "Senior Python Backend / AI Engineer",
+  "email": "damianjanik0407@outlook.com",
+  "phone": "+48 732774130",
+  "address": "Warsaw, Poland",
+  "linkedin": "linkedin.com/in/damian-janik ",
+  "profile_summary": "Damian is a Senior Python Backend and AI Engineer with over 8 years of experience, having started his software\nengineering career early, including hands-on industry work prior to and during his university studies. He has built a\nstrong foundation across AdTech, Healthcare, and FinTech domains, specializing in backend systems, data\nengineering, and applied machine learning.\nHe brings deep expertise in Python, ETL/ELT pipelines, and distributed data processing using AWS and Apache\nSpark, with a focus on high-throughput systems and real-time decisioning platforms. Damian has led the\ndevelopment of AI-driven optimization solutions, large-scale data pipelines processing millions of events daily, and\nrobust API services integrated with complex third-party ecosystems.\nHis experience combines strong engineering fundamentals with practical AI/ML application, enabling data-driven\ndecision systems and predictive analytics that deliver measurable business impact.\n",
+  "education": [
+    {
+      "degree": "Bachelor of Science (BSc)",
+      "category": "Computer Science ",
+      "from_year": "2018",
+      "to_year": "2021",
+      "location": " Manchester, UK",
+      "university": "The University of Manchester"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Python Backend Engineer",
+      "company": "Flexiana",
+      "from_date": "Aug 2024",
+      "to_date": "Present",
+      "location": "Poland",
+      "responsibilities": "Flexiana is a software development company delivering data-driven platforms for clients in marketing technology\nand digital advertising. The project focused on building a high-throughput platform for automating\nprogrammatic advertising workflows and real-time decisioning, and Damian contributed by developing backend\nsystems, data pipelines, and AI-driven optimization components.\n● Delivered a Python-based Copilot platform for Choreograph, automating ad campaign operations end-to-end\n(data → decisioning → activation)\n● Architected large-scale ETL pipelines (Spark/EMR + Pandas) processing millions of events per day to\nnormalize multi-source DSP data into a unified analytics layer\n● Established resilient data ingestion pipelines (batch + streaming) with retry and backfill mechanisms,\nensuring consistent delivery and spend signals\n● Owned system design decisions for data pipelines and backend services, including architecture trade-offs,\nscalability patterns, and failure handling mechanisms\n● Engineered DSP synchronization workflows across platforms (Amazon DSP, DV360, The Trade Desk, Meta),\nensuring consistent campaign configurations and preventing stale settings\n● Led backend delivery for core data pipelines and AI-driven optimization components within a team of ~8\nengineers\n● Led Flask/Gunicorn DSP service layer with rate limiting, retries, and Redis caching, handling high request\nvolumes, reducing API failure rates by ~30%\n● Accelerated compute workloads through container tuning and parallel execution, significantly increasing\nthroughput and lowering latency\n● Strengthened observability using structured logging and Datadog monitoring, reducing incident resolution\ntime by ~40% and improving system visibility\n● Enhanced Airflow orchestration with reusable components, caching, and traceable execution flows, improving\ndebugging and execution transparency\n● Applied transformer-based models in ML experimentation workflows, improving campaign performance\nprediction accuracy by ~20%\n● Formulated budget optimization strategies using constrained optimization (GEKKO, heuristics), increasing\nspend allocation efficiency\n● Implemented CI/CD pipelines using tools like GitHub Actions and container-based deployment workflows,\nenabling automated build, test, and release cycles\n● Introduced unit and integration testing strategies for backend services, improving code quality and reducing\nproduction defects\n● Built internal UI tools using React (v18 + TypeScript) for monitoring ETL pipelines, campaign performance, and\nAI model outputs, improving operational visibility"
+    },
+    {
+      "role": "Backend Engineer",
+      "company": "Indegene",
+      "from_date": "Sep 2021",
+      "to_date": "Jul 2024",
+      "location": "Poland",
+      "responsibilities": "● Architected Python backend systems for healthcare analytics platforms, processing high-volume clinical and\noperational datasets\n● Designed ETL pipelines to ingest, transform, and validate multi-source healthcare data, improving consistency\nand reporting accuracy\n● Delivered production-grade REST APIs (FastAPI / Flask) powering internal tools and client-facing\napplications\n● Integrated AWS services (S3, EMR, Lambda) for distributed data processing and workflow orchestration\n● Automated data workflows and reporting pipelines, reducing manual processing effort and increasing\noperational efficiency\n● Optimized data pipelines and SQL queries, improving processing performance by ~30% and reducing latency\n● Established data validation and quality frameworks aligned with healthcare compliance requirements (HIPAA\nconcepts)\n● Led backend feature delivery and collaborated with data scientists and product stakeholders to align\nsolutions with business goals\n● Worked in a team of ~6 engineers, contributing to backend systems and owning key data pipeline components\nfor healthcare analytics\n● Applied machine learning models for predictive analytics and anomaly detection, enabling data-driven\nhealthcare insights\n● Leveraged NLP techniques (NLTK / spaCy) to extract structured information from unstructured medical and\noperational text\n● Contributed to CI/CD workflows and automated testing pipelines, supporting reliable deployment of\nhealthcare data systems\n● Contributed to Angular (v12+) dashboards, integrating REST APIs and improving data visualization for\nclinical and operational insights"
+    },
+    {
+      "role": "Junior Python Backend ",
+      "company": "Reg-X Innovations",
+      "from_date": "Mar 2018",
+      "to_date": "Aug 2021",
+      "location": "Poland",
+      "responsibilities": "● Delivered Python backend services for financial regulatory reporting systems\n● Designed ETL pipelines to process trade and transaction data for compliance reporting\n● Implemented validation rules aligned with regulatory requirements (MiFID II / EMIR concepts)\n● Delivered REST APIs using FastAPI to expose processed financial data\n● Applied machine learning models for anomaly detection in transaction datasets\n● Optimized database queries, improving data processing efficiency by ~20% and reducing latency\n● Automated reconciliation and validation workflows, strengthening data accuracy and auditability"
+    }
+  ],
+  "skills": "Programming: Python (advanced), SQL, data structures, algorithms, concurrency, multiprocessing\nBackend & APIs: FastAPI, Flask, RESTful APIs, microservices, API optimization (caching, retries, rate limiting),\nbackground jobs\nData Engineering: ETL/ELT pipelines, batch & streaming processing, Apache Spark, AWS EMR, Pandas, data\nvalidation & transformation\nMachine Learning & AI: Predictive modeling, anomaly detection, transformers, NLP (NLTK, spaCy), feature\nengineering, model evaluation & integration\nFrontend: React (v17 / v18), Angular (v12+), TypeScript, JavaScript (ES6+), State management (Redux / Context API,\nRxJS basics), REST API integration, component-based architecture, responsive UI design\nOptimization Systems: Constrained optimization (GEKKO), heuristics, budget allocation, decisioning systems\nCloud & Distributed Systems: AWS (S3, EMR, Lambda, EC2), event-driven architecture, asynchronous workflows,\ndistributed processing\nWorkflow Orchestration: Apache Airflow (DAGs, scheduling, monitoring), retry/backfill strategies, modular\npipelines\nDatabases & Storage: PostgreSQL, MySQL, Redis, data modeling, indexing, query optimization\nObservability & Performance: Datadog, structured logging, monitoring & alerting, performance tuning, root cause\nanalysis\nAdTech Platforms: DSP integrations (Amazon DSP, DV360, The Trade Desk, Meta), campaign pipelines, real-time\ndecisioning\nHealthcare & Compliance: Clinical data processing, data validation frameworks, HIPAA concepts\nFinTech / RegTech: Trade data processing, regulatory reporting (MiFID II, EMIR), reconciliation & auditability\nArchitecture & Design: Data-intensive systems, microservices architecture, fault-tolerant design, high-throughput\npipelines\nEngineering Practices: Git, CI/CD pipelines, code reviews, Agile/Scrum, testing strategies\nProduction Engineering: CI/CD pipelines (GitHub Actions, Jenkins), automated build/test/deploy workflows, Unit &\nintegration testing, test-driven development (TDD) principles, System design, architecture decision-making, trade-off\nanalysis, fault-tolerant systems\nLanguages: English - (IELTS 7.5, Nov 2021)"
+}

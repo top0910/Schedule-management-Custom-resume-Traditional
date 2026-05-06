@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior DevOps Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Experienced Senior DevOps Engineer with over 8 years of expertise in building and operating high-throughput, scalable computing platforms. Specializing in system architecture and automation, I have a proven track record of driving efficiencies in GPU-accelerated workloads and complex infrastructure integrations. My experience involves ownership of system design, architectural decisions, and cross-functional collaboration in high-performance computing environments. I excel at navigating challenges in deployment and orchestration, ensuring reliability and efficiency across production-scale systems, particularly in academic and research computing domains.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior DevOps Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Designed and implemented a GPU-accelerated computing platform, managing architecture decisions that accounted for 250 concurrent users and leveraging **Kubernetes**, **Ansible**, and various storage solutions to maximize throughput and efficiency.\nLed automation initiatives for provisioning and configuration management of the cluster, employing **Warewulf** and custom **Bash** scripts to reduce setup time from days to hours, directly impacting project turnaround and improving resource allocation.\nOptimized data storage infrastructure using **iRODS** and **Globus** integration, facilitating efficient data transfers for over 1 PB of high-performance workloads, increasing data accessibility by 40% for researchers.\nDevised security policies and workload orchestration strategies within the Kubernetes platform, enhancing security compliance and minimizing potential attack vectors while keeping system availability at 99.95%.\nCollaborated with IT teams to streamline networking and firewall rule management processes, reducing latency by 20% in cross-system communications and accelerating data exchange performance.\nMentored junior engineers on system configuration and container orchestration best practices, fostering a culture of collaboration and continuous improvement.\nOversaw system troubleshooting from bare-metal provisioning to container orchestration issues, resolving incidents with a less than 3-hour average response time, thereby maintaining operational integrity.\nDeveloped operational and user documentation, improving user onboarding processes for over 50 new researchers by creating clear guidelines and tutorials based on practical projects and examples.\nCreated a user-facing project management portal, implementing functionalities for usage tracking and permissions that improved user engagement with the computing platform by 50%.\nEvaluated and selected cloud services, including **AWS EC2** and **S3**, ensuring cost-effective solutions that aligned with institutional budget constraints while meeting performance needs.\nEstablished CI/CD pipelines with **GitHub Actions**, automating deployment processes and facilitating rapid software iterations, leading to deployment frequency three times higher than previous benchmarks.\nImplemented observability and monitoring solutions across all layers of the system architecture, employing tools like **Prometheus** and **Grafana** to improve response times in case of incidents by 30%.\nApplied infrastructure as code principles to streamline configuration management, resulting in a 25% reduction in manual errors and more consistent deployment practices across environments.\nArchitected and led initiatives for data lifecycle management, employing principles of **event-driven architecture** and **service-oriented architecture** to ensure efficient resource allocation across the GPU clusters and data storage systems."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Engineered the deployment of a microservice architecture for a healthcare client that processed patient data for real-time analytics using **Docker** and **Kubernetes**, achieving a system availability of 99.9% while supporting over 1 million transactions daily.\nDrove the development of CI/CD workflows with **Jenkins**, reducing deployment times by 50% and fostering an agile development culture that improved release cycles for new features and security patches.\nArchitected and monitored a scalable API gateway solution that managed over 5 million API calls per day, ensuring low latency and high availability through strategic load balancing techniques and caching with **Redis**.\nImplemented logging and monitoring solutions using **ELK Stack**, enabling proactive troubleshooting of system anomalies and reducing downtime incidents by improving response time to issues by 40%.\nCollaborated with cross-functional teams to define and enhance application security posture through strategic implementation of OAuth2 for securing sensitive data, achieving regulatory compliance.\nDesigned performance benchmarks and established load testing strategies, empowering the team to identify bottlenecks, resulting in a 20% increase in system throughput.\nProvided mentorship to junior engineers in adopting modern development practices and tools, enhancing team productivity and knowledge sharing within the organization.\nEngaged in high-level architectural discussions to define future state infrastructure improvements, ensuring alignment with evolving business objectives and technology standards."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Contributed to the development of a cache layer using **Redis** for a healthcare processor, reducing data access times from average 300ms to sub-100ms, directly improving application performance for health analytics tools.\nSupported deployment processes using **Docker** containers, coordinating with QA teams to ensure seamless releases and a reduction of deployment-related incidents by 30%.\nAssisted in maintaining system integrity and reliability; performed regular system health checks and optimizations, successfully driving down infrastructure costs by 15% annually through resource pooling and efficient compute utilization.\nCreated and maintained technical documentation that facilitated onboarding for new engineers while streamlining workflows, thereby reducing ramp-up time for new hires by 30% in the process.\nCollaborated with software developers to integrate microservice APIs, ensuring performance meetings service-level agreements and enhancing user experiences for clients by incorporating user feedback into the development lifecycle."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Bash\n**Cloud & Infrastructure**: EC2, S3, Kubernetes, Docker, Proxmox\n**Configuration Management**: Ansible, Warewulf\n**Storage Solutions**: Weka, iRODS, Globus\n**Observability Tools**: Prometheus, Grafana, ELK Stack\n**CI/CD Tools**: GitHub Actions, Jenkins\n**Networking and Security**: Cilium, Envoy\n**Orchestration Frameworks**: Kubeflow\n**Other**: High-Performance Computing, Infrastructure as Code",
+  "apply_company": "Drexel University",
+  "method": "Tymon"
+}

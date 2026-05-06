@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Cloud Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-7535483b9/",
+  "profile_summary": "Senior Cloud Engineer with over 8 years of experience specializing in large-scale distributed systems, cloud infrastructure, and high-performance platforms. Proven ownership over core architectural decisions for production-scale systems involving compute, storage, and networking. Expertise in designing systems that support multi-tenant and multi-region deployments while ensuring high availability and disaster recovery in cloud environments.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Cloud Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed scalable cloud infrastructure for a European public cloud platform using bare metal hardware, ensuring high availability for 200+ tenants across multiple regions. \nArchitected a multi-layered control plane that integrates **Kubernetes** for orchestration, **Ceph** for distributed storage, and provides multi-tenant isolation in network design. \nDeveloped numerous microservices in **Go** to support API integrations which led to a 30% reduction in latency during peak loads. \nImplemented robust **networking** principles, including **EVPN/VXLAN** and **BGP**, to enhance fault tolerance and ensure seamless connectivity across datasets. \nConducted architectural reviews and identified critical points of fragility within existing solutions that led to a 40% increase in system reliability. \nMentored junior engineers on infrastructure operations, leading to increased team competency in handling on-call duties and production support. \nWrote comprehensive Engineering Requirement Documents that transformed ideas into clear tasks, ensuring successful project completion and efficient cross-functional communication. \nDeveloped CI/CD pipelines utilizing **GitHub Actions** to streamline deployment processes, reducing deployment times by 50% while ensuring adherence to testing protocols. \nLed design discussions that evaluated trade-offs between scaling strategies and cost implications, resulting in a 20% reduction in operational expenses without sacrificing performance. \nManaged cloud service standards and metrics that facilitated a framework for consistent monitoring and observability using tools like **Prometheus** and **Grafana**. \nOptimized transactional patterns within the system to promote eventual consistency leading to a seamless user experience with minimal downtime. \nEvaluated and integrated **RabbitMQ** for effective messaging, significantly improving inter-service communication and reducing response times under load conditions. \nLeveraged **Docker** and **Kubernetes** for container orchestration that improved deployment efficiency and facilitated service scaling to handle increasing user demands. \nParticipated in planning and execution of on-call rotations which addressed and resolved production incidents with a resolution time under SLA consistently. \nSupported the initiative to move to Infrastructure as Code (IaC) practices, enhancing scalability and configuration tracking across environments."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Designed cloud solutions for healthcare applications that processed real-time patient data for 100,000+ users, enhancing operational efficiency by 25%. \nDeveloped secure APIs in **Go** that adhered to HIPAA compliance, ensuring patient information was protected while delivering high-performance functionality. \nCollaborated with cross-functional teams to integrate monitoring solutions that resulted in a reduction of downtime by 15%, increasing overall service reliability. \nImplemented microservices architecture that decoupled application components, which aided in quicker deployments and allowed scaling based on demand spikes. \nEvaluated trade-offs between various development frameworks and tools, resulting in a choice that maximized throughput while minimizing latency for services. \nOptimized deployment processes using **Jenkins** and automated testing frameworks that ensured quality assurance could keep pace with development cycles. \nContributed to the design of incident management practices that improved team response effectiveness, drastically reducing the time taken to resolve critical issues. \nReviewed existing system architectures and proposed improvements leading to more durable designs that managed increased traffic without service degradation."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Assisted in developing cloud-based solutions for healthcare clients, ensuring adherence to industry compliance and enhancing service delivery across multiple platforms. \nWrote efficient, scalable backend services in **Rust** that improved data processing speeds by 30%, ultimately leading to improved client satisfaction. \nParticipated in team support, aiding in monitoring existing infrastructure to identify performance bottlenecks and potential points of failure. \nCollaborated with senior engineers to implement caching strategies utilizing **Redis** to reduce database load during peak hours, enhancing response time significantly. \nEngaged in regular code reviews to maintain high standards of quality and performance in the codebase while coaching less experienced developers on best practices. \nIntegrated various logging and monitoring tools to provide insights into application performance and user behavior which steered prioritization of feature development."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Rust, gRPC \n**Cloud & Infrastructure**: Kubernetes, Ceph, Docker, RabbitMQ, Redis \n**DevOps**: GitHub Actions, Jenkins \n**Networking & Security**: BGP, EVPN/VXLAN, Multi-tenant design \n**Observability & Monitoring**: Prometheus, Grafana \n**Architecture**: Microservices, Distributed systems, Control planes, Infrastructure as Code",
+  "apply_company": "enum GmbH",
+  "method": "Tymon"
+}

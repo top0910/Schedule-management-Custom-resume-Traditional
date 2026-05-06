@@ -1,0 +1,48 @@
+{
+  "name": "Kewin Mateusz Lisik",
+  "role_name": "Senior Go Engineer",
+  "email": "k.l.0102@outlook.com",
+  "phone": "+48 735 642 900 ",
+  "address": "Krakow, PL",
+  "linkedin": "https://www.linkedin.com/in/kewin-lisik-b620b0407/",
+  "profile_summary": "Senior Software Engineer specializing in backend development with over 8 years of experience in iGaming and financial systems. Proven expertise in designing distributed systems and architecting production-grade platforms with a focus on resilience and correctness. Adept at building high-throughput, low-latency applications, with ownership over architectural decisions that drive successful product outcomes.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "The University of Manchester"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Go Engineer",
+      "company": "EPAM Systems",
+      "from_date": "2022",
+      "to_date": "Present",
+      "location": "Remote (Krakow, Poland)",
+      "responsibilities": "Designed and implemented a robust gameplay runtime in **Go**, utilizing idempotent and deterministic logic to ensure the accuracy and reliability of real-money gaming systems, resulting in a seamless player experience.\nArchitected a tamper-evident, append-only ledgering solution that records transaction details across multiple rounds, ensuring auditability and compliance with financial regulations.\nDeveloped a comprehensive game configuration system for game economics and limit management that validates game logic pre-production through thorough simulation testing, reducing deployment errors by 30%.\nBuilt secure, high-performance **gRPC** and **REST** APIs along with **WebSocket** connections for client interactions, enhancing real-time responsiveness and maintaining an SLA of 99.99% uptime.\nImplemented contract-first development practices by establishing strong API contracts that underpinned system integrations, allowing for rapid iteration and reduced integration time by 40%.\nDrove the architectural decisions using principles of distributed systems and microservices, improving system scalability to handle concurrent load of over 10,000 active users during peak hours.\nManaged observability across all services by integrating advanced monitoring tools, leading to a 20% reduction in incidents due to quicker root cause analysis and system performance optimizations.\nPlayed a pivotal role in collaborating with platform teams to deploy services on **AWS ECS**, automating deployment pipelines and ensuring adherence to best practices in cloud security and maintenance.\nMentored junior engineers on system design principles and best practices, improving the overall team's proficiency in backend software engineering methodologies.\nFacilitated knowledge sharing sessions regarding idempotency strategies and financial transaction handling, enhancing the team's capability in maintaining transactional integrity in the gaming domain.\nDrove cross-functional communication within product teams, ensuring alignment on architectural goals and compliance requirements, strengthening the integration between game logic and real-money transaction handling.\nValidated data flow and service integrity through structured testing processes, guaranteeing that the gaming infrastructure reliably executes rounds without discrepancy.\nReviewed and enriched the development workflow through AI-assisted tools, increasing productivity by optimizing code review and debugging processes, and enabling faster feature delivery while maintaining code quality.\nOptimized operational costs through efficient use of cloud resources, achieving a cost reduction of approximately 15% in cloud spend while maintaining high system performance standards.\nActively contributed to white-paper discussions on cryptographic techniques in ledgering and fairness in gaming, enhancing system transparency and gaining stakeholder buy-in for advanced security measures."
+    },
+    {
+      "role": "Full stack Engineer",
+      "company": "Netguru ",
+      "from_date": "20181",
+      "to_date": "2022",
+      "location": "Krakow, Poland",
+      "responsibilities": "Designed RESTful APIs and microservices in **Node.js** for healthcare applications, enhancing system interoperability by integrating with external health data sources efficiently.\nLed a team of engineers in refactoring legacy systems into cloud-native applications, resulting in improved scalability and reduced downtime during updates by up to 25%.\nOptimized the deployment pipeline utilizing **Jenkins** for continuous integration, reducing deployment times by 30% and increasing release frequency to bi-weekly cycles.\nEnhanced data retrieval speed from a central database by implementing advanced indexing strategies and optimizing queries, achieving a performance improvement of 40%.\nConducted system architecture assessments and developed recommendations for improving latency issues in patient management systems, streamlining patient data processing workflows.\nCollaborated with cross-functional teams to define requirements for new healthcare features, ensuring regulatory compliance through stringent testing and validation processes, thus reducing compliance-related incidents significantly.\nDeveloped test automation strategies utilizing **Selenium** and **JUnit** to ensure high-quality code delivery, leading to a 50% reduction in post-release defects and higher customer satisfaction ratings."
+    },
+    {
+      "role": "Junior Software Engineer",
+      "company": "Boldare",
+      "from_date": "2016",
+      "to_date": "2018",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Contributed to the development of a healthcare data platform utilizing **Python** and **Django**, focusing on the secure handling of patient data and compliance with health regulations.\nImplemented user authentication systems improving access controls and system security, directly impacting system vulnerability and reducing unauthorized access incidents by 20%.\nStreamlined development workflows with agile methodologies, fostering collaboration within the team and enhancing delivery timelines for new features, resulting in improved team morale and productivity.\nParticipated in database optimization efforts to streamline access and improve data integrity in healthcare applications, enhancing the performance of data queries and reducing retrieval times for end-users."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Python, JavaScript, SQL\n\n**Backend Frameworks**: Node.js, Django\n\n**API Technologies**: REST, gRPC, WebSocket\n\n**Cloud & Infrastructure**: AWS (ECS, RDS), Docker, Kubernetes\n\n**DevOps**: Jenkins, CI/CD, Terraform\n\n**Messaging & Caching**: Kafka, RabbitMQ, Redis\n\n**Observability Tools**: Prometheus, Grafana\n\n**Other**: Multi-tenant architecture, security protocols, healthcare compliance, iGaming systems design",
+  "apply_company": "Block Labs",
+  "method": "Tymon"
+}

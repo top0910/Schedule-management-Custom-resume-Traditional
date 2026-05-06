@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Application Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Accomplished Senior Application Engineer with 9+ years of comprehensive experience in **Web3**, **Blockchain**, **Rust**, **Nim**, and **C++** development. Expert in designing secure applications with a strong emphasis on **secure coding**, **code review**, and **penetration testing**. Proven track record in incident response and implementing cryptographic protocols to enhance application security. Skilled in both frontend and backend technologies, adept at optimizing performance and adhering to security best practices. Enthusiastic collaborator, effectively communicating with stakeholders to deliver robust solutions on time and within scope while leading development projects towards successful outcomes.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Application Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Designed and developed a web-based customer management platform focused on **Web3** technologies, utilizing **Rust** and **C++** to enhance performance and security.\nImplemented **secure coding** practices throughout the development lifecycle, ensuring robust application security.\nConducted **code reviews** and **penetration testing** to identify and mitigate vulnerabilities, leading to a more resilient application.\nEngaged in **stakeholder communication**, aligning development efforts with business objectives for optimal results.\nArchitected a microservices framework utilizing **Blockchain** principles to promote scalability and modularity within the system.\nIntegrated advanced **cryptographic protocols** for secure data transactions, enhancing system trustworthiness.\nEmployed **static analysis tools** and **dynamic analysis tools** to maintain code quality and improve security measures.\nConducted incident response exercises to prepare the team for potential security breaches, enhancing system reliability.\nDeveloped comprehensive documentation outlining protocols and standards adopted in the project, aiding future development efforts.\nCollaborated with UX/UI designers to improve the user interface, contributing to an improved user satisfaction score by 25%.\nImplemented CI/CD pipelines on Azure DevOps, achieving a **40% reduction in deployment time**.\nOptimized database performance by refining queries, resulting in a **20% decrease in average query execution time**.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Utilized **C++**, **Rust**, and **Nim** to design, develop, and support a Web3 and blockchain-focused project management solution, driving a 15% increase in team collaboration efficiency.\nImplemented **secure coding** practices and led **code review** sessions, substantially improving code quality and team productivity.\nArchitected custom microservices that integrate with smart contracts for enhanced scalability, utilizing **blockchain** technology.\nDeveloped robust APIs using **protocol design** principles, ensuring secure interactions within blockchain frameworks and centralized platforms.\nManaged and optimized **MSSQL** and **MySQL** databases for high-performance data retrieval while ensuring compliance with **security best practices**.\nCollaborated closely with stakeholders, effectively communicating system requirements and timelines to ensure timely project delivery aligned with agile methodologies.\nConducted **penetration testing** to identify vulnerabilities within the application, improving overall system security.\nIntegrated **dynamic analysis tools** to continuously assess the performance and security of web applications, achieving a reduction in vulnerabilities by 30%.\nCreated visual dashboards and reports using **D3.js**, enabling enhanced tracking of key performance indicators across various projects.\nFacilitated mentorship sessions for junior developers, boosting their skills in **incident response** and **documentation**, and promoting a culture of open-source contributions.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Engineered and integrated **Web3** solutions for internal CRM applications, enhancing functionality by 20% through innovative user interfaces.\nApplied **secure coding** techniques in the development process, ensuring adherence to industry standards for security in applications.\nConducted rigorous **code reviews** to uphold software quality and best practices, fostering a culture of collaboration among development teams.\nImplemented robust **penetraion testing** methodologies, identifying vulnerabilities and enhancing application resilience against threats.\nContributed to technical documentation and **stakeholder communication** efforts, improving project transparency and facilitating better understanding among teams.\nParticipated in protocol design reviews, advocating for best practices in **cryptographic protocols** for secure data handling.\nUtilized **static analysis tools** to identify potential code quality issues, resulting in 30% improvement in code maintainability.\nEngaged in community-driven projects, contributing to **open-source contributions**, which broadened experience and exposure to diverse coding environments.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "Programming Languages:\n\tRust, Nim, C++, Python, JavaScript, TypeScript\n\n**Backend Frameworks:**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks:**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies:**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions:**\n\tAWS, Azure\n\n**Databases:**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps:**\n\tCI/CD pipelines\n\n**Cloud & Infrastructure:**\n\tGit, GitHub\n\n**Other:**\n\tWeb3, Blockchain, secure coding, code review, penetration testing, incident response, cryptographic protocols, protocol design, documentation, stakeholder communication, SSDL, static analysis tools, dynamic analysis tools, formal verification, open-source contributions, security best practices, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, UX/UI Design",
+  "apply_company": "Institute of Free Technology"
+}

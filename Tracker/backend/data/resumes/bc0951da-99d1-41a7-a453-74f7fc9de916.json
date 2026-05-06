@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Software Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in data-intensive backend systems within B2B SaaS environments. I have owned product domains, making strategic architecture decisions and ensuring high-end performance and reliability for scalable platforms. My expertise includes distributed system design, operational health management, and driving impactful features from design to production, particularly in domains related to climate tech and sustainability, where accurate data processing is essential.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the end-to-end architecture design and implementation of a carbon accounting platform, focusing on high-throughput data processing, ensuring real-time auditable reports of CO2 emissions, impacting over 500 enterprises.\nDeveloped an event-driven architecture integrating various data sources using **Apache Kafka** for messaging, **Redis** for caching, and orchestrating data flow through **AWS ECS** and **Lambda**, reducing data processing latency by 30% under peak loads.\nDesigned and built a robust data validation and processing layer, implementing strict **PostgreSQL** schemas to guarantee data integrity and trustworthiness, directly influencing client adoption rates by 25%.\nDefined the CI/CD pipeline using **GitHub Actions**, ensuring seamless deployments every 2-3 days and instituting automated testing strategies leading to a 40% reduction in post-deployment incidents.\nMentored a team of 6 engineers in adopting microservices and **Docker/Kubernetes** as foundational technologies, fostering a culture of ownership and accountability over production systems.\nImplemented proactive monitoring and observability tools such as **Prometheus** and **Grafana**, enhancing system reliability and identifying issues before customer impact, achieving a 99.9% uptime SLAs.\nSuccessfully led architectural trade-offs on data ingestion strategies, selecting **SQS** for reliable messaging queues while maintaining simplicity of design, thus reducing development time by 15%.\nEngineered solutions with **Saga Pattern** and **CQRS**, resolving complex transaction scenarios across multiple microservices, ensuring eventual consistency, and bolstering system resilience.\nEngaged in cross-functional collaboration with product teams, defining requirements and refining user stories that affected backend functionalities, resulting in streamlined features delivered ahead of schedule.\nConducted technical discovery sessions for new projects, reviewing implementation strategies and risks to align stakeholders and engineers before development begins, fostering a collaborative environment.\nAuthored comprehensive technical documentation that served as a resource for ongoing development and onboarding, ensuring clarity and accessibility for all stakeholders involved.\nDrove architectural improvements by introducing API Gateway patterns with versioning and rate limiting, equipping the platform for future integrations and customer requirements.\nImplemented data sharding and indexing strategies in **PostgreSQL** to accommodate large datasets, resulting in a 50% improvement in query performance under load conditions.\nParticipated in defining the strategic technological roadmap, guiding both feature development and operational initiatives towards sustainable engineering practices.\nOversaw incident response protocols, developing playbooks and rehearsals to ensure rapid recovery from service outages, significantly minimizing downtime and client impact."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Contributed to designing and developing backend services for a healthcare data management platform, responsible for delivering reliable APIs and service integrations that managed sensitive patient data.\nImplemented **Node.js** services utilizing **Express** framework, delivering feature-rich endpoints that ensured compliance with healthcare regulations while achieving a 20% increase in API responsiveness.\nCollaborated closely with frontend teams to enhance UX through effective service layer design, ensuring seamless interactions and data flow between applications, ultimately improving user satisfaction metrics.\nEnhanced data integrity and security measures by introducing encryption and robust authentication strategies, resulting in a significant reduction in data breach risks and compliance violations.\nLed the integration of third-party services, evaluating and implementing **RESTful** and **GraphQL** APIs, significantly enhancing the interoperability of system components.\nUtilized **AWS RDS** for database optimization, incorporating performance tuning and indexing strategies that ameliorated average query times by 35% on critical data access paths.\nSeamlessly migrated components to **Docker** containers, improving system modularity, and reducing deployment times while enhancing scalability and ease of rollback in production environments.\nCollaborated with QA teams to establish comprehensive automated testing frameworks, boosting release quality and decreasing regression issues significantly during the deployment cycles.\nContributed to setting up monitoring tools to track performance and error rates, leading to proactive adjustments and enhancements, ensuring compliance with operational SLAs."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Developed and maintained backend systems for a healthcare SaaS solution, implementing core library functions and supporting application features to enhance overall product capability.\nWorked on **JavaScript/TypeScript** codebases to deliver feature enhancements iteratively, contributing to improved client satisfaction through timely updates.\nExecuted efficient database operations using **MongoDB** and participated in schema design sessions to optimize data retrieval operations, resulting in a notable gain in application performance.\nAssisted in implementing CI practices, focusing on building and unit testing new features effectively, thus facilitating smoother integration into existing codebases during sprint cycles.\nParticipated in code reviews to maintain high code quality and foster team knowledge-sharing, leading to increased team proficiency and reduced knowledge silos.\nEngaged in tech debt reduction sprints, prioritizing necessary refactoring efforts that improved overall code maintainability and simplified future development efforts."
+    }
+  ],
+  "skills": "**Programming Languages**: TypeScript, JavaScript\n\n**Backend Frameworks**: Node.js, NestJS, Express\n\n**Databases**: PostgreSQL, MongoDB\n\n**DevOps**: Docker, Kubernetes, CI/CD, GitHub Actions\n\n**Cloud & Infrastructure**: AWS (ECS, Lambda, SQS, RDS)\n\n**Other**: Redis, Kafka, Prometheus, Grafana, Event-driven architecture, Microservices",
+  "apply_company": "Cozero",
+  "method": "Tymon"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Alexander Babai",
+  "role_name": "Senior Software Engineer",
+  "email": "alexbabai08@outlook.com",
+  "phone": "732 779 264",
+  "address": "Warsaw, Mazowieckie, Poland",
+  "linkedin": "https://www.linkedin.com/in/alebabai/, https://github.com/alebabai",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience in designing and implementing distributed systems and data pipelines. Expertise in high-throughput platforms, event-driven architecture, and production-scale systems across fintech and blockchain industries. Proven architectural ownership with hands-on experience in AWS and GCP services, managing complex data transformations and ensuring system reliability and security.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Information Technology Software",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "Belarus",
+      "university": "Yanka Kupala State University of Grodno"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "SOFTSWISS",
+      "from_date": "Jan 2021",
+      "to_date": "Present",
+      "location": "Warsaw, Poland (Remote)",
+      "responsibilities": "Owned end-to-end system design for a large-scale blockchain analytics platform processing nearly 1TB of data per day, leveraging ***AWS*** services including ***Lambda***, ***S3***, and ***EC2*** to ensure optimal performance and scalability.\nDrove architectural decision-making by evaluating trade-offs of using ***Kafka*** for data streaming vs. traditional ETL processes, resulting in reduced latency by 30% under peak ingestion conditions while serving double the traffic.\nImplemented a microservices architecture utilizing ***Docker*** and ***Kubernetes***, enhancing deployment speed and system resiliency through automated CI/CD pipelines with ***Jenkins*** and ***GitHub Actions***, decreasing deployment time by 40%.\nLed a team of 5 engineers in establishing coding standards and architectural guidelines, fostering improved collaboration and knowledge transfer during code and architecture reviews, resulting in 25% fewer post-deployment issues.\nDesigned a robust API Gateway secured with ***OAuth2*** and built idempotent endpoints for client interaction, which bolstered data integrity and reduced error rates by 15% across customer investigations.\nDeveloped observability tooling using ***Prometheus*** and ***Grafana***, enabling real-time monitoring and alerting for critical systems, significantly enhancing system reliability and response times.\nEnhanced security by implementing SQL injection protection through prepared statements in ***Postgres*** databases, reducing the risk of potential breaches and ensuring compliance with industry standards.\nOptimized caching strategies using ***Redis***, improving data retrieval speeds by 50%, which was crucial for user experience in high-traffic periods.\nIntroduced transaction management patterns such as Saga and CQRS across distributed services, ensuring consistent database state while maintaining system performance for financial transactions.\nFacilitated cross-functional collaboration between product managers and data analysts to streamline data workflows and improve data pipeline efficiency, reportedly increasing operational throughput by 20%.\nMentored and trained junior engineers on best practices for cloud architecture and software development methodologies, contributing to their career growth and improving overall team performance.\nConducted thorough post-mortem analysis on production issues, leading to actionable insights that strengthened system architecture against future failures and contributed to systemic improvements.\nEngaged in regular code reviews and contributed to open-source projects, enhancing the organization's visibility in the software development community and advancing personal learning in cutting-edge technologies."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Sprial Scout",
+      "from_date": "Oct 2020",
+      "to_date": "Jan 2021",
+      "location": "Minsk, Belarus",
+      "responsibilities": "Developed and maintained critical backend components for a healthcare data management platform, utilizing ***Java*** and ***Spring Boot*** to ensure high performance and reliability.\nImplemented RESTful web services adhering to versioning and rate limiting strategies, improving system flexibility and user experience for healthcare professionals managing patient data.\nCollaborated with frontend teams to integrate ***React*** applications with backend services, enhancing overall application functionality and user interaction with rapid feature delivery cycles.\nParticipated in the transition to microservices by breaking down monolithic applications, which lead to a performance improvement of 25% through independent scaling and deployment of services.\nContributed to the development of CI/CD pipelines that automated testing processes and deployment procedures, resulting in 30% quicker delivery of new features and enhancements.\nFacilitated knowledge-sharing sessions on best practices in coding standards and system architecture, promoting a culture of continuous improvement within the engineering team.\nOptimized data processing workflows by identifying bottlenecks and suggesting architectural improvements that reduced processing times significantly.\nImplemented a comprehensive testing strategy utilizing ***JUnit*** and ***Mockito*** to ensure high code quality and application reliability across all releases."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EPAM Systems",
+      "from_date": "Aug 2016",
+      "to_date": "Oct 2020",
+      "location": "Grodno, Belarus",
+      "responsibilities": "Assisted in developing backend services for a healthcare application, focusing on data integrations and system reliability.\nParticipated in the architecture design and implementation of new system features that effectively reduced processing times for essential data inputs.\nContributed to backend development utilizing ***MySQL*** for data storage and retrieval, ensuring the application met performance benchmarks under varied workloads.\nCollaborated with QA teams to ensure thorough testing of features and bug fixes, utilizing testing tools to enhance overall service reliability and end-user performance.\nDocumented system requirements and technical specifications for feature enhancements, providing transparency and clarity for development teams."
+    }
+  ],
+  "skills": "Programming Languages: Java, TypeScript, Python\n\nBackend Frameworks: Spring Boot, Express.js\n\nFrontend Frameworks: React, Angular\n\nAPI Technologies: RESTful, GraphQL\n\nCloud & Infrastructure: AWS (S3, EC2, Lambda), GCP (Databricks)\n\nDatabases: PostgreSQL, MySQL, Redis\n\nDevOps: Docker, Kubernetes, CI/CD (Jenkins, GitHub Actions)\n\nOther: Kafka, Data pipelines, Event-driven architecture, Microservices, Observability tooling (Prometheus, Grafana), Testing frameworks (JUnit, Mockito), Security best practices",
+  "apply_company": "Chainalysis",
+  "method": "Tymon"
+}

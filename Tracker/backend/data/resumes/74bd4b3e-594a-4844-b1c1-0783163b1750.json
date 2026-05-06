@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Data Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Data Engineer with over 8 years of experience specializing in high-volume event data processing and modern cloud-native analytics architectures. Proven expertise in building scalable, distributed systems, leading architectural decisions, and enhancing data ingestion pipelines. Strong experience collaborating with cross-functional teams to deliver actionable insights and ensure data integrity within the telecommunications domain.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2018",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented a multi-tenant Customer Data Platform capable of ingesting billions of telecom events, ensuring high availability and low latency across services through effective Kafka ingestion frameworks.\nDeveloped idempotent ingestion services utilizing Apache Kafka that improved data reliability and reduced ingestion errors by 30%, enhancing overall system efficiency.\nDefined and optimized topic structures, partitioning strategies, and retention policies for multi-tenant data management, significantly reducing costs associated with data storage.\nArchitected Iceberg tables for lakehouse modeling, improving data organization and retrieval speed by employing effective partitioning and clustering strategies.\nImplemented a Spark-based distributed processing system capable of handling and enriching large datasets, which accelerated processing time by 40% under high traffic conditions.\nCollaborated closely with product teams to translate complex telecommunications requirements into scalable data models that support real-time analytics and campaign performance metrics.\nManaged CI/CD pipelines using Github Actions for automated deployment of ingestion services and Spark jobs which streamlined release cycles and reduced deployment errors by 25%.\nLed efforts on implementing monitoring solutions for ingestion lag and consumer errors using observability tools, resulting in a 20% improvement in operational reliability.\nEnsured compliance and data governance by developing encryption protocols for handling PII, mitigating risks associated with data breaches significantly.\nMentored junior engineers on best practices in Kafka, Spark, and Iceberg management, influencing team output quality and fostering professional growth.\nConducted architectural tradeoff discussions to optimize resource allocation, demonstrating a capacity to balance performance with cost-effectiveness.\nDefined roadmap standards for the data engineering team, encapsulating best practices and improving the team's architectural consistency across deployments.\nDrove the performance tuning of Dremio queries using reflections and column pruning, yielding a 35% improvement in query response times.\nOrchestrated Kubernetes-based deployments ensuring robust scaling and stability across multiple environments (dev/test/prod), facilitating a seamless integration of new features.\nImplemented governance checks against Iceberg table health, ensuring adherence to SLA commitments and operational metrics, which improved system uptime across the board."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Developed data pipelines for processing electronic health records (EHR) utilizing ETL frameworks that improved data quality and consistency across healthcare applications.\nCreated interactive dashboards and reports leveraging big data analytics tools, enabling healthcare providers to access critical insights faster and enhance patient care outcomes.\nOptimized SQL queries for large datasets to support operational reporting, leading to a reduction in data retrieval time by 50% in a heavily regulated environment.\nCollaborated with cross-functional teams to adopt a microservices architecture that facilitated modular data access for diverse healthcare applications, enhancing system responsiveness.\nImplemented data validation protocols that improved the accuracy of patient data processing, reducing discrepancies and enhancing compliance with healthcare regulations.\nMonitored pipeline performance and initiated improvements that reduced processing latency and operational costs through efficient resource utilization.\nUtilized cloud services to enhance data storage solutions, which provided scalable options for managing fluctuating data volumes in healthcare projects.\nParticipated actively in code reviews, contributing to technical documentation, and aiding in the onboarding process of new team members."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Assisted in the development of data visualization tools focused on analytics solutions for diverse industries, elevating user engagement through interactive UI components.\nSupported ETL processes to streamline data extraction, transformation, and loading operations, ensuring data integrity while processing transactions for multiple clients.\nContributed to the debugging and optimization of existing systems, leading to a significant reduction in processing errors throughout operational tasks.\nWorked closely with stakeholders to gather requirements for analytics features, translating business needs into technical specifications for development."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, SQL\n\n**Data Processing Frameworks**: Spark, Kafka\n\n**Data Modeling**: Iceberg, Dremio, dbt\n\n**DevOps**: Kubernetes, Helm, GitHub Actions\n\n**Cloud Services**: AWS (S3, EC2)\n\n**Database Technologies**: NoSQL, SQL databases\n\n**Monitoring and Observability Tools**: Prometheus, Grafana\n\n**Data Governance**: Encryption, PII Handling",
+  "apply_company": "VOX SOLUTIONS",
+  "method": "Tymon"
+}

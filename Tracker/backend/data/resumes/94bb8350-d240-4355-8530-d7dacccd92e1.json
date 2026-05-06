@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Software Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://linkedin.com/in/rodrigo-santos-545bb8124",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience in designing and implementing distributed systems for large-scale data workflows in SaaS environments. Expert in developing scalable, high-throughput platforms while ensuring reliability and optimal performance. Proven ownership in architecture decisions and system design, particularly in content ingestion and data processing solutions within the media and communications domain. Proficient in building microservices, working with streaming technologies, and optimizing data pipelines to drive measurable business impacts.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Led the technical design and implementation of a robust content ingestion pipeline that efficiently processes over 500 GB of unstructured data daily, transforming it into actionable insights for customer workflows. \nDrove architectural decisions, weighing trade-offs involving event-driven design vs. batch processing to meet stringent uptime and performance SLAs, yielding a 30% reduction in latency for data retrieval. \nCollaborated closely with Product, Data Science, and Platform teams to ensure seamless integration of new features within our fast-growing platform, facilitating intuitive user experiences. \nMentored a team of 6 engineers through architectural reviews, code evaluations, and knowledge-sharing sessions, enhancing team capability and cohesion. \nDesigned and implemented security mechanisms for data access controls using OAuth2, mitigating risks of data breaches by creating a multi-layered security architecture. \nCreated observability strategies integrating tools like Prometheus and Grafana, allowing for real-time monitoring of system health and alerting for over 200 high-traffic user interactions. \nIntroduced CI/CD practices using Jenkins and GitHub Actions to automate testing and deployment, improving development cycle efficiency by 40%. \nImplemented caching strategies with Redis to enhance retrieval times for frequently accessed content, decreasing load times from 2 seconds to under 500 milliseconds. \nArchitected a fault-tolerant microservices infrastructure using Docker and Kubernetes that ensures high availability, with a 99.9% uptime achievement over the past year. \nEngineered various APIs adhering to REST principles, making them idempotent and securing them with OAuth2, maintaining high compliance with security standards. \nSpearheaded the introduction of Kafka for efficient data streaming between services, enabling real-time analytics and reducing data processing time by 25%. \nEstablished best practices for testing strategies across the engineering team, including unit testing with pytest, resulting in a 20% decrease in production bugs. \nParticipated in trade-off discussions balancing system complexity against business needs, ultimately simplifying deployment processes while enhancing feature sets. \nArchitected the introduction of CQRS patterns to improve read/write efficiency in data access, aligning with high traffic scenarios.\nDefined and maintained architectural standards and guidelines for the engineering team, ensuring alignment with overall business objectives and technical direction, while scaling across a team of 12 engineers."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Engineered microservices for a healthcare client that supported high availability and scalability, processing over 3 million user requests daily with 99.5% reliability. \nRedesigned the data ingestion pipeline to handle large multi-terabyte datasets efficiently, achieving a 40% improvement in processing speed. \nCollaborated with cross-functional teams to enhance the overall system architecture, focusing on the configuration of distributed systems to improve performance metrics, resulting in a 15% reduction in system latency. \nDeveloped RESTful APIs supporting healthcare applications using Django, ensuring they are secure and reliable under high load conditions. \nUtilized PostgreSQL for relational data management, optimizing query performance through advanced indexing strategies, reducing database latency by 30%. \nParticipated in code reviews and mentoring sessions, driving team productivity and adherence to coding standards while incorporating feedback loops. \nIntegrated container orchestration with Kubernetes to manage service scaling dynamically, accommodating fluctuating traffic. \nImplemented background processing frameworks to support asynchronous data handling, improving throughput of content processing jobs by 25%. \nFacilitated discussions around design patterns with a focus on Saga and event sourcing for complex business transactions in healthcare domain applications."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of a healthcare-focused platform by implementing core functionalities that managed patient data more efficiently, achieving real-time updates with lower operational costs. \nDeveloped various web services using Flask, enhancing the user experience and ensuring high-quality responsiveness under load bearing tests. \nCollaborated actively with stakeholders to gather requirements and feedback, aligning technical implementation with user needs and improving client-driven features. \nProduced comprehensive documentation for APIs and system workflows, aiding in knowledge transfer and minimizing onboarding time for new engineers. \nSupported database operations with MySQL, fine-tuning database parameters which led to a measurable increase in performance using transaction log analysis."
+    }
+  ],
+  "skills": "Programming Languages: Python \nBackend Frameworks: Django, Flask \nStreaming Technologies: Kafka, Kinesis \nDatabase Technologies: MySQL, PostgreSQL, Elasticsearch \nMicroservices Architecture: Docker, Kubernetes \nAPI Technologies: REST, gRPC \nCI/CD Tools: Jenkins, GitHub Actions \nObservability: Prometheus, Grafana \nSecurity: OAuth2 \nData Processing: CQRS, Saga \nCloud Services: AWS EC2, S3, RDS \nCaching: Redis",
+  "apply_company": "Muck Rack",
+  "method": "Tymon"
+}

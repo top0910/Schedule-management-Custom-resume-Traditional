@@ -1,0 +1,56 @@
+{
+  "name": "David Simon",
+  "role_name": "Senior Threat Engineer",
+  "email": "davidsimon021@outlook.com",
+  "phone": "+48732779295",
+  "address": "Rzeszow , Poland 35-021",
+  "linkedin": "https://www.linkedin.com/in/d-simon-90848489",
+  "profile_summary": "Senior Threat Engineer with over 8 years of experience in systems administration, focusing on network and infrastructure security. Demonstrated expertise in designing and implementing high-performance monitoring systems for threat intelligence infrastructure, while providing architectural ownership in fast-paced environments. Adept at driving system reliability and enhancing operational efficiency in security contexts.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Computer Science",
+      "from_year": "2010",
+      "to_year": "2015",
+      "location": "United Kingdom",
+      "university": "London Metropolitan University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Threat Engineer",
+      "company": "Flexiana",
+      "from_date": "Aug 2025",
+      "to_date": "Present",
+      "location": "Poland (Remote)",
+      "responsibilities": "Managed the architecture and implementation of a custom threat data infrastructure to support the collection of proprietary threat intelligence, ensuring scalability to handle millions of daily data records and high-throughput messaging via **Kafka** with 99.9% uptime.\nLed architectural discussions on trade-offs for system design, optimizing the balance of performance and cost, which resulted in a 30% reduction in infrastructure costs while maintaining a response time under 200 milliseconds for real-time data access.\nDesigned and implemented a multi-layer security model employing an API gateway, which utilized **Oauth2** for secure access, reducing unauthorized access risks by implementing rate limiting and IP whitelisting strategies.\nSpearheaded the migration to cloud services using **AWS EC2** and **S3**, establishing a fully automated deployment pipeline with **Jenkins**, which facilitated a 40% reduction in onboarding time for new analysts.\nDeveloped a robust monitoring and observability framework utilizing **Prometheus** and **Grafana**, which provided real-time performance metrics, allowing for proactive detection of anomalies and reducing incident response time by 50%.\nMentored a team of 5 junior engineers, fostering skills in scripting with **Python** and infrastructure as code using **Terraform**, enhancing the team's efficiency in deploying and managing resources.\nImplemented horizontal scaling strategies and load balancing to ensure that the infrastructure supported variable workloads effectively, achieving a sustained concurrency level of over 5,000 simultaneous connections.\nConducted rigorous testing strategies, implementing CI/CD practices that adhered to a test-driven development approach, which improved deployment reliability to greater than 98% success on first attempts.\nOversaw the integration of **Redis** for caching frequently accessed threat data, significantly improving the response time for analytics queries by reducing database load and latency.\nPresented performance analyses to senior management, correlating infrastructure improvements directly to enhanced operational capabilities, which helped obtain further funding for advanced infrastructure projects.\nEstablished detailed documentation and standard operating procedures for system maintenance and updates, increasing the team's ability to manage incidents effectively and reducing downtime by 20%."
+    },
+    {
+      "role": "Full Stack AI/ML Developer & Technical Lead",
+      "company": "Rise-X",
+      "from_date": "Oct 2022",
+      "to_date": "Jul 2025",
+      "location": "Poland (Remote)",
+      "responsibilities": "Engineered and maintained a secure infrastructure for threat data collection, successfully implementing a network architecture that ensured data confidentiality and integrity throughout the lifecycle of threat intelligence.\nCollaborated with cross-functional teams to deploy a continuous integration and deployment pipeline using **Github Actions**, which decreased feature rollout cycles by 25%.\nImplemented monitoring solutions that provided daily performance reports, enabling stakeholders to visualize traffic trends and identify potential threats in real-time, thus increasing team response capability.\nContributed to the architectural design of a distributed data collection platform, enhancing data retrieval times and optimizing the workflow of threat analysts.\nStreamlined operational processes through automation scripts written in **Bash** and **Python**, reducing manual intervention and improving data ingestion speed by 40%.\nManaged the provisioning and configuration of cloud resources utilizing **AWS RDS**, ensuring data resilience and establishing backups that met business continuity requirements.\nFacilitated knowledge-sharing sessions with team members, focusing on best practices for network security protocols, which improved overall team competency and engagement in security practices."
+    },
+    {
+      "role": "Full Stack AI/ML Developer",
+      "company": "Netguru",
+      "from_date": "Oct 2018",
+      "to_date": "Sep 2022",
+      "location": "Poland",
+      "responsibilities": "Assisted in the development and deployment of a web-based interface for real-time threat monitoring, enabling users to access critical intelligence data efficiently and securely.\nSupported existing infrastructure projects through troubleshooting and performance monitoring, addressing network issues that reduced system downtime by 10%.\nParticipated in team meetings to discuss enhancements to the threat data management strategy, providing valuable input that led to optimized data flows and reduced processing times.\nDeveloped automated scripts to streamline report generation processes, enabling quicker access to threat intelligence summaries for key stakeholders and improving decision-making speed."
+    },
+    {
+      "role": "Full Stack Developer",
+      "company": "NRI (Nomura Research Institute)",
+      "from_date": "Apr 2015",
+      "to_date": "Aug 2018",
+      "location": "Japan",
+      "responsibilities": ""
+    }
+  ],
+  "skills": "Programming Languages: Go, Python, Perl, Bash\n\nNetworking: Network protocols, Network architecture\n\nOperating Systems: Windows, Linux\n\nCloud & Infrastructure: AWS (EC2, S3, RDS), Kafka, Redis\n\nDevOps: CI/CD (Github Actions, Jenkins), Infrastructure as Code (Terraform)\n\nMonitoring & Observability: Prometheus, Grafana",
+  "apply_company": "Recorded Future",
+  "method": "Tymon"
+}

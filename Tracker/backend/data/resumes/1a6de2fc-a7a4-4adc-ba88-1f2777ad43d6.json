@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Software Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://linkedin.com/in/rodrigo-santos-545bb8124",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in designing and operating distributed systems at scale. Proven expertise in building high-throughput and low-latency platforms while taking ownership of system architecture and quality assurance. Deeply engaged in solving complex challenges within the search and AI-driven domains.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented the architecture for a distributed search infrastructure, facilitating over 30 billion search requests weekly, which improved user queries response times from 100ms to an average of 5ms, significantly enhancing user satisfaction.\nDrove architectural trade-off discussions among a team of 10 engineers, leading to the integration of **Kafka** for event-streaming, which resulted in 30% better system responsiveness during peak traffic.\nOwned the development and maintenance of **API Gateway** systems, ensuring all APIs were idempotent, secured with **OAuth2**, and monitored using **Prometheus**, reducing error rates by 25%.\nConstructed a high-availability system for index query handling with **Docker** and **Kubernetes**, achieving a balance between cost and performance, sustaining an availability of 99.999% across cloud services.\nImplemented **Redis** as a caching layer, which reduced database load by 40% and optimized retrieval speeds, allowing for broader user scalability under high traffic.\nLed cross-functional collaboration with product and design teams to refine system requirements, affecting all tiers of search infrastructure by enhancing backend efficiency and user interface responsiveness.\nMentored junior engineers on best practices for high-code quality and automated testing frameworks, which contributed to a 50% decrease in post-production bugs observed over two release cycles.\nEstablished CI/CD pipelines using **GitHub Actions**, which automated deployments and reduced feedback loops, contributing to a 70% acceleration in feature rollout times.\nWorked on developing a resilient messaging platform with **RabbitMQ** to orchestrate search indexing and querying while maintaining low latency, resulting in a more reliable query processing system.\nConceived strategies for database sharding to improve data access speeds, enhancing query response for datasets exceeding 30 billion records.\nOrchestrated monitoring and observability practices using **Grafana**, providing real-time system insights, thus reducing incident resolution time from hours to minutes.\nParticipated in an on-call rotation, maintaining operations of the **Metis** distributed system, which empowered timely responses to system alerts and performance degradation.\nExecuted rigorous security measures across the architecture, reducing vulnerability exposure through constant assessments and implementation of OAuth2 across authentication layers.\nInnovated backup and disaster recovery strategies that lowered potential downtime, ensuring business continuity and user satisfaction during failures.\nEngaged in architectural reviews that fostered an enhanced discussion on integrations with **AI models** for improved search relevancy and accuracy.\nImplemented structured logging strategies to improve traceability, resulting in an overall 25% increase in operational efficiency and faster debugging processes."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Engineered solutions for healthcare applications by designing scalable backend services that processed over 5 million patient records, improving data retrieval speed and reliability for healthcare professionals.\nCollaborated with frontend teams to enhance search functionalities of healthcare systems, implementing features that allowed complex queries to execute in less than 200ms, significantly improving user interaction.\nUtilized **AWS** services like **S3**, **EC2**, and **RDS** to create an infrastructure that supported rapid data access with minimal latency for critical healthcare applications.\nConducted code reviews and contributed to the implementation of unit tests using **JUnit**, increasing code coverage by 20% and establishing a culture of quality assurance within the engineering team.\nParticipated in agile ceremonies, contributing to sprint planning and retrospectives, driving product delivery timelines down by 15% while maintaining high service quality standards.\nEngaged in cross-team initiatives to optimize API integration, which streamlined communication between various microservices and enhanced performance metrics of a healthcare information system.\nDeveloped effective monitoring solutions using **ELK Stack**, improving visibility for system health and significantly reducing the time required to diagnose performance issues.\nLed discussions around leveraging additional features in **NoSQL** databases, resulting in improved scalability for dynamic data modeling within healthcare platforms.\nOptimized existing services by refactoring code and implementing best practices for error handling, leading to a 30% reduction in production incidents."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Developed robust backend systems for health data management projects by defining API contracts and implementing them using **Node.js**, effectively handling requests with an average response time of under 300ms.\nCollaborated with QA teams to establish automated testing frameworks that ensured system reliability and reduced regression testing time by over 40% during the release cycles.\nAssisted in building **serverless** functions on **AWS Lambda**, which allowed for dynamic scaling of application services and enhanced responsiveness for varying user loads in healthcare applications.\nParticipated in requirements gathering sessions to align technical capabilities with business needs for healthcare clients, which helped in designing features that directly supported end-user functionalities.\nProduced and maintained detailed technical documentation of the system architecture, performance metrics, and future enhancement plans, supporting knowledge transfer within the team and aiding onboarding efforts of new engineers."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Java, JavaScript, Python\n\n**Backend Frameworks**: Node.js, Spring Boot\n\n**API Technologies**: REST, GraphQL, gRPC\n\n**DevOps and CI/CD**: Docker, Kubernetes, GitHub Actions, Jenkins\n\n**Cloud & Infrastructure**: AWS (EC2, S3, RDS), **Redis**, **Kafka**, **RabbitMQ**\n\n**Databases**: MySQL, NoSQL (MongoDB)\n\n**Monitoring & Observability**: Prometheus, Grafana, ELK Stack\n\n**Other**: Agile Methodologies, Automated Testing (JUnit, Jest), Security Best Practices (OAuth2)",
+  "apply_company": "Algolia",
+  "method": "Tymon"
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Product Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Product Engineer with over 9 years of experience in **Application Security**, **Security Automation**, and **DevSecOps**. Proficient in implementing robust security measures within the software development lifecycle, leveraging expertise in **CI/CD**, **SAST**, **DAST**, and **IaC** to enhance application resilience. Skilled in cloud services such as **AWS**, **GCP**, and **Azure**, ensuring seamless integration and deployment of applications. Adept in programming with **Python** and **C#**, along with a strong foundation in microservices architecture and distributed systems. Proven track record in delivering high-quality solutions, optimizing performance, and driving innovation within collaborative environments.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Product Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Implemented **Application Security** practices to ensure robust protection for the customer management platform, aligning with compliance standards.\nIntegrated **Security Automation** measures to streamline security processes, enhancing system integrity.\nAdopted **DevSecOps** principles throughout the development lifecycle, promoting collaboration and security-focused automation.\nDelivered **CI/CD** pipelines on **Azure** DevOps, achieving a **40%** reduction in deployment time and ensuring continuous integration of security checks.\nUtilized **IaC** (Infrastructure as Code) strategies to maintain consistent and secure infrastructure under version control.\nConducted **SAST** (Static Application Security Testing) and **DAST** (Dynamic Application Security Testing) to proactively identify vulnerabilities in the application.\nDeveloped a comprehensive **Vulnerability Management** program to address and mitigate security risks, improving overall platform stability.\nEnhanced user authentication processes with **JWT-based** security measures, ensuring authorized access to sensitive features.\nDeveloped back-end services using **C#** within a microservices architecture, facilitating scalability and maintainability.\nCollaborated with cross-functional teams to implement innovative features and improve the user experience, ensuring all enhancements meet user needs.\nOptimized database interactions with **MSSQL**, achieving a **20%** reduction in query execution times, leading to faster data retrieval.\nUtilized **Redis** caching effectively, resulting in a **35%** improvement in response times, thus elevating user satisfaction.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Implemented **DevSecOps** practices to enhance application security throughout the development lifecycle, achieving a 30% reduction in vulnerabilities.\nAutomated **security testing** using tools for SAST and DAST, improving code quality by efficiently identifying weaknesses before deployment.\nDesigned and established **CI/CD** pipelines utilizing **GitHub Actions**, which accelerated deployment frequency by 25% and minimized production errors by 30%.\nDeveloped secure microservices using **C#** within a **.NET Core** framework, bolstering system architecture resilience in response to user demands.\nIntegrated AWS services for cloud deployment, leading to a more scalable and reliable application environment that supports strategic growth.\nImplemented **Infrastructure as Code (IaC)** practices for server configuration within **AWS**, streamlining resource management and scaling capabilities.\nFacilitated **collaboration** across cross-functional teams to secure early feedback, enhancing project outcomes and ensuring alignment with security measures.\nConducted risk assessments and **vulnerability management**, minimizing potential threats in application deployment cycles.\nMentored junior developers on **Python** scripts for testing automation and best coding practices, fostering skill growth and stronger team competencies.\nUtilized **PostgreSQL** and **Redis** for optimized data access and performance, achieving a 25% increase in user engagement through improved responsiveness.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Implemented **Application Security** measures in the development of an internal CRM system using **.NET Framework** and **Angular**, enhancing product security and improving sales team productivity by **20%**.\nUtilized **Security Automation** and **DevSecOps** practices while integrating **RabbitMQ** for managing asynchronous messaging queues, resulting in a **30%** reduction in system load during peak usage.\nDeveloped a set of reusable components with **C#** and **Angular** to streamline future project developments, contributing to a **25%** improvement in development speed.\nImproved query efficiency by optimizing customer information management with **SQL Server**, reducing query response times by **15%**.\nAssisted in migrating legacy code from **ASP.NET WebForms** to **.NET Core**, leading to enhanced system performance and maintainability.\nCollaborated with the DevOps team to establish **CI/CD** pipelines in **Azure**, accelerating deployment processes by **40%**.\nProvided integration support for third-party APIs, facilitating seamless data exchange and improving overall system interoperability.\nParticipated in daily standups and code reviews to uphold project goals and coding standards, enhancing team collaboration and innovation.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tJava, Go, Python, C#, TypeScript\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, .NET\n\n**Frontend Frameworks**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\t\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tAWS, Azure, CI/CD, DevSecOps, SecurityAutomation, SAST, DAST, IaC, SecretScanning, Automation, VulnerabilityManagement\n\n**Cloud & Infrastructure**\n\tGCP\n\n**Other**\n\tUX/UI Design, Git, GitHub, Microservices, Messaging & Caching: Apache Kafka, RabbitMQ, Redis, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Collaboration, Innovation",
+  "apply_company": "Okta"
+}

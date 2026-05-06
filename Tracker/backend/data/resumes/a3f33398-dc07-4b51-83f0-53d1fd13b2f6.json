@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Training Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6296183bb/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in the design and implementation of high-performing training infrastructure and large-scale distributed systems. Possesses core expertise in Python, machine learning frameworks, and efficient software design that optimizes model training pipelines. Proven track record of architectural ownership and system-level thinking in developing production-scale systems that effectively bridge the gap between research and deployment in AI applications.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2009",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Training Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the design and implementation of an event-driven architecture for a high-performance training infrastructure, optimizing model training cycles and reducing training time by over 30% under high load scenarios.\nSpearheaded architectural tradeoff discussions that defined standards for infrastructure performance, resolving latency issues while maintaining throughput for large datasets in an AI-focused environment.\nManaged a team of engineers to create RESTful APIs for data ingestion that ensured secure, idempotent access using OAuth2, achieving a 40% increase in data throughput during concurrent training phases.\nArchitected and implemented a caching layer using Redis that decreased data retrieval times by 50%, enhancing overall pipeline efficiency in accessing training datasets.\nImplemented CI/CD pipelines using GitHub Actions to automate deployments, resulting in a 70% reduction in release cycle time and ensuring consistent delivery of model updates to production.\nDesigned and integrated a monitoring and observability solution with Prometheus to track training performance metrics, leading to a 25% improvement in real-time resource allocation decisions based on load conditions.\nCreated robust documentation and conducted workshops that empowered junior engineers to adopt CI/CD practices, thus enhancing team competency and adoption of DevOps culture.\nEngaged in mentorship and technical leadership, guiding a cross-functional team through complex project iterations, ensuring alignment on system architecture and performance objectives.\nDeveloped horizontal scaling strategies for Kubernetes-based infrastructures, enabling the seamless deployment of large model training across clusters, accommodating fluctuations in demand.\nConducted performance tuning and optimization of ML frameworks such as Pytorch and JAX, leading to enhancements in model accuracy and training efficiency without increasing costs.\nPioneered strategies for handling concurrency in distributed systems, achieving data consistency through eventual consistency patterns, which significantly minimized race conditions during training tasks.\nCollaborated closely with research teams to translate experimental findings into scalable production code, promoting synergy between theoretical and applied machine learning practices.\nInfluenced architectural decisions regarding the adoption of cloud services (AWS EC2, S3) that catered to storage and compute needs dynamically, fostering a scalable environment for model training.\nExecuted distributed training across multiple nodes using Ray, reducing training latency and enhancing model deployment capabilities.\nDeveloped extensive testing strategies employing unit and integration testing for ML systems, achieving a framework that ensured 95%+ code coverage and improved robustness prior to deployment.\nLeveraged best practices from top-tier research publications to optimize the training infrastructure and maintain a competitive edge in AI model performance and efficiency."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Contributed to the development of scalable software for training pipelines, focusing on codebase performance and optimizing execution for high-volume machine learning tasks in the healthcare sector.\nEngineered distributed training setups with Kubernetes, managing resource allocation and workload distribution to improve computational efficiency during model training sessions.\nUtilized advanced Python programming techniques to implement performance enhancements in training algorithms, leading to decreased training times by 20% without sacrificing model accuracy.\nCollaborated with cross-disciplinary teams to integrate AI solutions into production environments, ensuring the seamless deployment of machine learning models that improved healthcare outcomes.\nConducted thorough code reviews and provided constructive feedback to junior developers, fostering a culture of continuous improvement and technical excellence within the team.\nEnhanced model evaluation tools to facilitate better assessment and data visualization of training results, leading to quicker iterations and increased stakeholder confidence in model predictions.\nParticipated in architectural discussions to address scalability challenges, implementing solutions that reduced the time to action insights from training models significantly.\nImplemented monitoring solutions to ensure effective tracking of training performance metrics using Grafana, leading to proactive adjustments and management of infrastructure resources.\nDeveloped tooling to automate repetitive tasks in the training pipeline, resulting in a 15% increase in overall development team efficiency and agility in delivering project milestones.\nInitiated knowledge-sharing sessions to align team objectives and best practices related to distributed systems and machine learning frameworks, enhancing team collaboration."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Assisted in the optimization of existing training models and infrastructure, contributing to enhancements that improved processing speed and reduced operational costs in a fast-paced development environment.\nImplemented testing frameworks to validate functionality of training algorithms, ensuring robust system performance in delivering healthcare AI solutions.\nCollaborated with senior developers on special projects to enhance data handling processes, contributing to a significant reduction in downtime during training processes.\nEngaged in troubleshooting and resolving performance bottlenecks in existing systems, playing a key role in maintaining system stability and efficiency during peak operational periods.\nParticipated in requirement analysis and design discussions, providing insights that helped shape the direction of upcoming development initiatives focused on AI applications."
+    }
+  ],
+  "skills": "Programming Languages: Python\nMachine Learning Frameworks: JAX, Pytorch\nDistributed Training Frameworks: Kubernetes, Ray, Slurm\nData Technologies: Redis\nCloud Services: AWS EC2, S3\nCI/CD Tools: GitHub Actions\nMonitoring Tools: Prometheus, Grafana\nContainerization: Docker, Kubernetes\nInfrastructure Management: Infrastructure as Code\nArchitectural Patterns: Event-Driven Architecture, Microservices\nTesting Strategies: Unit Testing, Integration Testing",
+  "apply_company": "Cohere",
+  "method": "Tymon"
+}

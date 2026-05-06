@@ -1,0 +1,56 @@
+{
+  "name": "David Simon",
+  "role_name": "Senior Software Engineer",
+  "email": "davidsimon021@outlook.com",
+  "phone": "+48732779295",
+  "address": "Rzeszow , Poland 35-021",
+  "linkedin": "https://www.linkedin.com/in/d-simon-90848489",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in large-scale distributed systems and data engineering. Demonstrated expertise in designing and owning complex architectures capable of handling billions of daily events. Proven track record of delivering high-throughput analytics platforms with a focus on performance optimization and metric correctness across diverse industries, particularly in AI and data analytics.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Computer Science",
+      "from_year": "2010",
+      "to_year": "2015",
+      "location": "United Kingdom",
+      "university": "London Metropolitan University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Flexiana",
+      "from_date": "Aug 2025",
+      "to_date": "Present",
+      "location": "Poland (Remote)",
+      "responsibilities": "Led architectural design and product roadmap definition for a high-throughput web analytics platform, enabling the processing of over 1 billion events daily while ensuring data consistency across an event-driven architecture.\nImplemented a polyglot SDK strategy by developing multiple tracking SDKs in languages such as JavaScript and Python, significantly improving usability for diverse web stacks and increasing customer engagement by 30%.\nDesigned and developed an ingestion and processing pipeline using **AWS** services (EC2, Lambda) integrated with **ClickHouse** for real-time analytics, achieving sub-second query response times and reducing load on primary database systems by 40%.\nOptimized data modeling strategies for analytics queries based on snowflake pattern, resulting in a 50% decrease in query latency for customer dashboards and improving overall performance.\nEnhanced observability of the analytics platform by implementing comprehensive logging and monitoring tools, including **Terraform** for infrastructure as code and **Grafana** for real-time performance insights, enabling proactive issue resolution.\nLed cross-functional teams to deploy self-recovering workflows and scheduling systems in a serverless environment, increasing platform reliability and reducing downtime incidents by 80%.\nConducted architectural trade-off discussions focusing on security while implementing OAuth2 authentication and automated API gateways that ensured user data protection and minimized security risks.\nMentored junior engineers in best practices for building scalable distributed systems, improving team performance and knowledge transfer across a 10-member engineering team.\nDrove the adoption of event streaming solutions with **Kafka**, designing transactional patterns that promoted idempotency and eventual consistency in analytics data processing, which bolstered system reliability.\nCollaborated with product teams to integrate UX improvements based on AI-driven user behaviors, ensuring that the analytics solution met market demands and enhanced user experience.\nFacilitated the migration of legacy data infrastructures to modern **PostgreSQL** setups with **Kubernetes** orchestration, reducing infrastructure costs and improving resource allocation by 25%.\nDeveloped and executed comprehensive testing strategies to validate SDKs and backend services across multiple environments, ensuring robust performance aligned with business objectives.  \nContributed to the development of semantic clustering and sessionization algorithms to analyze user behavior patterns, significantly enhancing insights into customer interactions with AI-driven platforms.\n"
+    },
+    {
+      "role": "Full Stack AI/ML Developer & Technical Lead",
+      "company": "Rise-X",
+      "from_date": "Oct 2022",
+      "to_date": "Jul 2025",
+      "location": "Poland (Remote)",
+      "responsibilities": "Engineered data ingestion and processing frameworks for a large-scale healthcare analytics application, optimizing performance to handle thousands of concurrent users and improving data accessibility for analysts.\nSpearheaded the integration of **AWS RDS** and **S3** for data storage solutions, achieving a rapid response time of sub-200ms for internal reports while maintaining compliance with healthcare regulations and data protection standards.\nDeveloped APIs to facilitate seamless data access for clients, ensuring they received timely and accurate insights into patient care metrics with secured and versioned endpoints.\nParticipated in cross-team initiatives to enhance platform security by implementing role-based access control mechanisms using industry-standard frameworks, effectively reducing unauthorized access risks.\nCollaborated with data scientists to refine data models and analytics algorithms, producing actionable insights that reduced patient readmission rates by 15% across the healthcare network.\nLed the transition from monolithic application architecture to microservices, improving the deployment cycle and scalability of the healthcare application, which supported 5000 daily active users.\nMentored junior engineers on best practices in data pipeline development and microservices architecture, fostering a culture of continuous improvement within the development team.\nImplemented CI/CD processes using **Jenkins** that improved deployment efficiency by automating testing and deployment cycles, resulting in a 40% decrease in production issues.\nUtilized **Redis** for caching commonly accessed data, which enhanced the speed of data retrieval for frequently requested reports resulting in better user satisfaction metrics.\n"
+    },
+    {
+      "role": "Full Stack AI/ML Developer",
+      "company": "Netguru",
+      "from_date": "Oct 2018",
+      "to_date": "Sep 2022",
+      "location": "Poland",
+      "responsibilities": "Developed backend systems for a healthcare SaaS platform, focusing on high availability and system reliability under the constraints of strict regulatory requirements.\nParticipated in the design of database schemas with **PostgreSQL**, ensuring data integrity and optimized query performance for critical healthcare reporting functionalities.\nImplemented monitoring and alerting solutions that tracked system performance and reliability, proactively identifying potential failures before they affected users.\nCollaborated with frontend teams to deliver comprehensive API documentation, ensuring effective integration between frontend applications and backend services while facilitating faster development cycles.\nUtilized **Docker** for containerization of applications to streamline deployment processes, improving consistency across various environments and promoting scalability.\nAssisted in the migration and optimization of legacy systems, which led to a 30% reduction in operational costs while simultaneously enhancing system performance.\nEngaged in code reviews and pair programming activities to enhance code quality and share knowledge among engineering teams, fostering a collaborative working environment.\nApplied agile methodologies to manage project timelines and deliverables, enhancing the overall efficiency of the software development lifecycle for the healthcare apps.\n"
+    },
+    {
+      "role": "Full Stack Developer",
+      "company": "NRI (Nomura Research Institute)",
+      "from_date": "Apr 2015",
+      "to_date": "Aug 2018",
+      "location": "Japan",
+      "responsibilities": ""
+    }
+  ],
+  "skills": "**Programming Languages**: JavaScript, Python, Go\n\n**Data Engineering**: Event Streaming, ETL, Data Modeling, Batch Processing, Schema Design\n\n**Cloud & Infrastructure**: AWS (EC2, RDS, Lambda, S3), Terraform, Kubernetes\n\n**Databases**: ClickHouse, PostgreSQL\n\n**DevOps**: Docker, CI/CD (Jenkins), Monitoring (Grafana)\n\n**API Technologies**: API Gateway, OAuth2, RESTful Services\n\n**Other**: Redis, Serverless Architectures, Semantic Clustering, Sessionization, Configuration Management\n",
+  "apply_company": "Siteline",
+  "method": "Tymon"
+}

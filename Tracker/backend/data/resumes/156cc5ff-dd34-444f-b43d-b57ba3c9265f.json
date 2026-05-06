@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Backend Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Experienced Senior Backend Engineer with 9+ years of expertise in delivering high-quality solutions using **Node.js**, **TypeScript**, and **SQL**. Proficient in designing and implementing robust **API** systems and leveraging **OOP** principles for scalable software development. Demonstrated experience in the **Fintech** sector, focusing on **Compliance** and **Ledger** solutions. Adept at utilizing cutting-edge technologies including **Docker**, **AWS**, and deploying **Smart Contracts** with frameworks like **Truffle** and **Hardhat**. Proven ability to collaborate effectively across teams while owning complex problems and delivering optimal results.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Engineered a scalable customer management platform using **Node.js**, enhancing user satisfaction by 25%.\nArchitected and implemented a microservices framework with **TypeScript** to ensure system modularity and maintainability.\nDeveloped RESTful **APIs** that interfaced with a **SQL** database, enabling efficient data access for multiple applications.\nEnsured high performance and reliability of services through **OOP** principles and patterns, resolving complex challenges in system design.\nImplemented robust security measures with JWT-based authentication, safeguarding user data and ensuring compliance with industry standards.\nExecuted ensure seamless data flow through asynchronous communication with tools like **RabbitMQ**, enhancing processing speed and reliability.\nOptimized database designs and queries in **SQL**, achieving a 20% reduction in average query execution time.\nCollaborated with cross-functional teams to deliver user-focused features, improving overall user experience in line with fintech compliance requirements.\nIntroduced advanced data visualization capabilities using **D3.js** and **Three.js**, facilitating insightful reporting functionalities.\nDeployed solutions using containerization via **Docker**, promoting consistency across development, testing, and production environments.\nUtilized **AWS** to maximize cloud service benefits, such as auto-scaling, data storage, and efficient resource management.\nImplemented comprehensive quality assurance practices ensuring high standards in code and system reliability.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed RESTful APIs with **Node.js** and **TypeScript**, ensuring seamless data access and compliance with financial regulations.\nImplemented **SQL** database solutions, optimizing queries and enhancing performance for real-time data access in a fintech environment.\nDeveloped and maintained a microservices architecture, focusing on **OOP** principles and best practices to ensure scalability and maintainability.\nCollaborated with cross-functional teams to define API requirements and timelines, facilitating **team collaboration** for timely project delivery.\nCreated automated testing frameworks to enhance **quality assurance** protocols, resulting in a significant reduction in production issues.\nLed initiatives to implement CI/CD pipelines using **Docker**, reducing deployment times by **30%** and ensuring smoother integrations.\nIntegrated **AWS** services for enhanced infrastructure efficiency and cost management, achieving a **25%** decrease in operational costs.\nUtilized **Truffle** for smart contract development and testing, advancing the adoption of blockchain technologies within the organization.\nFine-tuned system performance by incorporating caching mechanisms and optimizing database interactions, resulting in a **25%** increase in application responsiveness.\nConducted mentorship sessions and code reviews, fostering a culture of continuous improvement and increasing team productivity by **15%**.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed and maintained internal APIs using **Node.js** and **TypeScript**, enhancing integration capabilities for the platform.\nImplemented SQL solutions to manage and retrieve customer data, significantly boosting query performance and data handling efficiency.\nUtilized **OOP** principles to create robust, reusable code, improving software scalability and maintainability.\nContributed to fintech-related projects, ensuring compliance with industry standards and regulations.\nCollaborated in the design and development of smart contracts using **Solidity**, facilitating secure transactions and ledger entries.\nWorked closely with cross-functional teams to ensure seamless communication and adherence to project timelines.\nEngaged in asynchronous communication practices to efficiently address project issues and foster collaboration.\nProduced detailed technical documentation and user guides, promoting better understanding and support across teams.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Backend Frameworks:**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks:**\n\tHTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies:**\n\tRESTful API, GraphQL\n\n**Database Systems:**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, SQL\n\n**Messaging & Caching:**\n\tApache Kafka, RabbitMQ, Redis\n\n**Cloud & Infrastructure:**\n\tAWS, Azure\n\n**DevOps:**\n\tCI/CD pipelines, Docker\n\n**Other:**\n\tUX/UI Design, Git, GitHub, Python, Redux, Solidity, Ether.js, Web3.js, Ethereum, Fintech, Compliance, Ledger, Smart Contracts, Async Communication, Problem Ownership, Team Collaboration, User Focus, Quality Assurance",
+  "apply_company": "Deel"
+}

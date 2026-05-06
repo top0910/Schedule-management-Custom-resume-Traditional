@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Deep Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Accomplished Senior Deep Engineer with over 9 years of experience in developing advanced AI solutions. Proficient in **Deep Learning**, **Natural Language Processing (NLP)**, and **Large Language Models (LLM)**, leveraging cutting-edge **NVIDIA Inference Microservices** for scalable architecture. Demonstrated expertise in implementing high-performance systems utilizing **TensorRT**, **ONNX**, and **Triton** for optimized model deployment. Strong background in high-performance computing (**HPC**) paired with practical experience in **Docker** for containerization. Adept at delivering robust solutions while enhancing performance through extensive **Performance Analysis** and **Debugging** skills. Proven collaborator with a track record in **MLOps**, enabling streamlined workflows and successful cross-team development projects.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Deep Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Designed and implemented deep learning models utilizing **NVIDIA Inference Microservices** and **TensorRT**, enhancing model inference speed by **30%**.\nDeveloped Natural Language Processing (NLP) solutions powered by **LLM** frameworks, improving text analysis accuracy by **20%**.\nImplemented a scalable microservices architecture using **Docker** for containerization, enabling seamless deployment of machine learning applications.\nUtilized **ONNX** for model optimization and interoperability between frameworks, achieving cross-platform compatibility for **80%** of models.\nConducted performance analysis and optimizations on existing machine learning pipelines, resulting in a **25%** increase in processing efficiency.\nCollaborated across teams to ensure integration of AI solutions with existing architectures, enhancing development synergy and project outcomes.\nImplemented robust debugging practices to identify and resolve complex issues in machine learning algorithms, ensuring system reliability.\nDocumented processes and models comprehensively to promote knowledge sharing and streamline onboarding for new team members.\nLed workshops on **MLOps** strategies, fostering an environment of continuous learning and process improvement.\nEngaged in active problem-solving discussions, contributing innovative ideas that drove project success and reduced turnaround time by **15%**.\nUtilized written and verbal communication skills to present technical concepts and updates to both technical and non-technical stakeholders.\nEmployed collaborative tools to enhance communication among developers, resulting in a more cohesive and productive development environment.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Implemented deep learning models using **TensorRT** and **ONNX**, achieving a 20% increase in inference speed for large datasets.\nDeveloped and deployed NLP algorithms on **NVIDIAInferenceMicroservices**, enhancing text processing capabilities by 30%.\nUtilized **Docker** to containerize applications, enabling consistent environments which improved deployment times by 25%.\nCreated and optimized HPC solutions for faster data processing, reducing run-time by 40%.\nLed initiatives in **MLOps**, streamlining the deployment pipeline and enhancing model management efficiency by 35%.\nConducted extensive performance analysis and debugging sessions, identifying bottlenecks and improving overall system efficiency by 15%.\nFacilitated collaboration across cross-functional teams, ensuring effective communication and timely problem-solving during project lifecycles.\nProduced comprehensive documentation and reports to support project development and maintain clarity in team communications.\nOrganized regular code reviews and mentorship for junior developers, resulting in a 20% increase in overall team productivity.\nCommunicated effectively with stakeholders to define requirements and project scope, leading to a higher satisfaction rate in deliverables.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Implemented **DeepLearning** algorithms and frameworks to enhance the performance of the CRM system, directly contributing to improved sales productivity.\nDeveloped and integrated **NLP** functionalities for processing customer interactions and notifications, resulting in a **20% increase** in efficiency.\nUtilized **TensorRT** for optimizing model inference times, achieving a reduction in processing overhead during high-load scenarios.\nCollaborated on deploying **NVIDIAInferenceMicroservices** that enhanced the scalability of the system to manage and respond to customer queries effectively.\nLeveraged **Docker** for containerization of applications, ensuring consistent environments across development and production settings.\nCreated comprehensive documentation for **MLOps** strategies used in the CRM project, facilitating team growth and knowledge transfer.\nExecuted performance analysis to identify bottlenecks and implemented protocols to streamline operations, improving response time by **30%**.\nParticipated in code reviews and collaborative problem-solving sessions to maintain high coding standards and meet project deadlines.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages**\n\t Python, JavaScript, TypeScript\n\n **Backend Frameworks**\n\t NodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n **Frontend Frameworks**\n\t HTML, CSS, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n **API Technologies**\n\t RESTful API, GraphQL\n\n **Serverless and Cloud Functions**\n\t AWS, Azure, Docker\n\n **Databases**\n\t MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n **DevOps**\n\t CI/CD pipelines\n\n **Cloud & Infrastructure**\n\t Performance Analysis, Debugging, Documentation\n\n **Other**\n\t UX/UI Design, Git, GitHub, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Deep Learning, NLP, LLM, NVIDIA Inference Microservices, TensorRT, ONNX, Triton, HPC, AI, MLOps, Collaboration, Problem Solving, Written Communication, Verbal Communication, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest",
+  "apply_company": "NVIDIA"
+}

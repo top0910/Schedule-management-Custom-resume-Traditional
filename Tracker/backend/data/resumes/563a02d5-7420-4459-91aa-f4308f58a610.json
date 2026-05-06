@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Video Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in video processing and AI-native architectures. Proven expertise in designing and implementing high-throughput, cost-efficient systems that leverage distributed systems and multimedia workflows. Demonstrated ownership of video engineering pipelines to optimize AI model performance in mission-critical applications, working closely with cross-functional teams in the video technology domain.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Video Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Owned the architecture and implementation of end-to-end video pipelines, optimizing ingestion, decoding, chunking, storage, and playback tailored for AI workflows and media applications. \n Drove architectural tradeoffs focusing on hardware vs. software decode strategies, resulting in a 20% reduction in processing costs while maintaining high-quality output. \n Designed intelligent segmentation algorithms that increased model accuracy by 15% by enhancing scene boundary detection and shot change analysis. \n Implemented low-latency streaming ingestion pipelines (HLS, DASH, LL-HLS) achieving <50ms latency in real-time video processing. \n Established a tiered storage architecture for video data that supports efficient cold/hot access, balancing feedback-loop costs at terabyte scale. \n Ensured accurate temporal navigation in playback systems, enabling users seamless access to AI-generated insights related to timing codes. \n Led internal efforts to enhance FFmpeg usage, developing custom processing pipelines that improved throughput by 30%. \n Engineered cost optimization strategies quantifying video processing costs, resulting in model training efficiencies across different AI workloads. \n Mentored and established best practices for video engineering across multidisciplinary teams, increasing overall productivity by 25%. \n Collaborated with ML teams to fine-tune preprocessing of video for model training, ensuring optimal resolution and frame rate to improve inferencing speed. \n Defined new coding standards and authored reference implementations for video engineering, enhancing onboarding for new engineers by 40%. \n Maintained a robust incident response plan, improving observability in media pipelines, which reduced downtime by 15 hours annually. \n Championed efficient GPU-based acceleration strategies leveraging NVDEC integration, thus increasing overall system performance metrics significantly. \n Conducted rigorous performance tuning analyses using AV1 for future-proofing codec support within the video processing pipeline. \n Developed and maintained comprehensive documentation for video processing systems that facilitated better collaborative efforts across platforms."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Designed and implemented efficient media processing systems focused on real-time video ingestion and analysis for healthcare-related projects. \n Contributed to architecture discussions to enhance system reliability and scalability for video recognition tasks, supporting a 30% improvement in response times in high-concurrency scenarios. \n Developed video storage solutions using object stores and optimized access patterns that supported efficient retrieval and quick access to large data sets. \n Worked alongside data scientists to create intelligent processing algorithms which enabled enhanced video analytics for patient monitoring applications. \n Migrated legacy media ingestion systems to serverless architectures optimizing operational costs by 25% while improving system performance. \n Engaged in cross-departmental collaboration to align on data processing protocols that significantly reduced errors by 20% in media datasets. \n Enhanced processing pipelines leveraging cloud services to tackle both batch and stream processing of medical video footage reliably. \n Established new metrics for evaluating media quality ensuring compliance with healthcare standards leading to improved stakeholder satisfaction. \n Conducted thorough testing strategies to validate system performance under heavy loads, achieving targeted SLAs consistently."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Participated in the development of basic media processing systems for healthcare applications, focusing on streamlining video ingest and storage methodologies. \n Assisted in implementing simple playback mechanisms ensuring accuracy for time-sensitive applications used in clinical environments. \n Supported the integration of basic frame-level access patterns in video processing tools improving efficiency in content retrieval tasks. \n Collaborated with software teams to adopt basic networking protocols for video streaming, ensuring seamless media transmission within test environments. \n Engaged in unit testing strategies to ensure reliability of code and adherence to coding standards in video application development."
+    }
+  ],
+  "skills": "Programming Languages: C/C++, Rust, Go, Python \n Backend Frameworks: FFmpeg, libav, GStreamer \n Video Processing: H.264, H.265, AV1, video chunking, scene detection, shot boundary analysis \n Streaming Protocols: HLS, DASH, LL-HLS, WebRTC, video ingestion techniques \n Storage Solutions: Object stores, frame-indexed access, tiered storage strategies \n DevOps: Docker, CI/CD, Kubernetes, infrastructure automation \n Other: AI integration, codec optimization, performance tuning, observability tools, media quality metrics (VMAF, SSIM, PSNR)",
+  "apply_company": "TwelveLabs",
+  "method": "Tymon"
+}

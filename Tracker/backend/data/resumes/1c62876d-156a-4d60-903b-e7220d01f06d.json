@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Test Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Skilled Senior Test Engineer with over 9 years of comprehensive experience in building and implementing robust CI/CD pipelines and leveraging **GitHub Actions** for seamless automation. Proficient in **Python** and **PostgreSQL**, with a strong focus on testing infrastructure, benchmarking, and stress testing to ensure high-quality software delivery. Proven expertise in both frontend and backend technologies including **ReactJS**, **NextJS**, and **.NET**, combined with a solid understanding of **Kubernetes** and **Docker** for container orchestration. Adept at optimizing performance and streamlining development processes while collaborating effectively across teams to lead projects to successful completion.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Test Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Implemented CI/CD pipelines using **GitHub Actions** on **Azure DevOps**, reducing deployment time by **40%**.\nDeveloped comprehensive testing infrastructure for automated testing workflows, improving test coverage and reliability across deployments.\nConducted stress testing and benchmarking to ensure system performance meets high standards, enhancing system resilience and throughput.\nSpearheaded automation efforts, integrating continuous testing tools to optimize the deployment process and reduce manual intervention.\nCollaborated with development teams to establish best practices in testing methodologies, facilitating efficient project workflows.\nUtilized **Docker** for containerization of testing environments, enabling consistent and replicable testing setups.\nConfigured and managed **Kubernetes** clusters for scalable test environments, allowing for real-time resource allocation during testing.\nDeveloped Python scripts for automation of repetitive testing tasks, significantly improving team productivity.\nLed performance benchmarking initiatives, analyzing application behavior under load and identifying critical bottlenecks.\nParticipated in code review sessions to ensure the quality and maintainability of test scripts and automation frameworks.\nTrained junior engineers on unit testing techniques and the importance of testing infrastructure, fostering a culture of quality within the team.\nEnhanced reporting capabilities by integrating testing results into dashboard visualizations, streamlining communication of test outcomes.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "- Implemented CI/CD pipelines utilizing **GitHub Actions**, leading to a **30% reduction** in production deployment errors.\n- Developed and maintained testing infrastructure for system reliability, resulting in improved overall software quality.\n- Utilized **PostgreSQL** for efficient data management, optimizing database queries which boosted data access speeds by **25%**.\n- Engaged in benchmarking and stress testing activities that enhanced system performance and resilience under load.\n- Automated testing processes, significantly improving deployment cycles and contributing to faster release timelines.\n- Collaborated with cross-functional teams to define system requirements and ensure alignment with project goals, guaranteeing timely delivery of features.\n- Provided mentorship to junior developers, conducting code reviews and fostering a culture of improvement within the team.\n- Designed and implemented custom testing tools using **Python** to streamline testing workflows and increase efficiency.\n- Played a key role in the architectural decisions regarding microservices and deployment strategies, enhancing the scalability of projects.\n- Engaged with stakeholders to provide insights and updates on project statuses, ensuring transparency and fostering collaboration.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Implemented CI/CD processes using **GitHub Actions** to automate testing and deployment, resulting in a **30%** reduction in deployment time.\nCollaborated on developing **Automation** strategies to enhance testing efficiency, contributing to a **40%** reduction in bug turnaround time.\nDesigned and executed **Stress Testing** protocols for software applications, ensuring robustness under load.\nCarried out **Benchmarking** to assess system performance, leading to optimizations in key application features.\nParticipated in the migration of systems to cloud-native architectures, leveraging tools like **Docker** and **Kubernetes** for container orchestration.\nDeveloped and maintained automated **Testing Infrastructure** to ensure comprehensive coverage and reliability of applications.\nContributed to utilizing **PostgreSQL** for managing critical data efficiently, focusing on improving query performance by **25%**.\nEngaged in regular code reviews and delivered constructive feedback to align with best practices and project objectives.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages**\n\tPython, JavaScript, TypeScript, C#, Solidity\n\n **Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, .NET\n\n **Frontend Frameworks**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n **API Technologies**\n\tRESTful API, GraphQL\n\n **Serverless and Cloud Functions**\n\tAWS, Azure\n\n **Databases**\n\tPostgreSQL, MSSQL Server, MySQL, MongoDB, DynamoDB, CosmosDB\n\n **DevOps**\n\tCI/CD, GitHub Actions, Docker, Kubernetes\n\n **Cloud & Infrastructure**\n\tCI/CD pipelines\n\n **Other**\n\tUX/UI Design, Git, GitHub, Microservices, Apache Kafka, RabbitMQ, Redis, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Benchmarking, Stress Testing, Testing Infrastructure, Automation",
+  "apply_company": "Tiger Data"
+}

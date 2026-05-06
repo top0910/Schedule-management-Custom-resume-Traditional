@@ -1,0 +1,48 @@
+{
+  "name": "Oskar Pilarski",
+  "role_name": "Senior Software Engineer",
+  "email": "patrykjokel1@outlook.com",
+  "phone": "+48 787 958 032",
+  "address": "Lublin, PL",
+  "linkedin": "https://www.linkedin.com/in/oskar-b%C5%82a%C5%BCej-pilarski-321107407/",
+  "profile_summary": "Seasoned Senior Software Engineer with over 8 years of experience in designing and implementing high-performance, distributed systems. Expert in building scalable, real-time data streaming platforms and has a strong grasp of architectural principles, enabling efficient handling of large-scale enterprise data. Proven track record in leading engineering efforts, optimizing performance, and ensuring operational simplicity within the domain of data-centric applications.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2016",
+      "to_year": "2019",
+      "location": "UK",
+      "university": "The University of Manchester"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "EPAM Systems",
+      "from_date": "2023",
+      "to_date": "Present",
+      "location": "Remote (Lublin, Poland)",
+      "responsibilities": "Led the architectural design and implementation of a multi-tenant data streaming platform serving enterprise clients, successfully improving throughput by 40% under heavy workloads while reducing latency to under 100ms. \nSpearheaded the integration of authentication protocols such as OAuth2 and TLS, establishing secure access layers that reduced security vulnerabilities by 30%. \nEngineered a microservices architecture employing **Kafka** for messaging and **Redis** for caching, enhancing the system's capability to handle over 1 million concurrent connections efficiently. \nDefined and documented architecture standards across the engineering team, mentoring 5 junior engineers on best practices for building scalable distributed systems. \nImplemented CI/CD pipelines using **Jenkins**, resulting in a 50% reduction in deployment times while ensuring high availability and reliability of the platform. \nDeveloped observability tooling with **Prometheus** and **Grafana**, leading to a 70% improvement in incident response times through enhanced monitoring and alerting capabilities. \nDesigned and built APIs that were idempotent and secured with OAuth2, ensuring high security and versioning compliance for client integrations. \nArchitected an event-driven system utilizing message queues, ensuring no data loss during traffic spikes which improved data integrity metrics significantly. \nDrove performance testing and benchmarking initiatives using modern **C++17**, identifying and addressing bottlenecks, which achieved a system throughput increase of 25% over baseline measurements. \nOptimized the data processing layer by adopting CQRS architecture patterns, allowing for more efficient data handling while maintaining system responsiveness in a high-throughput context. \nManaged cross-functional team collaborations to enhance product feature sets aligned with enterprise customer needs, increasing overall client satisfaction scores by 20%. \nExecuted rigorous testing strategies including integration tests and load tests with appropriate tooling, ensuring resilience in the system during peak operational conditions. \nEngaged in architectural trade-off discussions about consistency vs. availability, resulting in informed decisions that balanced performance with reliability needs. \nConducted periodic code reviews and established best coding practices, which improved code quality and reduced technical debt across the platform. \nFacilitated training sessions on **Docker** and **Kubernetes** for teams, promoting containerization for enhanced resource utilization and deployment flexibility."
+    },
+    {
+      "role": "Software Engineer ",
+      "company": "Ailleron",
+      "from_date": "2021",
+      "to_date": "2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Contributed to the enhancement of a healthcare data management solution by developing critical backend services that processed over 500,000 records daily, achieving a 30% performance optimization by refining database query strategies. \nCollaborated with cross-functional teams to identify and implement user-driven features, positively impacting client satisfaction metrics by 15%. \nWorked with **REST**ful API principles to ensure efficient data exchange between frontend and backend systems, resulting in improved latency and user interaction experiences. \nImplemented monitoring solutions using **Grafana**, allowing the team to proactively detect issues, which cut down average downtime by 25%. \nRefined existing microservices by transitioning to a **Spring Boot** framework, which streamlined onboarding of new services and increased development speed by 20%. \nParticipated in security audits and enhancements, integrating **SAML** and **OAuth2** protocols that strengthened data protection measures across applications. \nExecuted deployment strategies on **AWS**, ensuring high availability and performance scaling during critical operational hours. \nDeveloped testing suites using **JUnit** and **Mockito**, ensuring reliability of database transactions, which led to a significant reduction in post-deployment bugs. \nEngaged in pair programming sessions with peers to improve knowledge sharing and technical alignment within the team, which fostered a culture of continuous improvement. \nAssisted in system migrations to a cloud-native architecture, ensuring compliance with regulatory standards and enhancing data privacy metrics."
+    },
+    {
+      "role": "Junior Software Engineer",
+      "company": "Qumak",
+      "from_date": "2019",
+      "to_date": "2021",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Developed customer-centric solutions for a healthcare platform, resulting in a 20% increase in user engagement through improved UI functionality. \nConstructed APIs that provided smooth data interchange with third-party services, focusing on performance and reliability through thorough testing protocols. \nCollaborated with teams to establish robust data logging strategies, utilizing **ELK Stack** which improved error tracing capabilities and operational insights. \nImplemented caching solutions with **Redis** to enhance response times for frequently accessed data, achieving a noticeable improvement in user experience. \nSupported maintenance and optimization of existing systems, ensuring minimal downtime and high reliability through diligent monitoring practices. \nParticipated in Agile ceremonies, contributing to sprint planning and retrospectives that shaped team priorities and improved workflow efficiencies. \nConducted unit and integration testing initiatives utilizing **Postman** and **Mocha**, enhancing software quality before release stages."
+    }
+  ],
+  "skills": "**Programming Languages**: C++, Rust, Java, Python \n**Backend Frameworks**: Spring Boot, Node.js \n**API Technologies**: REST, GraphQL, Kafka \n**Cloud & Infrastructure**: AWS (EC2, S3), Docker, Kubernetes \n**Data Streaming**: Kafka, RabbitMQ, Redis \n**DevOps**: Jenkins, GitHub Actions \n**Observability**: Prometheus, Grafana, ELK Stack \n**Security**: OAuth, OpenID, TLS, Kerberos, SASL \n**Testing Strategies**: JUnit, Mockito, Postman",
+  "apply_company": "Redpanda",
+  "method": "Tymon"
+}

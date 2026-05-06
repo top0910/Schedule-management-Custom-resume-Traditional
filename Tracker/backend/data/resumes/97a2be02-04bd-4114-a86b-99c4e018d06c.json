@@ -1,0 +1,56 @@
+{
+  "name": "Aleksander Winski",
+  "role_name": "Senior Network Engineer",
+  "email": "aleksander.w21@outlook.com",
+  "phone": "+48 730 743 032",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/aleksander-wi%C5%84ski-8887131b5/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in cloud-native platforms and distributed systems. Proven expertise in designing high-throughput architectures that support millions of daily transactions across multi-cloud environments. Experienced in leading architecture decisions, optimizing network connectivity, and improving operational robustness in identity management domains.",
+  "education": [
+    {
+      "degree": "Bachelor's degree",
+      "category": "Molecular Design and Bioinformatics",
+      "from_year": "2015",
+      "to_year": "2018",
+      "location": "",
+      "university": "University of Warsaw"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Network Engineer",
+      "company": "Cisco",
+      "from_date": "Jun 2021",
+      "to_date": "Present",
+      "location": "Krakow, Poland",
+      "responsibilities": "Designed and implemented a scalable, event-driven architecture for a multi-cloud identity management platform that processes over 100 million daily user logins, resulting in a 30% reduction in latency.\n Owned the architecture roadmap, leading a team of 5 engineers to establish architectural standards that improved consistency across microservices.\n Executed end-to-end architectural decisions impacting API gateways, authentication layers, and caching strategies, which enhanced system reliability and security.\n Led trade-off discussions regarding messaging technologies between RabbitMQ and Kafka, opting for RabbitMQ to improve message delivery guarantees and overall system throughput.\n Developed a robust monitoring and observability framework utilizing **Grafana** and **Prometheus**, allowing proactive incident detection and reducing downtime by 20%. \n Implemented comprehensive security measures, including OAuth2 authorization and encrypted communication layers, which significantly reduced security risks associated with data breaches.\n Mentored junior engineers on best practices in CI/CD using **Jenkins** and **GitHub Actions**, escalating the deployment frequency from monthly to weekly.\n Streamlined the deployment of microservices with **Docker** and **Kubernetes**, enhancing scalability capabilities during peak usage periods.\n Participated in cross-functional initiatives to improve API usability, leading to a 25% increase in developer satisfaction scores.\n Defined performance benchmarks for system load and response times under scaling scenarios, leveraging insights to implement optimized load balancing strategies.\n Optimized network routing configurations to support global distribution, improving service availability across international markets by 15%.\n Built and maintained **Terraform** scripts for infrastructure provisioning, reducing deployment time by 40%.\n Integrated advanced **Redis** caching mechanisms to improve data retrieval times, directly impacting user experience positively.\n Developed internal tools for monitoring and automating network configurations, improving operational efficiency for the entire engineering organization.\n Enhanced database performance through indexing strategies and sharding techniques, minimizing query response times and maximizing throughput.\n Established a process for incremental delivery to facilitate continuous feedback and rapid iterations, contributing to more reliable releases.\n Leveraged **AWS Cloud** services for effective resource management and performance monitoring across distributed environments."
+    },
+    {
+      "role": "Backend developer",
+      "company": "FLYR Labs",
+      "from_date": "Nov 2022",
+      "to_date": "May 2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Engineered resilient API endpoints for a healthcare application with an emphasis on security and compliance, serving over 5 million users while maintaining strict HIPAA requirements.\n Designed RESTful APIs and microservices focused on performance and scalability, reducing average call latency by 35%.\n Contributed to the deployment of a **CI/CD** pipeline using **GitHub Actions**, which streamlined testing and release processes, enhancing the overall deployment frequency.\n Participated in architectural discussions regarding the integration of **Docker** and **Kubernetes**, facilitating smoother transitions to containerized environments.\n Collaborated with cross-functional teams to establish a service mesh using **Istio**, improving observability and enhancing service-to-service communication.\n Automated security checks in the deployment pipeline utilizing **Terraform**, increasing deployment security and minimizing configuration drift.\n Developed tools for monitoring application performance, utilizing **New Relic**, improving response times through proactive issue resolution.\n Provided mentorship to a team of 3 developers, promoting best practices in writing clean and efficient code across the product line.\n Conducted code reviews and design discussions to elevate software engineering standards and increase team productivity.\n Assisted in optimization efforts that led to a 20% reduction in cloud costs by refining infrastructure and resource allocation."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Samsung Electronics",
+      "from_date": "Sep 2018",
+      "to_date": "Jun 2021",
+      "location": "",
+      "responsibilities": "Participated in the development of a cloud-based application for managing patient data, ensuring compliance with industry regulations and maintaining high security standards.\n Assisted in designing microservices architecture that supported seamless data interchange between healthcare applications, leveraging **RESTful APIs** for efficient communication.\n Collaborated daily with team members to ensure the robustness of code and adherence to architectural guidelines, enhancing the stability of applications in production.\n Engaged in database design and query optimization efforts that improved data retrieval times, facilitating quicker access for end users.\n Developed unit and integration tests to maintain high code coverage standards, resulting in fewer bugs and enhanced software stability.\n Supported operational teams to troubleshoot and resolve production incidents effectively, reducing the average issue resolution time by 15%.\n Built knowledge-sharing sessions for best practices in cloud deployment and scaling applications effectively across different environments."
+    },
+    {
+      "role": "Customer Service Consultant",
+      "company": "PLAY",
+      "from_date": "Jun 2015",
+      "to_date": "Oct 2015",
+      "location": "Olsztyn",
+      "responsibilities": "Helpline work involving solving current customer problems using CRM systems\nDesigned and optimized backend services for a global e-commerce platform using Python (FastAPI, Django) and Node.js (NestJS, Express), ensuring high availability, low latency, and scalability across key modules like checkout, cart, and order fulfillment.\nEngineered real-time features using WebSockets and event-driven architecture powered by Kafka and RabbitMQ, enabling responsive order updates, dynamic inventory tracking, and real-time customer support.\nDeveloped frontend applications using React (18), Vue 3, and Angular, enhanced with TypeScript, Redux Toolkit, and Tailwind CSS, delivering fast, responsive user experiences on both web and mobile platforms.\nLeveraged MongoDB, PostgreSQL, Redis, and Cassandra for distributed data storage, ensuring fast, fault-tolerant data access for high-traffic e-commerce workflows and caching frequently accessed resources for performance gains.\nIntegrated AI/ML-based recommendation engines using scikit-learn, LightGBM, and TensorFlow to personalize product listings, optimize search relevance, and improve conversion rates based on real-time behavioral data.\nImplemented Redis caching for product metadata, shopping cart sessions, and search results, significantly improving application responsiveness and reducing read pressure on databases.\nImplemented feature flags and blue-green deployments using LaunchDarkly and Kubernetes namespaces, enabling controlled rollouts, A/B testing, and risk mitigation during major platform updates.\nCreated responsive, SEO-friendly e-commerce UIs using Next.js, Vue 3 + Nuxt, and HTML5/CSS3, optimized for mobile-first engagement and accessibility compliance (WCAG 2.1).\nBuilt secure payment workflows integrated with Stripe, PayPal, and Razorpay, applying tokenized transactions and PCI-compliant handling of sensitive data.\nApplied role-based access control (RBAC) and OAuth 2.0 for secure customer and admin access, ensuring GDPR compliance and user data protection throughout the platform.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Python, Java\n\n**Backend Frameworks**: microservices, RESTful API, gRPC\n\n**Cloud & Infrastructure**: AWS, Azure, Google Cloud, **Terraform**, **Docker**, **Kubernetes**\n\n**Networking**: TCP/IP, DNS, HTTP, TLS, Service Mesh, Network Routing\n\n**Observability**: **Grafana**, **Prometheus**, **New Relic**\n\n**DevOps Tools**: **GitHub Actions**, **Jenkins**, CI/CD Pipelines\n\n**Caching**: **Redis**\n\n**Security**: OAuth2, IAM policies, Data Encryption",
+  "apply_company": "Okta",
+  "method": "Tymon"
+}

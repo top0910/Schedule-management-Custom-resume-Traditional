@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Software Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Dynamic Senior Software Engineer with over 8 years of experience specializing in vulnerability intelligence and backend system architecture. Proven expertise in building distributed systems and high-scale data pipelines while leading architectural design and discussions. Demonstrated impact in designing high-throughput, resilient platforms to enhance cybersecurity operations in domains such as vulnerability management and threat intelligence.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented an event-driven architecture leveraging **Kafka** for real-time data processing, improving system responsiveness by reducing latency from 200ms to under 50ms, enabling quicker vulnerability assessments. \nLed architectural decisions for a microservices-based system, contributing to a 30% reduction in system downtime through effective load balancing and horizontal scaling strategies utilizing **AWS** with services like **ECS** and **RDS**. \nOwned the development and deployment of a multi-tier architecture for core services, ensuring that APIs were **secured with OAuth2**, versioned, and rate-limited, which enriched the platform's security posture and handled a user load of up to 50,000 concurrent users. \nImplemented a caching strategy using **Redis**, which decreased database hit rates by 70%, leading to improved query performance under high load conditions and optimizing resource utilization. \nMentored a team of 5 junior engineers, establishing coding standards and best practices that improved code maintainability and reduced defect rates by 40%. \nConducted rigorous performance tuning of data pipelines and designed ETL processes that handled datasets exceeding 10TB, resulting in enhanced delivery times for vulnerability reports. \nDeveloped a CI/CD pipeline using **Github Actions** that automated deployments and reduced deployment times by 60%, significantly enhancing operational efficiency and dev velocity. \nLed cross-functional initiatives with product management and data teams to deliver features such as automated vulnerability detection, directly impacting a 25% increase in user satisfaction scores. \nDefined monitoring and observability metrics using tools such as **Prometheus** and **Grafana**, enabling proactive incident resolution and minimizing service interruptions. \nParticipated in on-call rotations, successfully mitigating production incidents with detailed incident response plans that improved mean time to recovery (MTTR) by 20%. \nEngaged in architectural tradeoff discussions leading to the incorporation of **CQRS** principles, enhancing data consistency across services and improving system reliability. \nDrove the adoption of security best practices across all system components, resulting in a 50% reduction in vulnerabilities identified during audits. \nImplemented robust logging and alerting mechanisms that provided insights into system operations, effectively reducing troubleshooting time by 30%. \nDesigned and built RESTful APIs that facilitated seamless integration with third-party services, expanding the platform's capabilities and coverage. \nLed efforts to navigate tradeoffs between service availability and cost, optimizing AWS resources to achieve a 15% reduction in monthly cloud expenditures."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Developed and maintained high-performance microservices that processed healthcare data, achieving a throughput increase of 150% while maintaining data integrity standards. \nCollaborated in agile teams to address service reliability concerns, successfully reducing service interruption time by 25%, which significantly enhanced patient data access for healthcare providers. \nImplemented secure API integrations, ensuring data protection with the application of **JWT** tokens, which strengthened the confidentiality of patient records. \nUtilized **Docker** for containerization of applications, which reduced deployment inconsistencies and streamlined multi-environment setups within the development lifecycle. \nOptimized database queries, achieving a 40% decrease in average response time for data retrieval, essential for timely healthcare processes. \nParticipated in code reviews and shared knowledge on testing strategies that contributed to a 30% improvement in overall code quality and reduced technical debt. \nDeveloped comprehensive documentation for system components and workflows, enabling efficient onboarding of new team members and facilitating knowledge transfer. \nEngaged actively in troubleshooting production issues, enhancing my debugging skills and contributing to elevated system resilience. \nMonitored systems using logging frameworks that provided insights into application performance and user interactions, which aided in optimization efforts across various services. \nContributed to process improvements that enhanced the CI/CD pipeline, resulting in a smoother release cycle that aligned with business goals. \nLed discussions on architectural decisions regarding data partitioning strategies, improving database scaling capabilities by managing load distribution effectively."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Contributed to software development projects with a focus on healthcare applications, enhancing operational capabilities with robust backend systems. \nSupported team efforts in maintaining high-quality code standards, which increased system stability and reliability in service delivery. \nAssisted in implementing ETL processes to integrate new data sources into existing systems, ensuring efficient data flows and processing efficiency. \nCollaborated with cross-functional teams in feature development, which included building user-centric functionality that improved overall user engagement. \nEngaged with testing methodologies including unit and integration testing, which minimized regression errors during deployment cycles. \nContributed to the development of RESTful APIs that enabled standardized communication between services, simplifying integrations and enhancing scalability. \nSupported production monitoring efforts by integrating observability tools, which facilitated proactive performance assessments and issue detection. \nActively participated in team meetings and contributed insights based on system performance and user feedback, driving improvements. \nAssisted in the resolution of production bugs, developing troubleshooting skills that ensured service continuity for clients. \nHelped document system architectures and codebases, enabling knowledge sharing and project transparency across teams."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Go, Java\n\n**Backend Frameworks**: Microservices Architecture, RESTful APIs\n\n**Databases**: AWS RDS, NoSQL databases\n\n**Cloud & Infrastructure**: AWS (EC2, ECS, S3), Docker, Kubernetes\n\n**Messaging & Caching Technologies**: Kafka, Redis\n\n**DevOps**: CI/CD (Github Actions, Jenkins), Monitoring (Prometheus, Grafana)\n\n**API Technologies**: Secure APIs, JWT, OAuth2\n\n**Data Technologies**: ETL, Data Pipelines\n\n**Other**: Incident Response, Agile Methodologies, System Design",
+  "apply_company": "VulnCheck",
+  "method": "Tymon"
+}

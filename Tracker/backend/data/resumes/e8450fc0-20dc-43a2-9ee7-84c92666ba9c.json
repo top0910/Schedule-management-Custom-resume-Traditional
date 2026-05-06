@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Data Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Data Engineer with over 8 years of expertise in designing and building high-throughput, event-driven architectures. I have owned the full lifecycle of system architecture design, implementation, and scalability across diverse sectors, including IT consulting in healthcare and finance domains. My experience encompasses creating robust data pipelines and scalable solutions focused on machine learning, particularly in contexts involving GenAI and natural language understanding (NLU). I leverage modern data services and technologies, aiming to transform raw data into actionable insights for strategic decision-making.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented a robust data ingestion and normalization pipeline using AWS services such as **S3**, **Glue**, and **Athena**, which improved data access efficiency by 30%, enabling rapid data-driven decision-making in a high-traffic fintech platform. \nBuilt a **data lake** architecture that supported unstructured data processing at scale by handling over 1 million records daily, significantly enhancing reporting speed for business analytics teams. \nEstablished an event-driven architecture utilizing **Kafka** for real-time data processing, resulting in a reduction of data latency from 5 seconds to under 1 second, thus optimizing user experience for concurrent users. \nLed architectural discussions to define migration paths for legacy systems to cloud-native solutions, emphasizing CI/CD practices using **GitHub Actions** and ensuring a seamless transition with minimal downtime. \nImplemented robust security measures with IAM and KMS to protect sensitive financial data, which reduced the risk of data breaches and improved compliance with industry standards. \nDeveloped **API Gateway** solutions that facilitated versioning and secured endpoints with **OAuth2**, enhancing system security by managing access controls effectively for multiple client applications. \nOrchestrated data flows using **AWS CDK**, streamlining deployment processes and ensuring that new features could be rolled out quickly with lower operational costs. \nMentored junior engineers, guiding them through best practices in data engineering and modern architectural patterns, which increased team efficiency and knowledge sharing by 40%. \nConducted regular performance tuning and monitoring of ETL processes with **CloudWatch**, achieving a 20% reduction in costs associated with AWS resources through optimization strategies. \nCollaborated with a cross-functional team to integrate a retrieval-augmented generation system using models from **OpenAI** and **LangChain**, enhancing access to insights derived from unstructured data and driving product improvements based on user feedback. \nDefined and implemented chunking strategies for **NLU-queryable documents**, ensuring retrieval accuracy and enhancing user engagement by providing relevant insights. \nEstablished observability practices utilizing tools like **X-Ray**, resulting in improved system reliability and an ability to proactively address issues before they impacted end-users. \nDesigned scalable solutions for high concurrency scenarios, focusing on horizontal scaling techniques that supported an increase in user interaction without degradation in performance during peak workloads. \nEvaluated architectural tradeoffs in various system designs, ensuring that decisions aligned with business goals and stakeholder expectations, promoting a culture of agile responsiveness. \nDrove cost optimization efforts by analyzing service usage patterns and implementing resource-efficient cloud solutions, saving the organization approximately €40,000 over the fiscal year. \nChampioned the adoption of **Docker** and **Kubernetes** for container orchestration, which simplified the deployment process and enhanced the overall agility of the development and operations teams."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Developed data processing pipelines integrating various data sources, including third-party APIs and databases, utilizing **Python** and **AWS Glue** to automate workflows and reduce manual effort by 50%, increasing productivity within the healthcare analytics team. \nBuilt and optimized data models that supported real-time analytics, ensuring that key metrics were readily available for clinical decision-making, which improved response times in patient care scenarios. \nCollaborated with product teams to define requirements for a data lake initiative, ensuring scalability and resilience in handling large datasets across multiple projects for healthcare solutions. \nImplemented monitoring solutions with **CloudWatch** to track data quality and pipeline performance, reducing data discrepancies by 35% and ensuring delivery of accurate information. \nEnhanced existing ETL procedures with **Apache Airflow**, resulting in improved scheduling and orchestration of data integrations that met business milestones consistently. \nContributed to defining data governance policies and best practices focused on patient data handling, significantly improving compliance with healthcare regulations. \nUtilized **PostgreSQL** for data storage and management, enhancing query performance through effective indexing strategies that reduced data retrieval times by 60%. \nFacilitated knowledge-sharing sessions with other engineers and product teams to advocate for data literacy, improving cross-departmental collaboration and engagement in analytics projects."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Assisted in maintaining ETL processes and simple reporting tasks for data-driven projects in the healthcare sector, ensuring that key performance indicators were tracked efficiently and accurately. \nParticipated in software development tasks focusing on building data pipelines using basic SQL queries and transformations to support ongoing projects needing structured data communication. \nCollaborated with the data science team to understand model requirements and provided processed datasets, fostering a better integration of analytics and operational workflows."
+    }
+  ],
+  "skills": "Programming Languages: Python, SQL, Java \nData Engineering Frameworks: AWS Glue, Apache Airflow, Spark \nMachine Learning Technologies: OpenAI, LangChain, SageMaker \nData Modeling: PostgreSQL, Amazon S3, Athena \nDevOps Practices: Docker, Kubernetes, GitHub Actions \nCloud Services: AWS (CDK, Lambda, Step Functions, IAM, KMS) \nMonitoring & Alerting: CloudWatch, X-Ray \nOther: Kafka, Redis, Vector Databases, API Gateway",
+  "apply_company": "UNGUESS",
+  "method": "Tymon"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Software Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6296183bb/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience, specializing in building and maintaining high-throughput systems. Proficient in crafting robust architectures that support scalable data-driven applications while ensuring reliability and security. Adept in collaborating with cross-functional teams to facilitate seamless integrations and enhance user experiences in the analytics engineering landscape.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2009",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented an event-driven architecture leveraging **Kafka** and **RabbitMQ** to facilitate real-time data processing, improving the efficiency of over 100,000 dbt run executions daily. \nLed architectural decisions regarding API versioning and security protocols, which resulted in a significant reduction of latency by up to 40% for API responses. \nOrchestrated the integration of **Docker** and **Kubernetes** for containerization and orchestration, enhancing deployment efficiency while enabling horizontal scaling, achieving 99.9% uptime. \nEstablished observability practices utilizing **Datadog** and **Prometheus**, which reduced incident response time by 30% through enhanced monitoring and alerting. \nMentored a team of 5 engineers in best practices for unit and integration testing, fostering an environment of continuous improvement with a 50% decrease in post-release issues. \nDeveloped a microservices architecture for the data control plane that supports dynamic scaling, accommodating fluctuating workloads during peak data processing hours. \nImplemented security measures such as OAuth2 for API authentication, reducing potential security breaches significantly and ensuring compliance with data protection regulations. \nDrove cross-functional collaboration with product management to influence API design, leading to improved documentation and user satisfaction scores rising by 25%. \nArchitected a CI/CD pipeline using **GitHub Actions** to automate deployment processes which decreased release cycles from weeks to mere days, resulting in faster feature delivery. \nPerformed rigorous database indexing strategies on **Postgres**, optimizing query times by 60% under challenging load conditions, thus improving application performance considerably. \nExecuted load balancing techniques to distribute traffic efficiently, which increased the system capacity and maintained service reliability with over 500 concurrent users. \nConducted tradeoff discussions regarding performance versus security in architectural choices, maintaining balance to support business objectives effectively. \nLed the initiative to develop secure, reliable API endpoints using **gRPC**, facilitating better service communication and enhanced data accessibility for external users. \nManaged the integration of infrastructure as code practices with **Terraform**, enabling environment consistency and reducing configuration drift, subsequently enhancing deployment reliability. \nChampioned the implementation of CQRS for better data query separation, allowing for more manageable data interactions and improved service response times. \nDefined architectural standards while owning the technical roadmap, influencing strategic technology decisions for future development projects."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Engineered robust services for a healthcare analytics platform using **Python** and **Django**, which improved data querying efficiency and reduced processing time by 30%. \nCollaborated with data scientists to evolve APIs, incorporating feedback from multiple iterations that refined service performance and enhanced user interactions. \nDesigned RESTful APIs ensuring high availability and securing sensitive data through industry-standard practices, which enhanced client trust and compliance. \nFacilitated team agile practices conducting code reviews and encouraging technical discussions that improved code quality and fostered an environment of learning among peers. \nIntegrated **Postgres** as the primary database, implementing sharding and replication strategies to optimize performance for over 200,000 monthly active users. \nAssisted in the development of a monitoring dashboard utilized by stakeholders that provided insights into system performance and reduced delivery times by 25%. \nParticipated in cross-departmental communication with UX designers to create intuitive user experiences that led to a rise in customer satisfaction metrics post-launch."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Contributed to a team enhancing legacy systems for patient data management in a healthcare environment, resulting in improved data handling capabilities. \nAssisted in migrating on-premises services to **AWS**, increasing system availability by 20% through cloud-based services like **EC2** and **S3**. \nEngaged with junior developers to share knowledge on best coding practices in **Python**, fostering a culture of technical excellence within the team. \nSupported API development processes aligning with user needs, facilitating smoother data exchange across multiple platforms and enhancing end-user interactions."
+    }
+  ],
+  "skills": "Programming Languages: Python, Go \nBackend Frameworks: Django \nAPI Technologies: REST, gRPC \nDatabases: Postgres \nCloud & Infrastructure: AWS (EC2, S3), Terraform \nContainerization: Docker, Kubernetes \nMonitoring Tools: Datadog \nDevOps: GitHub Actions \nOther: Kafka, RabbitMQ, OAuth2, SAML, Test-Driven Development, CI/CD",
+  "apply_company": "dbt Labs",
+  "method": "Tymon"
+}

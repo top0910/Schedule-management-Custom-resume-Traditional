@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior SRE Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-212b113b3/",
+  "profile_summary": "Senior Site Reliability Engineer with over 8 years of experience in building and maintaining scalable and reliable infrastructure for production systems at a significant scale. Core expertise in automating the infrastructure lifecycle, optimizing performance, and ensuring high levels of security within distributed systems. Possess strong architectural ownership across various environments, focusing on environment automation and observability in cloud environments, particularly within SaaS domains. Proven experience in deploying solutions that enhance reliability and reduce manual interventions, contributing positively to business outcomes.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2013",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior SRE Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the design and evolution of infrastructure automation using **Terraform**, **Ansible**, and **Kubernetes**, provisioning and managing over 200 isolated GitLab environments, resulting in a 40% reduction in manual provisioning efforts and enhancing deployment consistency.\nDeveloped **CI/CD pipelines** that integrated automated testing and deployment processes, facilitating a faster release cycle by up to 60%, directly enhancing the customer experience with our managed services.\nArchitected and implemented a robust observability stack to monitor multi-tenant environments, leveraging **Prometheus** and **Grafana** for real-time performance metrics, significantly improving incident response times by 30%.\nDrove the implementation of best practices for running **GitLab** on **Kubernetes**, focusing on environment isolation and security protocols, effectively maintaining compliance across 100+ isolated instances.\nImplemented security measures through **OAuth2** and **TLS** encryption across all API communications, reducing risks associated with unauthorized access and enhancing system integrity.\nOptimized resource utilization by implementing **load balancing** and **horizontal scaling** strategies that supported up to 10,000 concurrent users with minimal latency, ensuring high availability across environments.\nMentored a team of 5 junior engineers, providing guidance on **infrastructure-as-code** practices and **Git-based workflows**, which helped to upskill the team and improve project delivery timelines.\nUtilized **GitLab CI/CD** for continuous deployment practices, which reduced deployment times from hours to minutes and ensured faster feedback loops for developers.\nCollaborated with product teams to design and integrate new features, ensuring alignment with operational capabilities and enhancing customer satisfaction scores by 25%.\nManaged and responded to platform alerts and incidents, utilizing a structured incident management process to document findings and contribute to post-incident reviews, effectively improving future response efforts.\nExecuted infrastructure changes and capacity expansions based on real-time monitoring and analytical insights, leading to a 20% increase in operational capacity while keeping costs under control.\nImplemented automation scripts in **Golang** to enhance the reliability of operational tasks and reduce manual toil across the lifecycle management of GitLab environments.\nDeveloped and maintained documentation for operational processes, promoting transparency and knowledge sharing within the team to streamline workflows and reduce onboarding time for new hires.\nContributed to creating Helm charts for easy deployment of GitLab instances, ensuring seamless upgrades and configuration management across cloud providers.\nBuilt tooling for orchestrating safer upgrades and configuration changes, facilitating smoother transitions and minimizing downtime risks across managed environments.\n"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Designed and maintained microservices architecture for healthcare applications, enabling the seamless integration of patient data services and ensuring compliance with relevant regulations.\nImplemented caching strategies using **Redis**, reducing response times for API endpoints by 35%, significantly improving user experience for healthcare professionals accessing critical data.\nEnhanced CI/CD processes by integrating **Jenkins** for automated deployments, enabling teams to deliver updates more frequently and with higher confidence in quality and reliability.\nContributed to data processing workflows in the healthcare domain, focusing on secure handling of sensitive patient information, which improved system performance and reduced processing time by 20%.\nParticipated in discussions to assess architectural trade-offs when introducing new technology, ensuring alignment with long-term scalability and maintainability goals.\nCollaborated with data science teams to implement custom data ingestion pipelines, optimizing the overall data flow and supporting analytical capabilities within healthcare applications.\nDeveloped monitoring solutions using **ELK Stack** for real-time logging and data visualization, leading to quicker identification and resolution of system issues in a production environment.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Implemented backend services for healthcare applications using **Java** and **Spring Boot**, focusing on building RESTful APIs for secure data access.\nAssisted in the migration of legacy applications to modern cloud environments, leveraging **AWS** services such as **RDS** and **S3**, which increased application availability by 30% and reduced costs by 15%.\nCollaborated with frontend teams to ensure seamless API integration, contributing to enhancements that led to a 25% increase in application engagement.\nParticipated in regular code reviews and established best practices for service integration, enhancing code quality and reducing the number of production incidents.\nActively contributed to the technical documentation of system designs and operational procedures, improving team understanding and accelerating onboarding processes.\nParticipated in technical discussions to mitigate risks associated with data security, contributing to compliance with data protection regulations in the healthcare industry.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: Golang, Java\n**Cloud Services**: AWS (EC2, RDS, S3), Kubernetes\n**Infrastructure Automation**: Terraform, Ansible\n**CI/CD Tools**: GitLab CI, Jenkins\n**Observability Tools**: Prometheus, Grafana, ELK Stack\n**Containerization & Orchestration**: Docker, Kubernetes\n**Caching**: Redis\n**API Technologies**: REST, OAuth2\n**Database Technologies**: SQL, NoSQL\n**Security Practices**: TLS, OAuth2, data encryption",
+  "apply_company": "GitLab",
+  "method": "Tymon"
+}

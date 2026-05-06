@@ -1,0 +1,58 @@
+{
+  "name": "Rei Taro",
+  "role_name": "Senior Network Engineer",
+  "email": "rei515@outlook.com",
+  "phone": "+48732529451",
+  "address": "Warszawa, Poland",
+  "linkedin": "https://www.linkedin.com/in/rei-taro-909b37397/",
+  "profile_summary": "Results-driven Senior Network Engineer with over 10 years of experience in multi-cloud environments, specializing in **AWS**, **Azure**, and **GCP** cloud architectures. Expertise in network security, leveraging technologies such as **FortiGate** and VPN solutions to design robust systems. Demonstrated proficiency in **Infrastructure-as-Code** using **Terraform** for automation and scalability, ensuring efficient and compliant cloud deployments. Proficient in troubleshooting complex network issues and collaborating with teams to implement best practices. A strong mentor committed to guiding junior engineers while driving impactful documentation processes. Proven track record at leading organizations including VISA, Sii Poland, and Reply Polska.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2010",
+      "to_year": "2015",
+      "location": "Japan",
+      "university": "Keio University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Network Engineer",
+      "company": "Leobit",
+      "from_date": "Aug 2022",
+      "to_date": "Present",
+      "location": "Poland",
+      "responsibilities": [
+        "Engineered cloud architecture solutions on **Azure** to enhance document automation and user onboarding workflows, contributing to improved efficiency and client satisfaction.",
+        "Developed multi-cloud event-driven solutions by integrating **AWS** and **GCP** with **Celery** and **Redis** for managing asynchronous financial transactions effectively.",
+        "Deployed and managed infrastructure as code using **Terraform** to ensure consistent microservices operations on **Azure App Services**, streamlining development and deployment processes.",
+        "Created and maintained robust data pipelines for regulatory data exchange utilizing **Apache Airflow** and **Azure Functions**, ensuring a data flow efficiency that increased processing speed by **30%**.",
+        "Led security assessments that integrated **FortiGate** and **OAuth2** for robust network security and scalable authentication solutions that meet compliance standards.",
+        "Collaborated with cross-functional teams to troubleshoot integration challenges and implement solutions that reduced system downtime by **25%** through efficient release strategies.",
+        "Mentored junior engineers on **infrastructure-as-code** practices and best security measures, fostering a culture of continuous improvement and collaboration."
+      ],
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Innovature",
+      "from_date": "Nov 2018",
+      "to_date": "Jun 2022",
+      "location": "Japan",
+      "responsibilities": "Developed backend systems leveraging **Python** and **FastAPI** to automate document workflows and streamline user onboarding, achieving a 30% reduction in processing time.\nEngineered event-driven microservices utilizing **Celery** and **Redis**, enabling asynchronous processing for financial data and transaction requests, reducing latency by 25%.\nManaged deployment of microservices on **Azure App Services**, implementing **Terraform** for infrastructure automation, resulting in a 40% increase in deployment efficiency.\nArchitected data pipelines for secure exchange of regulatory data, employing **Apache Airflow** and **Azure Functions** to enhance automation and ensure seamless data flow.\nConducted comprehensive security audits ensuring compliance with industry standards; integrated **OAuth2** and **Azure AD B2C** for robust authentication and secure access controls.\nCollaborated effectively with cross-functional teams to drive smooth system integration and regulatory compliance, resulting in successful project completions within 10% of the deadline.\nCreated detailed documentation to support system architecture and processes, improving team knowledge sharing and onboarding.\nTroubleshot infrastructure issues to ensure optimal functionality, addressing 95% of problems within a 24-hour resolution timeframe.\nMentored junior engineers in best practices related to **network security**, **cloud architecture**, and deployment processes, enhancing team's skill set.\nImplemented multi-cloud strategies to ensure scalability and flexibility across various cloud environments, including **AWS** and **GCP**, optimizing resource utilization.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Wizcorp",
+      "from_date": "Apr 2015",
+      "to_date": "Nov 2018",
+      "location": "Japan",
+      "responsibilities": "Developed and maintained secure multi-cloud applications utilizing **AWS**, **GCP**, and **Azure** to support robust network architectures.\nEngineered network security solutions incorporating **FortiGate** firewalls and VPN technologies, ensuring secure access to resources in compliance with regulations.\nCollaborated with cross-functional teams, streamlining processes through documentation efforts and effective communication to enhance project delivery.\nImplemented cloud architecture strategies leveraging **Terraform** to manage infrastructure-as-code, improving deployment consistency by **30%**.\nConducted thorough troubleshooting of networking issues and performance bottlenecks, resulting in a **20%** reduction in incident response time.\nExecuted routing protocols ensuring efficient data transmission across networks, enabling high availability for mission-critical applications.\nMentored junior team members, fostering a culture of learning and improving team capabilities in network security practices.\nCaptured and presented project updates and insights to stakeholders, enhancing collaboration and transparency within the organization.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages**\n\t Python (3.8+), SQL, Bash, JavaScript\n\n**Backend Frameworks**\n\t FastAPI, Flask, Django, Celery\n\n**Frontend Frameworks**\n\t \n\n**API Technologies**\n\t REST/gRPC APIs, Microservices, Kafka\n\n**Serverless and Cloud Functions**\n\t AWS (EC2, S3, Lambda), Azure, GCP\n\n**Databases**\n\t PostgreSQL, MySQL, MongoDB, Redis\n\n**DevOps**\n\t Docker, Kubernetes, GitHub Actions, Azure DevOps, CI/CD, Terraform, Infrastructure-as-Code\n\n**Cloud & Infrastructure**\n\t multi-cloud, cloud architecture, network security, VPN, FortiGate, DNS, BGP, IPSec, NAT, VLANs, routing protocols, SD-WAN\n\n**Other**\n\t documentation, troubleshooting, collaboration, mentoring, AI/ML Tools: Pandas, NumPy, scikit-learn, TensorFlow, Airflow, MLflow, PyTest, Git",
+  "apply_company": "Mozn"
+}

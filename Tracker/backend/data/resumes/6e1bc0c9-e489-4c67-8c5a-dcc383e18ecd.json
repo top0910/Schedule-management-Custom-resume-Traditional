@@ -1,0 +1,48 @@
+{
+  "name": "Alexander Babai",
+  "role_name": "Senior Data Engineer",
+  "email": "alexbabai08@outlook.com",
+  "phone": "732 779 264",
+  "address": "Warsaw, Mazowieckie, Poland",
+  "linkedin": "https://www.linkedin.com/in/alebabai/, https://github.com/alebabai",
+  "profile_summary": "Senior Data Engineer with over 8 years of extensive experience in designing and implementing large-scale data solutions. Proven expertise in building real-time and batch data pipelines while leading architecture decisions to unify disparate banking systems, mainly within the financial services domain. Demonstrated ability to manage complex post-merger integrations, ensuring high throughput and data consistency across cloud-based platforms.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Information Technology Software",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "Belarus",
+      "university": "Yanka Kupala State University of Grodno"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "SOFTSWISS",
+      "from_date": "Jan 2021",
+      "to_date": "Present",
+      "location": "Warsaw, Poland (Remote)",
+      "responsibilities": "Designed and implemented high-performance streaming pipelines using **Apache Flink** and **Kafka**, achieving low-latency processing of banking transactions that handled over 2 million transactions per day, enhancing operational efficiency and responsiveness. \nOversaw architecture decisions during the transition period of a post-merger integration, developing solutions that reduced data transfer latency by 30% across disparate systems, while maintaining adherence to financial compliance standards. \nLed the implementation of Change Data Capture (CDC) strategies using **Postgres WAL**, ensuring data integrity and real-time availability during the migration process, which mitigated potential data loss. \nArchitected **Lakehouse** paradigms using **Databricks** and **Snowflake**, integrating **Delta Lake** for ACID transactions that optimized data version control and enhanced data accessibility, resulting in a 40% reduction in data retrieval times for analytics team. \nRefined ETL/ELT processes by leveraging modern data stack technologies, decreasing processing times by 25% under heavy data load scenarios while simultaneously meeting strict regulatory benchmarks. \nCollaborated with cross-functional teams including Big 4 partners, efficiently mapping data lineage and resolving integration challenges in a high-stakes merger environment, minimizing transition-related downtimes. \nMentored junior engineers on best practices related to data architecture and pipeline optimization, facilitating a knowledge-sharing culture that enhanced team capabilities. \nDeveloped and maintained comprehensive documentation of technical workflows, enabling seamless presentations of technical findings to both technical teams and executive leadership, enhancing cross-departmental understanding. \nImplemented optimized storage strategies that reduced lakehouse storage costs by 20% through efficient data deduplication techniques while ensuring high availability.\nParticipated in architectural tradeoff discussions, weighing performance against cost-efficiency in pipeline designs to ensure sustainable growth of system capacity. \nExplored and adopted new technologies to continuously improve performance, including monitoring and observability tools that increased system reliability by providing real-time alerts on the data pipeline health. \nCoordinated with cloud infrastructure teams to ensure robust data security mechanisms in place, applying encryption both at rest and in transit, significantly reducing risk of data breaches. \nLed initiatives to improve developer experience through automation of deployment processes using **CI/CD** pipelines, utilizing **Jenkins** and **GitHub Actions**, enabling quicker iteration cycles and enhancing productivity by 15%. \nExperimented with scaling strategies for real-time data processing systems, establishing horizontal scaling techniques that managed increased data loads without degradation of performance and responsiveness. \nConducted periodic system audits to ensure compliance with financial regulations and internal standards, improving operational transparency across data management practices."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Sprial Scout",
+      "from_date": "Oct 2020",
+      "to_date": "Jan 2021",
+      "location": "Minsk, Belarus",
+      "responsibilities": "Designed scalable ETL processes utilizing **Python** and **Apache Spark** for a multi-tier healthcare data platform that improved data ingestion times by 40%, facilitating timely data access for analytics purposes. \nOptimized database schemas in **Postgres** for efficient data storage and retrieval in healthcare analytics, resulting in enhanced processing speeds and query performance, leading to a user-friendly interface for data scientists. \nCollaborated closely with product teams to ensure data-driven functionalities aligned with user requirements, delivering high-impact insights that increased user engagement by 20%. \nImplemented data validation frameworks ensuring data integrity across various healthcare data sources, minimizing error rates during data transitions and enhances reliability of analytics outputs. \nSpearheaded initiatives to integrate third-party APIs for real-time data delivery from medical devices, aiding in the provision of timely insights for healthcare decision-making processes. \nManaged relationships with client stakeholders to understand data needs and translate them into technical requirements, successfully bridging the gap between technical execution and business objectives. \nParticipated in code reviews and architecture discussions often guiding junior engineers on best practices which improved overall code quality by measuring defects post-deployment. \nConducted performance testing and optimization for data processing jobs running on a **Kubernetes** cluster, achieving 15% better resource utilization and reduced operational costs. \nUtilized logging and monitoring tools to establish observability in the data pipeline, facilitating proactive identification of bottlenecks and system alerting in case of failures."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EPAM Systems",
+      "from_date": "Aug 2016",
+      "to_date": "Oct 2020",
+      "location": "Grodno, Belarus",
+      "responsibilities": "Implemented data cleansing strategies in **Hadoop** for legacy financial systems which improved data quality and accuracy for downstream reporting processes, enhancing business decision-making metrics. \nCreated batch job schedules to automate data loading tasks into data warehouses, decreasing manual effort and accelerating the reporting process by 30%. \nCollaborated with business analysts to gather data requirements and ensure alignment with technical specifications, providing clarity on project priorities and reducing miscommunication. \nSupported team members in troubleshooting data issues, providing ad-hoc analysis that clarified data discrepancies and facilitated swift resolutions."
+    }
+  ],
+  "skills": "Programming Languages: Python, Scala, Java \nData Engineering Tools: Apache Flink, Kafka, Databricks, Snowflake \nDatabases: Postgres, Delta Lake \nCloud Services: AWS (S3, EC2) \nCI/CD Tools: Jenkins, GitHub Actions \nContainerization: Docker, Kubernetes \nData Processing: ETL, ELT, Change Data Capture \nOthers: Observability, Data Lineage, Data Modeling, API Integration",
+  "apply_company": "Tential Solutions",
+  "method": "Tymon"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior GPU Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6296183bb/",
+  "profile_summary": "Senior GPU Engineer with over 8 years of extensive experience in high-performance systems and applied AI. Core expertise lies in CUDA kernel optimization and GPU architecture, delivering robust solutions for distributed systems and AI workloads through system-level design. Proven ownership of architectural decisions, with a focus on performance tuning and operational excellence in production-scale systems in the AI domain.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2009",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior GPU Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Optimized CUDA kernels for GEMM, attention, MoE, and graph operations, resulting in a 25% performance improvement for model training under production conditions.\nDesigned and implemented profiling tools that integrated with PyTorch, enabling real-time monitoring of GPU performance bottlenecks, which reduced debugging time by 30%.\nLed architectural discussions on memory coalescing and warp-level programming strategies, fostering a collaborative environment among a team of 5 engineers to develop performance-efficient solutions.\nExecuted kernel integration efforts across multiple AI platforms such as vLLM and Megatron, achieving seamless functionality and enhanced training efficiency.\nUtilized PTX assembly for architecture-specific optimizations, leveraging Hopper/Blackwell hardware capabilities to achieve significant compute efficiency gains.\nContributed to open-source GPU libraries by developing benchmarks, which enhanced the community's capabilities in evaluating AI models and systems effectively.\nConducted in-depth analysis using Nsight Systems and Nsight Compute to profile applications, successfully identifying key areas that led to a 40% reduction in GPU bottlenecks.\nMentored junior engineers in CUDA programming practices, helping to elevate the overall team's expertise and throughput.\nDrove the adoption of Cutlass and Triton frameworks for better utilization of GPU resources, enhancing the overall system throughput by 20%.\nCollaborated cross-functionally with data scientists to refine GPU workloads and workflows, ensuring that technical decisions directly aligned with business objectives and improved processing accuracy.\nImplemented rigorous testing strategies for GPU applications, ensuring adherence to high-quality coding standards and reducing defect rates during deployment.\nExplored new techniques in Flash Attention optimization, resulting in faster inference times for transformer models in critical applications.\nParticipated in architectural tradeoff discussions, enhancing the team's understanding of cost and performance benefits in various implementation strategies.\nDeveloped internal tooling for more efficient benchmarking of AI agents, facilitating faster iterations in research and development cycles.\nPerformed comprehensive system reviews and audits on GPU applications to ensure alignment with industry best practices and drive continuous improvements."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Developed high-performance CUDA applications focusing on healthcare AI solutions that improved patient outcome prediction accuracy by 15% through advanced model training techniques.\nOptimized existing GPU kernels to handle larger datasets with minimal latency, which enhanced user experience for healthcare analytics platforms by reducing processing time by 20%.\nIntegrated CI/CD pipelines into the development process, enabling faster iteration and deployment of machine learning models for healthcare applications.\nContributed to scaling efforts of distributed systems utilizing multi-GPU setups, effectively managing compute resources and achieving optimal throughput under load.\nCollaborated closely with teams to ensure architectural consistency across applications, enhancing maintainability of the codebase and reducing technical debt.\nLed efficiency assessments for GPU usage in primary healthcare projects, providing insights that led to a 25% reduction in operational costs related to cloud resource handling.\nEngaged in team workshops to disseminate knowledge on best practices for C/C++ programming for performance-critical applications, facilitating skill development within engineering teams.\nConducted thorough performance testing of AI algorithms, leveraging results to refine solutions that better aligned with healthcare delivery requirements and outcomes."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Assisted in the development of CUDA-based applications for healthcare data processing, improving throughput and reducing lag in data delivery on legacy systems.\nCollaborated as part of a team to resolve memory allocation issues in GPU applications, which enhanced the stability of healthcare analytics platforms and improved client trust in the services.\nTested and optimized PyTorch models for healthcare applications, ensuring compatibility with existing systems and improving execution time for critical workloads.\nParticipated in design sessions to evaluate potential architectural enhancements in existing products, suggesting solutions based on empirical data obtained from profiling.\nHelped refine GPU usage policies for healthcare applications to drive efficiency and consistency in data handling, contributing to better data security compliance."
+    }
+  ],
+  "skills": "Programming Languages: C, C++\nGPU Optimization: CUDA, PTX, Flash Attention\nFrameworks: PyTorch, vLLM, Megatron\nTooling: Nsight Systems, Nsight Compute, Torch Profiler\nSystems: Distributed/Multi-GPU Systems, NVLink, NCCL\nLibraries: Cutlass, Triton, Thrust, CUB\nDevOps: CI/CD, Performance Benchmarking, Open-source Contributions",
+  "apply_company": "Bespoke Labs",
+  "method": "Tymon"
+}

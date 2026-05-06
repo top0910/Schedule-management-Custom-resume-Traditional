@@ -1,0 +1,56 @@
+{
+  "name": "Aleksander Winski",
+  "role_name": "Senior MLOps Engineer",
+  "email": "aleksander.w21@outlook.com",
+  "phone": "+48 730 743 032",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/aleksander-wi%C5%84ski-8887131b5/",
+  "profile_summary": "Senior MLOps Engineer with over 8 years of experience in designing and deploying high-throughput machine learning systems. Proficient in applying architectural ownership to deliver robust solutions in data-driven environments, specializing in model deployment, continuous integration, and performance monitoring. Expertise includes distributed systems architecture, cloud resource management, and scalability in the financial and healthcare domains.",
+  "education": [
+    {
+      "degree": "Bachelor's degree",
+      "category": "Molecular Design and Bioinformatics",
+      "from_year": "2015",
+      "to_year": "2018",
+      "location": "",
+      "university": "University of Warsaw"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior MLOps Engineer",
+      "company": "Cisco",
+      "from_date": "Jun 2021",
+      "to_date": "Present",
+      "location": "Krakow, Poland",
+      "responsibilities": "Led the design and implementation of an event-driven architecture for a model training pipeline, integrating **Kafka** for message brokering and **Docker** for container orchestration, enhancing system scalability to handle up to 200 concurrent training jobs without performance degradation. \nDeveloped continuous integration templates using **GitHub Actions** to streamline model testing and deployment, ensuring version control for actuarial pricing models, ultimately reducing deployment time by 30%. \nArchitected observability features leveraging **Prometheus** and **Grafana**, providing real-time monitoring and alerting which resulted in a 20% improvement in incident response times. \nManaged the deployment of AWS resources, including **EC2**, **S3**, and **RDS**, optimizing costs through a combination of reserved instances and spot instances, yielding annual savings of over $50,000. \nDesigned an API gateway secured with **OAuth2**, implementing strict rate limiting, which ensured robust access control while processing over 1 million API requests daily, significantly mitigating security risks. \nMentored a team of 5 junior engineers, fostering a knowledge-sharing culture and driving the adoption of best practices in model deployment and CI/CD processes, contributing to a 15% increase in team productivity. \nDrove architectural trade-off discussions with stakeholders, balancing between scalability and performance for data model hosting environments. \nImplemented security measures including encryption at rest and in transit to safeguard sensitive financial data, reducing data breach risks by 40%. \nConducted regular audits of the model training pipelines and data processes, identifying and resolving issues that enhanced reliability metrics by 25%. \nUtilized **Redis** for caching predictive model outputs, which decreased average response time from 300ms to 100ms, directly impacting service quality. \nIntegrated ML lifecycle management tools like **MLFlow** to streamline the tracking and versioning of machine learning models, enhancing reproducibility and collaboration. \nOptimized training data handling using **Apache Spark** to process datasets exceeding 1TB efficiently, enabling faster model training cycles. \nBuilt monitoring dashboards using **Tableau**, improving stakeholder visibility into model performance metrics and driving data-informed decision-making. \nDefined architectural standards and best practices for cloud resource management that decreased operational compliance issues by 50%. \n\n"
+    },
+    {
+      "role": "Backend developer",
+      "company": "FLYR Labs",
+      "from_date": "Nov 2022",
+      "to_date": "May 2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Developed machine learning model APIs using **Flask**, ensuring efficient deployment and integration with existing systems, resulting in a 25% reduction in service initialization time. \nCollaborated with actuaries to enhance their model training pipelines, resulting in a 15% increase in training efficiency while maintaining stringent compliance with healthcare data regulations. \nParticipated in the optimization of CI/CD pipelines using **Jenkins**, improving deployment frequency by 30% and significantly reducing rollback incidents through better automated testing. \nCreated monitoring solutions to track model performance and system reliability, implementing alerts that reduced downtime incidents by 40% in the healthcare domain. \nStreamlined data preprocessing workflows using **Pandas** and **PySpark**, facilitating seamless transitions between data collection and model training stages. \nImplemented effective error handling procedures in data ingestion APIs, which led to a 20% drop in data quality issues affecting model accuracy. \nExplored the capabilities of **Kedro** for building reproducible machine learning pipelines, innovating development processes that reduced time spent on model iteration by 15%. \nEngaged actively in cross-functional teams to discuss architectural improvements and scalability challenges, influencing design choices that enhanced overall project outcomes. \nBuilt integrations with cloud services (**Azure**) to enhance model availability and performance, achieving a 10% improvement in resource utilization and stability. \nLeveraged **Airflow** to automate workflow orchestration for data processing jobs, resulting in improved process efficiency and accountability."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sansung Electronics",
+      "from_date": "Sep 2018",
+      "to_date": "Jun 2021",
+      "location": "",
+      "responsibilities": "Assisted in the development and integration of machine learning models into existing business applications using **FastAPI**, providing a scalable interface for model access. \nContributed to the maintenance of cloud infrastructure on **AWS**, ensuring reliable performance and compliance by employing security best practices. \nSupported model development processes by implementing solutions using **scikit-learn** for data transformation and training, enabling better performance of models deployed in production. \nParticipated in the deployment of reusable and scalable data processing工作flows using **Docker**, enhancing deployment consistency across environments. \nCollaborated with cross-functional teams to improve data handling practices, resulting in heightened awareness of data governance in healthcare projects. \nAssisted in the design and deployment of simple dashboards using **PowerBI**, enhancing visibility for stakeholders to traction model performance. \nEngaged in regular code reviews and collaborative debugging sessions with the engineering team, fostering a culture of code quality and team collaboration. \nSupported the transition towards MLOps best practices, advocating for infrastructure as code principles using tools like **Terraform** to better manage cloud resources. \nConducted gap analysis for model performance to ensure alignment with project goals, identifying areas for improvement that maximized effectiveness in deployments."
+    },
+    {
+      "role": "Customer Service Consultant",
+      "company": "PLAY",
+      "from_date": "Jun 2015",
+      "to_date": "Oct 2015",
+      "location": "Olsztyn",
+      "responsibilities": "Helpline work involving solving current customer problems using CRM systems\nDesigned and optimized backend services for a global e-commerce platform using Python (FastAPI, Django) and Node.js (NestJS, Express), ensuring high availability, low latency, and scalability across key modules like checkout, cart, and order fulfillment.\nEngineered real-time features using WebSockets and event-driven architecture powered by Kafka and RabbitMQ, enabling responsive order updates, dynamic inventory tracking, and real-time customer support.\nDeveloped frontend applications using React (18), Vue 3, and Angular, enhanced with TypeScript, Redux Toolkit, and Tailwind CSS, delivering fast, responsive user experiences on both web and mobile platforms.\nLeveraged MongoDB, PostgreSQL, Redis, and Cassandra for distributed data storage, ensuring fast, fault-tolerant data access for high-traffic e-commerce workflows and caching frequently accessed resources for performance gains.\nIntegrated AI/ML-based recommendation engines using scikit-learn, LightGBM, and TensorFlow to personalize product listings, optimize search relevance, and improve conversion rates based on real-time behavioral data.\nImplemented Redis caching for product metadata, shopping cart sessions, and search results, significantly improving application responsiveness and reducing read pressure on databases.\nImplemented feature flags and blue-green deployments using LaunchDarkly and Kubernetes namespaces, enabling controlled rollouts, A/B testing, and risk mitigation during major platform updates.\nCreated responsive, SEO-friendly e-commerce UIs using Next.js, Vue 3 + Nuxt, and HTML5/CSS3, optimized for mobile-first engagement and accessibility compliance (WCAG 2.1).\nBuilt secure payment workflows integrated with Stripe, PayPal, and Razorpay, applying tokenized transactions and PCI-compliant handling of sensitive data.\nApplied role-based access control (RBAC) and OAuth 2.0 for secure customer and admin access, ensuring GDPR compliance and user data protection throughout the platform.\n"
+    }
+  ],
+  "skills": "Programming Languages: Python, SQL \nMachine Learning Frameworks: Pandas, PySpark, Scikit-learn, MLFlow \nCI/CD Tools: GitHub Actions, Jenkins \nAPI Technologies: Flask, FastAPI \nCloud Platforms: AWS, Azure, GCP \nContainerization: Docker, Kubernetes \nMLOps Frameworks: Kedro, Airflow, Hyperopt, Optuna \nMonitoring Tools: Prometheus, Grafana, Tableau \nMiscellaneous: Redis, Apache Kafka, Terraform, PowerBI \n",
+  "apply_company": "DCG",
+  "method": "Tymon"
+}

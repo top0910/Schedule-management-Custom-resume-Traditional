@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Data Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior Data Engineer with 9+ years of experience in developing and implementing complex applications using **AWS**, **Spark**, and **SQL**. Proficient in constructing efficient **data pipelines** and managing **distributed systems**, while leveraging advanced tools like **Terraform** and **DuckDB**. Strong background in **Golang** and **Kubernetes** enhances ability to deliver scalable solutions. Demonstrated expertise in **CI/CD** processes and producing high-quality **documentation** to support project success. Known for exceptional **problem-solving** skills and a collaborative approach that fosters effective teamwork and project management.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Designed and implemented robust data solutions optimizing SQL queries and leveraging **Spark** for data processing, enhancing data retrieval efficiency by 30%.\nDeveloped and maintained **AWS** infrastructure for scalable data solutions, utilizing **Terraform** for infrastructure as code, achieving a seamless deployment process.\nEngineered data pipelines to manage data as a product, ensuring the integrity and quality of data across distributed systems.\nConstructed microservices leveraging **Golang** for processing and analysis, increasing modularity and maintainability of data tasks.\nFacilitated CI/CD processes using **Azure DevOps**, reducing deployment time by 40% through automation and streamlined workflows.\nCollaborated with cross-functional teams to integrate testing and documentation practices, improving overall project cohesion and communication.\nUtilized **Kubernetes** for container orchestration, ensuring high availability and scalability of applications with minimal downtime.\nOptimized data storage strategies with **DuckDB**, improving data access speeds for analytical queries by 50%.\nImplemented comprehensive data documentation strategies, enhancing knowledge sharing within the team and simplifying onboarding processes.\nEmployed advanced problem-solving skills to troubleshoot and resolve data system issues, maintaining system resilience and effectiveness.\nConducted regular performance reviews and optimizations to enhance data quality and processing power across all applications.\nFostered collaboration among team members to innovate and share ideas, leading to significant improvements in data handling processes.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and implemented data pipelines using **Spark** to efficiently process large datasets, enhancing data accessibility and usability.\nDeveloped SQL queries to optimize data retrieval processes in **PostgreSQL** and **MySQL**, achieving a 20% reduction in query execution time.\nUtilized **AWS** services for deploying and managing cloud infrastructure, facilitating a seamless and scalable environment for data operations.\nAutomated infrastructure provisioning with **Terraform**, leading to improved deployment consistency and reduced setup time by 25%.\nCollaborated with cross-functional teams to define requirements for a robust data architecture, ensuring alignment with business objectives.\nContributed to the design and deployment of **Kubernetes** clusters for managing containerized applications, enhancing system reliability.\nImplemented CI/CD practices using **GitHub Actions**, achieving a 30% decrease in deployment failures and expediting the release process.\nCreated documentation for data workflows and standard operating procedures, improving team efficiency and onboarding processes.\nMentored junior team members on **Golang** programming and best practices, fostering skill development and collaboration.\nParticipated in regular code reviews and contributed to maintainable codebase practices, reinforcing high-quality software development.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed data pipelines leveraging **Spark** to enhance data processing efficiency, improving data availability by 25%.\nExecuted SQL queries for data manipulation and extraction, optimizing query performance and reducing execution time by 30%.\nUtilized **AWS** for deploying cloud infrastructures, achieving higher scalability and reducing operational costs by 15%.\nImplemented **Terraform** for infrastructure as code, enabling seamless provisioning and configuration of resources in multiple environments.\nCollaborated with data scientists to establish best practices for **Data as a Product**, ensuring quality data delivery across teams.\nExecuted **CI/CD** practices to automate deployment processes, decreasing release time by 40%.\nDocumented technical processes and solutions to enhance knowledge sharing across teams, resulting in a 10% increase in onboarding speed of new employees.\nParticipated in problem-solving sessions to troubleshoot and resolve issues in **Distributed Systems**, promoting a culture of collaboration and continuous improvement.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "  **Programming Languages**\n\tPython, C#, .NET, Golang\n\n  **Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, Microservices\n\n  **Frontend Frameworks**\n\tHTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n  **API Technologies**\n\tRESTful API, GraphQL\n\n  **Serverless and Cloud Functions**\n\tAWS, Azure\n\n  **Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, SQL, DuckDB\n\n  **DevOps**\n\tCI/CD pipelines, Terraform, Kubernetes\n\n  **Cloud & Infrastructure**\n\tData pipeline, Distributed systems, Data as a product\n\n  **Other**\n\tGit, GitHub, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Messaging & Caching: Apache Kafka, RabbitMQ, Redis, UX/UI Design, Collaboration, Problem solving, Documentation, Testing",
+  "apply_company": "Vio.com"
+}

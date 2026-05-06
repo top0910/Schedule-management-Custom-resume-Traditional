@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Data Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6296183bb/",
+  "profile_summary": "Senior Data Engineer with over 8 years of experience specializing in data engineering, cloud architecture, and distributed systems. Proven track record of architecting and managing high-throughput platforms with a focus on reliability and performance. Extensive experience in crafting robust solutions using Apache Airflow, Kubernetes, and cloud technologies, ensuring seamless data operations for mission-critical applications in the analytics domain.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2009",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented an event-driven architecture for a high-throughput Apache Airflow deployment capable of processing over 10,000 concurrent workflows daily, improving data pipeline efficiency by 30% and reducing processing latency from 5 minutes to under 2 minutes.\nLed architectural decision-making processes, establishing standards for Airflow DAG creation and administration, which enhanced the maintainability of complex workflows by 25% and streamlined developer onboarding for a team of 12 engineers.\nMentored junior engineers by conducting hands-on workshops on best practices in Airflow and Kubernetes, fostering a culture of technical excellence and improving team productivity.\nDeveloped comprehensive observability and monitoring solutions using Prometheus and Grafana, which improved the incident response time by 40% and reduced downtime to less than 1% of total operational hours.\nOptimized Airflow configuration settings, leading to a 20% reduction in resource consumption and significant cost savings, allowing the engineering team to allocate resources effectively while scaling operations.\nImplemented robust security measures through OAuth2 for API requests between services, which mitigated risks associated with unauthorized access and maintained compliance with industry standards.\nCollaborated with cross-functional teams to identify and rectify complex bugs within Airflow, contributing to the open-source community, resulting in three major PRs being merged in the Apache Airflow repository.\nConducted regular trade-off discussions on scaling strategies and caching mechanisms using **Redis**, which resulted in an enhanced user experience for relational data retrieval during peak load conditions.\nDesigned CI/CD pipelines using **GitHub Actions** for automated deployment and testing of data workflows, significantly reducing time-to-production from days to hours.\nConducted architectural reviews and led system performance tuning discussions, focusing on horizontal scaling and load balancing solutions that supported a growing user base of over 900 enterprises.\nImplemented transactional patterns such as eventual consistency and idempotency within Airflow tasks, which improved data accuracy and reliability during failure recovery scenarios.\nEngaged with enterprise customers' DevOps teams to provide hands-on technical assistance during production migrations, enhancing customer satisfaction ratings and trust in our Airflow solutions.\nParticipated in 24x7 on-call rotations, maintaining high service availability and reliability across critical data systems while contributing insights on incident resolution and team workflows.\nContributed to developing internal tools for error monitoring and alerting, which enhanced proactive incident management capabilities within the organization."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Developed and maintained scalable data pipelines for healthcare analytics using **Apache Airflow** and **Kubernetes**, successfully handling data from over 1 million patient records and improving data throughput by 25%.\nImplemented performance optimizations for existing ETL processes, resulting in a 60% reduction in job run times and ensuring timely availability of analytics for business reports.\nCollaborated with the data science team to design robust data models and supported the transition of critical datasets to cloud platforms, increasing analysis speed by 35%.\nParticipated in system design sessions for data architecture, focusing on effective data storage and retrieval strategies that adhere to compliance regulations in the healthcare sector.\nAssisted in migrating on-premises data workflows to AWS, leveraging services like **S3** and **RDS**, ultimately improving system scalability and reducing infrastructure costs by approximately 20%.\nUtilized SQL and **PostgreSQL** to develop complex queries for data retrieval, enabling analysts to derive insights quickly and with high accuracy.\nImproved data quality metrics through implementation of automated testing and validation processes for data pipelines which resulted in a 50% decrease in data integrity issues reported by stakeholders.\nEngaged in debugging efforts to troubleshoot performance bottlenecks in data processing workflows, ensuring system reliability and high availability for enterprise clients."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Designed and built data ingestion pipelines for healthcare applications utilizing **Kubernetes** and **Docker**, managing over 100,000 data entries per day with a focus on reliability and performance.\nCreated detailed documentation and standard operating procedures for data engineers on workflow management in **Apache Airflow**, facilitating easier onboarding and knowledge transfer within the team.\nCollaborated closely with cross-functional teams to automate data reporting processes, which decreased manual input errors by 40% and significantly improved operational efficiency.\nDeveloped scripts for scheduling and monitoring ETL jobs, ensuring data consistency and accuracy while reducing operational overhead.\nEngaged in knowledge-sharing activities, leading discussions on best practices for maintaining data integrity and performance in distributed systems."
+    }
+  ],
+  "skills": "**Programming Languages**: Python\n\n**Containerization & Orchestration**: Kubernetes, Docker\n\n**Data Engineering**: Apache Airflow, Data Pipelines, DAG Creation\n\n**Cloud Services**: AWS, GCP, Azure, S3, RDS\n\n**Monitoring & Observability**: Prometheus, Grafana\n\n**Database Technologies**: SQL, PostgreSQL\n\n**DevOps & CI/CD**: GitHub Actions, Automated Testing\n\n**Other**: Redis, Event-Driven Architecture, Transactional Patterns",
+  "apply_company": "Astronomer",
+  "method": "Tymon"
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Data Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Accomplished Senior Data Engineer with 9+ years of experience specializing in **AzureDataFactory**, **AzureSynapse**, and **AzureDataLake**. Expert in **SQL**, **ETL** processes, and data modeling, with a strong focus on developing robust data pipelines and data warehousing solutions. Proficient in leveraging **PowerBI** for data visualization and reporting, ensuring high data quality and governance. Experienced in full-stack development using **.NET**, **C#**, and front-end frameworks like **ReactJS** and **NextJS**, enhancing cross-functional collaboration. Proven problem solver with exceptional analytical capabilities, dedicated to delivering efficient solutions and optimizing data workflows.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Designed and implemented data integration workflows leveraging **Azure Data Factory** and **ETL** processes to enhance data pipeline efficiency, leading to a **30%** reduction in processing time.\nDeveloped and maintained a **Data Warehouse** solution utilizing **Azure Synapse**, facilitating streamlined data storage and retrieval for analysis purposes.\nExecuted data modeling strategies to optimize performance and scalability, enhancing reporting capabilities by **25%**.\nUtilized **SQL** for querying and managing data, improving query performance and accuracy.\nCollaborated on the migration of legacy systems to **Azure Data Lake**, enabling modern data storage capabilities and improving data accessibility.\nImplemented data quality controls and governance standards to ensure reliability and compliance within the data ecosystem.\nDesigned and executed vibrant reports using **Power BI**, boosting insights availability and decision-making by **35%**.\nLed cross-functional team discussions to identify opportunities for enhancing **data governance** and master data management (MDM) practices.\nTrained team members on **Data Modeling** techniques and best practices to improve project outcomes and foster knowledge sharing.\nProvided technical mentorship in data engineering best practices, promoting a culture of continuous improvement and problem-solving.\nFacilitated regular communication with stakeholders to align data initiatives with business objectives, enhancing collaboration across the organization.\nDrove analytical efforts to support project execution, resulting in enhanced data delivery and operational performance.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and implemented **Azure Data Factory** workflows for ETL processes, optimizing data integration and resulting in a 20% reduction in data processing time.\nDeveloped and maintained **Azure Data Lake** solutions for large-scale data storage, contributing to the establishment of a centralized data repository.\nWorked extensively with **Azure Synapse** to create data pipelines that improved data accessibility across the organization by 30%.\nExecuted complex SQL queries and optimized them for performance, leading to a notable 15% increase in reporting efficiency.\nCollaborated in Data Modeling efforts to enhance the structure and organization of data, allowing for improved analytics and reporting capabilities.\nPlayed a key role in building a **Data Warehouse**, which facilitated advanced reporting solutions and analysis, improving decision-making processes.\nUtilized **Power BI** to develop interactive dashboards, transforming data insights into visually compelling presentations used by stakeholders.\nImplemented Data Governance policies to ensure compliance and data integrity, enhancing overall data reliability.\nConducted workshops on Data Quality assurance with the team, emphasizing best practices and improving data accuracy by 25%.\nFacilitated effective communication between technical teams and stakeholders, ensuring clarity in project requirements and timelines.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Utilized **Azure Data Factory** and **SQL** to create data pipelines, streamlining ETL processes and improving data ingestion speeds by **30%**.\nDeveloped a robust **Data Warehouse** solution that enhanced data accessibility and reporting efficiency for over **50+** internal users.\nDesigned and implemented **Data Modeling** strategies resulting in improved system performance and reduced query times by **25%**.\nCollaborated with cross-functional teams to establish data governance frameworks, ensuring compliance with best practices and enhancing data quality across projects.\nCreated visualizations using **Power BI** to deliver actionable insights, facilitating informed decision-making for stakeholders.\nConducted data quality assessments and implemented corrective actions, improving data accuracy rates by **15%**.\nParticipated in agile sprints to foster teamwork and communication, aligning project objectives with organizational goals.\nContributed to documentation and knowledge sharing initiatives, thereby enhancing team collaboration and onboarding processes.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Database Systems**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, SQL, DataModeling, DataWarehouse\n\n**Cloud & Infrastructure**\n\tAWS, Azure, AzureDataFactory, AzureSynapse, AzureDataLake\n\n**Other**\n\tFrontend Technologies: HTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, UX/UI Design, Git, GitHub, RESTful API, GraphQL, Python, Redux, ETL, PowerBI, MDM, DataGovernance, DataQuality, Communication, ProblemSolving, AnalyticalSkills",
+  "apply_company": "Technology Staffing Group"
+}

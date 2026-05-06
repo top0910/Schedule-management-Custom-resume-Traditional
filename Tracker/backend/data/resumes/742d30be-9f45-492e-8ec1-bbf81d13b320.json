@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Network Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Network Engineer with 9+ years of experience specializing in high-performance **networking** solutions. Proficient in **firewall** management, **Cisco** routing and switching technologies, and **VMware** virtualization. Proven track record in leveraging **PowerShell**, **Python**, and **Bash** for automation and efficiency enhancements. Expertise in **Ansible** and **Terraform** for infrastructure as code deployments. Adept at implementing **ITIL** practices and managing **incident**, **problem**, and **change management** effectively. Strong collaboration skills with a focus on team development and communication to ensure seamless project execution and reliability.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Network Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Implemented high-level networking solutions utilizing **Cisco** and **Firewall** technologies to enhance organizational security and reliability.\nDesigned and maintained **VMware** environments to optimize resource utilization and virtualization strategies.\nAutomated network operations using **PowerShell** scripts, improving efficiency by 30% and contributing to incident management processes.\nDeployed **Ansible** and **Terraform** for configuration management, increasing deployment consistency across network infrastructure.\nConducted regular performance tuning and optimization of network systems, resulting in a 25% reduction in latency incidents.\nCollaborated on **ITIL** best practices for change management, improving service delivery and operational stability.\nLed troubleshooting efforts using **Python** scripts to analyze and resolve critical networking issues, enhancing system uptime by 40%.\nDeveloped documentation for network layouts and processes, aiding in onboarding and knowledge transfer within the team.\nParticipated in regular network assessment and problem management processes to identify and mitigate potential vulnerabilities.\nFacilitated communication and teamwork across departments to ensure seamless project execution and incident response.\nConsistently evaluated and implemented improvement strategies within the networking realm, enhancing overall service reliability.\nProvided training and mentorship to junior engineers, promoting flexibility and growth within the technical team.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Configured and maintained network security using **Cisco** routers and **Palo Alto** firewalls, ensuring robust protection against unauthorized access.\nImplemented virtualization solutions with **VMware** to optimize resource allocation and enhance system reliability, resulting in a 20% cost reduction.\nAutomated network configuration and management tasks using **PowerShell**, streamlining operations and reducing manual errors by **30%**.\nDeveloped infrastructure as code (IaC) solutions using **Terraform**, enabling consistent and repeatable environments for deployment.\nLed incident management processes, effectively resolving **95%** of network issues within the first hour of detection.\nConducted periodic network performance assessments and capacity planning, enhancing overall service reliability and user satisfaction.\nCollaborated with IT teams on change management initiatives to ensure seamless implementation of network upgrades.\nDocumented network architectures, configurations, and troubleshooting steps, facilitating knowledge sharing and onboarding for new team members.\nTrained junior engineers on networking principles and troubleshooting techniques, improving overall team competency.\nParticipated in ITIL-based service improvement initiatives, leading to a **40%** decrease in recurring network problems.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Managed networking infrastructure utilizing **Cisco** and **VMware** technologies, ensuring high availability and reliability for all systems.\nImplemented firewall configurations to enhance security protocols and protect sensitive data, minimizing the risk of breaches.\nUtilized **PowerShell** and **Bash** scripting for automation tasks, resulting in a 30% reduction in time spent on routine maintenance and monitoring.\nDeveloped and executed incident management processes, improving response times and reducing system downtimes by 25%.\nCollaborated with cross-functional teams to address problem management tasks, effectively resolving key issues impacting network performance.\nConducted training sessions on **ITIL** practices and change management procedures, fostering a culture of continuous improvement and knowledge sharing.\nEngaged in lifecycle management of network assets, ensuring timely updates and optimizing resource allocation across projects.\nMaintained documentation for networking configurations and procedures, enhancing communication and standardization within the team.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Networking**\n\tNetworking, Firewall, Cisco, VMware\n\n**Programming Languages**\n\tHTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS, NodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices, Python, Bash\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\tAWS, Azure\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tCI/CD pipelines, Ansible, Terraform\n\n**Cloud & Infrastructure**\n\tAWS, Azure, VMware\n\n**Other**\n\tUX/UI Design, Git, GitHub, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Solidity, Ether.js, Web3.js, Ethereum, ITIL, Palo Alto, Fortinet, Incident Management, Problem Management, Change Management, Virtualization, Routing, Switching, Lifecycle Management, Communication, Reliability, Teamwork, Flexibility",
+  "apply_company": "indivHR - We 💚 IT Recruiting"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Software Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in building scalable, high-volume, low-latency backend services. Demonstrated expertise in designing and architecting distributed systems and high-throughput platforms. Proven track record in leading development efforts in real-time location technologies for web and mobile applications, emphasizing operational excellence and system reliability in the mapping domain.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented an event-driven architecture for a real-time location platform that handled over 10 million requests per second, ensuring seamless user experiences across 4 million registered developers.\nLed architectural decisions that optimized system scalability, securing an SLA of 99.99% uptime through automated testing and robust deployment pipelines.\nMentored a team of 8 engineers, fostering a culture of knowledge sharing and professional growth, which improved the onboarding process time by 30%.\nOrchestrated the integration of CI/CD using **GitHub Actions** and monitored the system's health with tools like **Prometheus** and **Grafana**, reducing deployment errors by 40%.\nImplemented caching strategies using **Redis** to minimize latency to below 100ms during peak hours, significantly enhancing user experience for map rendering.\nDeveloped and enforced security protocols by implementing OAuth2 for API gateways, addressing vulnerabilities and reducing potential data exposure risk by 70%.\nArchitectured the data processing layer to utilize **Kafka** for a real-time event stream, improving data ingestion speeds which supported the dynamic updating of maps reflecting the most recent global events.\nEngineered transactional patterns like CQRS and Saga to ensure consistent data transactions across distributed services, improving operational stability during system load spikes.\nCollaborated with cross-functional teams to define product roadmaps and prioritize features based on customer feedback, raising customer satisfaction scores by 25%.\nEstablished observability best practices, such as distributed tracing and structured logging, to quickly identify and resolve incidents, decreasing issue resolution time by 50%.\nDefined and upheld architectural standards and best practices among the engineering teams, which enhanced code quality and facilitated a faster release cycle by 20%.\nImplemented Infrastructure as Code using **AWS CloudFormation** for provisioning and managing cloud resources, ensuring consistency across development environments.\nFacilitated tradeoff discussions around system performance and cost effectiveness, leading to the adoption of multi-tiered architecture which reduced operational costs by 15%.\nOptimized database indexing and partitioning strategies in **Amazon RDS**, significantly improving query performance during high-load scenarios.\nConducted design reviews and code audits, enhancing code maintainability and knowledge transfer across teams, contributing to a culture of continuous improvement."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Contributed to the design and development of backend services for a healthcare application that processed over 5 million data records daily, ensuring efficient and timely access to critical patient information.\nWrote optimized Python backend services with **Flask** that improved data retrieval times by 40%, facilitating seamless integration with front-end applications and enhancing user satisfaction.\nImplemented RESTful API endpoints that supported idempotency and versioning, enabling the application to adapt to future changes without breaking existing functionalities.\nEngaged in cross-team collaborations with frontend engineers to deliver feature enhancements, which increased user engagement metrics by over 30%.\nMonitored system performance using **AWS CloudWatch**, actionable metrics reduced latency issues and decreased downtime by identifying bottlenecks proactively.\nExecuted test-driven development methodologies to ensure high quality code delivery, leading to a reduction in production bugs by 25% and improving overall application stability.\nMigrated legacy systems to microservices architecture for better maintainability and scalability, resulting in a 50% reduction in deployment cycles.\nReviewed pull requests and mentored junior developers, fostering knowledge sharing that improved team productivity and morale.\nCollaborated on the usage of **Docker** for containerization, streamlining the development workflow and improving consistency across various environments.\nSelected appropriate databases and caching mechanisms tailored to the application requirements, enhancing both performance and data accessibility across the system."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Participated in the development of an internal tool for system monitoring which aggregated logs from disparate service instances, enabling real-time analytics that improved incident response times.\nWrote well-defined APIs that allowed seamless data sharing within a healthcare platform, facilitating interoperability between services and increasing overall system efficiency.\nAssisted in code reviews and validation processes, ensuring adherence to industry standards and promoting a culture of quality within the development team.\nUtilized version control systems effectively to manage codebase changes, providing stability and traceability to development efforts.\nEngaged in agile development methodologies, contributing to sprint planning, daily stand-ups, and retrospectives that enhanced team communication and project transparency."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, NodeJs, TypeScript\n\n**API Technologies**: RESTful APIs, OAuth2, WebSocket\n\n**Cloud & Infrastructure**: AWS (CDK, ECS, Step Functions, Lambda, S3), Docker, Kubernetes\n\n**Databases**: Amazon RDS, Redis\n\n**DevOps**: GitHub Actions, Continuous Integration, Infrastructure as Code\n\n**Messaging Tech**: Kafka, RabbitMQ\n\n**Observability Tools**: Prometheus, Grafana, AWS CloudWatch\n\n**Testing Strategies**: Unit Testing, Integration Testing\n\n**Architectural Strategies**: Microservices, Event-driven Architecture, CQRS, Saga",
+  "apply_company": "Mapbox",
+  "method": "Tymon"
+}

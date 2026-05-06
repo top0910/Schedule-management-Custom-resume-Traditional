@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Software Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in distributed systems and high-throughput platforms. Expertise in designing and implementing large-scale architectures, particularly in the context of private and hybrid cloud infrastructures. Owner of architectural decisions and trade-offs, focusing on performance optimization and system reliability across various projects. Adept at collaborating with cross-functional teams to drive technological innovation in the software development life cycle.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and developed a robust, fault-tolerant backup architecture for a private cloud solution, enhancing data restore capabilities for large enterprises managing 100s of TB of database information. This system reduced backup restoration time by 50% under peak loads, ensuring minimal downtime during critical business operations.\nImplemented **microservices** using **Java** to manage backup operations for billions of transactions daily. This architecture allowed scaling to support a growing user base while maintaining data consistency and integrity.\nLed the migration of legacy backup processes to a modern **event-driven architecture**, introducing **Kafka** for message queuing, which improved throughput by 30% while enabling real-time data processing and analytics.\nIntegrated **Redis** as a caching layer, optimizing API response times and reducing backend load during peak user interactions. This implementation facilitated a seamless user experience and significantly lowered resource consumption.\nEstablished continuous integration and deployment pipelines using **Jenkins**, which automated testing and deployment processes, reducing deployment times by 40% and improving overall code quality.\nMentored junior engineers in best practices related to system design and architecture, fostering a culture of knowledge sharing and technical growth within the team.\nSpearheaded discussions on architectural trade-offs, balancing cost and performance during the design phases that resulted in a significant reduction in operational expenses without sacrificing system reliability.\nConducted performance tuning workshops that improved system latency, achieving consistent response times under heavy load conditions, thus enhancing end-user satisfaction.\nDeveloped monitoring and observability solutions using **Prometheus** and **Grafana** to visualize system performance, leading to a 20% decrease in unresolved incidents and faster incident resolution times.\nImplemented security measures that included OAuth2 for user authentication and encrypted communications between services, mitigating risks of data breaches and enhancing application security posture.\nCollaborated with product and design teams to translate user requirements into technical specifications, ensuring alignment between product vision and architectural capabilities.\nContributed to the development of **API Gateway** capabilities that made inter-service communication efficient, improving overall system resilience and reliability through versioned and idempotent API designs.\nDrove initiatives for database sharding and indexing strategies, which improved query performance and scalability across distributed data environments, and facilitated horizontal scaling for growing datasets.\nDeveloped transaction patterns such as **CQRS** and Saga to ensure data consistency and reliability under varying system loads, significantly enhancing the robustness of backup operations.\nParticipated in cross-team efforts to refine data redundancy strategies, ensuring all critical data was backed up securely and could be recovered quickly when needed, thereby increasing reliability during system failures."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Engineered scalable healthcare applications that processed large datasets, enabling critical decision-making for patient care by incorporating high-performance **Java** services interacting with **MongoDB** databases.\nLed a cross-functional team to successfully implement a patient management system that improved clinical workflow by 30%, ensuring rapid access to patient data through optimized architecture and user-friendly interfaces.\nAdopted **Docker** and **Kubernetes** to containerize applications, significantly improving deployment consistency and reducing infrastructure costs by 20% through resource optimization in a cloud environment. \nImplemented advanced search features in patient records management using **ElasticSearch**, increasing search speed by 40% and enhancing the usability for healthcare professionals.\nCollaborated closely with QA teams to develop automated testing frameworks that decreased bugs in production by 25%, ensuring enhanced application reliability and user trust in healthcare IT solutions.\nSupported the development of RESTful APIs that adhered to best practices, ensuring idempotency and effective error handling, which simplified integration for third-party services.\nFacilitated training workshops for team members on best development practices, promoting a culture of continuous improvement and technical excellence across the engineering organization."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of a healthcare information system allowing real-time access to patient data, thus improving operational efficiency by 15%. Utilized **JavaScript** for frontend development and integrated backend services using **Node.js**.\nParticipated in system design discussions to address scalability issues, ensuring the application could handle increased user loads without compromising performance.\nEngaged in code reviews and pair programming sessions that enhanced team collaboration, resulting in a 20% improvement in code quality and knowledge sharing among engineers.\nImplemented performance monitoring techniques that identified bottlenecks in the application's architecture, leading to targeted optimizations that improved load times by 25% under peak usage scenarios.\nDeveloped unit and integration tests to ensure reliability and maintainability of code, reducing regression issues and promoting a higher standard of software delivery."
+    }
+  ],
+  "skills": "**Programming Languages**: Java, Go, Javascript, C#\n**Backend Frameworks**: Microservices, Docker, Kubernetes, Node.js\n**Database Technologies**: MongoDB, Redis, ElasticSearch\n**API Technologies**: RESTful Services, API Gateway, OAuth2\n**DevOps Tools**: Jenkins, Prometheus, Grafana\n**Cloud & Infrastructure**: AWS, Azure, Private Cloud Solutions\n**Other**: Event-driven Architecture, CQRS, Saga Patterns, System Design",
+  "apply_company": "MongoDB",
+  "method": "Tymon"
+}

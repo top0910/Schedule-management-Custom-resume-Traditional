@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Scala Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Scala Engineer with over 9 years of extensive experience in developing high-performance applications using **Scala**, **GCP Dataflow**, **BigQuery**, **Pub/Sub**, and **Cloud Functions**. Proficient in data engineering and implementing robust solutions leveraging **Apache Beam** and **functional programming** techniques. Demonstrated ability to utilize **Docker**, **Kubernetes**, and **Terraform** for efficient deployment and orchestration. Adept at collaborating cross-functionally to lead development projects and solve complex problems, ensuring on-time delivery and optimized performance. Strong skills in **Apache Spark**, **Node.js**, and **Python**, with a solid understanding of NoSQL and time-series databases for comprehensive data management.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Scala Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Utilized **Scala** for developing scalable and efficient data processing applications, enhancing performance by 30%.\nEngineered data pipelines on **GCP Dataflow**, enabling real-time data processing and reducing latency by 25%.\nLeveraged **BigQuery** for advanced data analytics, improving reporting speed by 40% through optimized queries.\nImplemented **Pub/Sub** for reliable message delivery in distributed systems, achieving improved system resilience.\nDesigned Cloud Functions to trigger real-time data processing, accelerating response times in applications by 35%.\nAdopted **Apache Beam** for unified batch and streaming data processing, streamlining workflows and reducing complexity.\nApplied **Docker** for containerizing applications, thus enhancing deployment consistency across environments.\nMaintained orchestration of containerized applications using **Kubernetes**, optimizing resource management.\nUtilized **Terraform** for infrastructure as code, facilitating easier provisioning and management of cloud resources.\nEmployed **Node.js** for backend services that support high concurrency, improving application throughput.\nIntegrated **Python** for scripting and automation tasks, enhancing operational efficiencies across data workflows.\nExecuted data engineering best practices in collaboration with cross-functional teams, solving complex problems and effective communication.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and implemented data processing systems using **Scala** and **Apache Beam** for efficient data transformation and flow, improving data processing times by **20%**.\nDeveloped and managed scalable data workflows on **GCP Dataflow** integrated with **BigQuery**, enhancing analytical capabilities and query performance by **15%**.\nImplemented messaging solutions with **Pub/Sub** to facilitate data streaming and event-driven architectures, resulting in reduced latency in data availability.\nCreated and deployed **Cloud Functions** to automate backend processes and improve system responsiveness by **25%**.\nUtilized **Docker** for containerization of microservices, enhancing deployment consistency and environment reproducibility.\nOrchestrated containerized applications using **Kubernetes**, providing efficient resource management and scaling capabilities across services.\nExecuted infrastructure as code using **Terraform** to streamline deployment processes, reducing setup time by **30%**.\nEngaged in effective communication with stakeholders to gather requirements and align developments with business objectives, ensuring timely deliveries.\nUtilized **functional programming** principles to write clean, maintainable code, improving code quality and reducing bugs by **40%**.\nConducted team mentoring sessions to enhance problem-solving skills among peers, resulting in improved team performance metrics.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed data processing solutions using **Scala**, enhancing data manipulation capabilities for real-time analytics.\nImplemented **GCP Dataflow** for stream processing, improving data flow efficiency by 30% in internal systems.\nIntegrated **BigQuery** for optimized querying of large datasets, reducing query execution time by **50%**.\nUtilized **Pub/Sub** for reliable message delivery, ensuring smooth communication between microservices.\nDesigned and developed **Cloud Functions** to automate data pipelines, significantly reducing manual processing time.\nApplied **Terraform** to manage infrastructure as code, streamlining environment setup and versioning.\nFacilitated team collaboration through effective **communication** and **problem-solving** workshops, enhancing project delivery and performance.\nParticipated in code reviews and implemented **Docker** for containerization, ensuring consistent development environments.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tScala, Python, JavaScript, TypeScript, C#, .NET\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, Microservices\n\n**Frontend Frameworks**\n\tHTML, CSS, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\tCloud Functions, AWS, Azure, CI/CD pipelines\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, NoSQL, time-series databases\n\n**DevOps**\n\tDocker, Kubernetes, Terraform\n\n**Cloud & Infrastructure**\n\tGCP Dataflow, BigQuery, Pub/Sub, Apache Beam, data engineering, Apache Spark\n\n**Other**\n\tUX/UI Design, Git, GitHub, Redux, NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Apache Kafka, RabbitMQ, Redis, functional programming, communication, problem-solving, Airflow, Akka Streams",
+  "apply_company": "Beyond"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Software Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Software Engineer with over 8 years of backend engineering experience specializing in high-throughput, high-availability distributed systems. Expert in system design and performance optimization for mission-critical infrastructures, delivering fault-tolerant and observable solutions that scale horizontally. Proven ability to lead architectural decisions and mentor engineering teams, ensuring alignment with customer SLAs and operational efficiencies across diverse domains including e-commerce, finance, and AI.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented a high-availability scraping API serving over 100 million requests per month, achieving a 99.9% uptime by leveraging distributed tracing and automated throttling techniques.\nLed architectural tradeoff discussions which resulted in a robust async execution system that seamlessly handles millions of concurrent tasks, improving throughput by 40% under high loads.\nDeveloped self-healing mechanisms in the scraping platform that adapt to evolving anti-bot systems, reducing failure rates by 30% through automated retries and graceful degradation strategies.\nOptimized data ingestion and processing pipelines using **Kafka** and **Redis**, enabling efficient routing and queuing of billions of data points with sub-second latency under peak traffic conditions.\nImplemented comprehensive monitoring and observability solutions using **Prometheus** and **Grafana**, enhancing incident response times by 50% and driving proactive improvements in service reliability.\nMentored a team of 6 engineers on distributed systems best practices, improving overall code quality and engineering standards as recognized in multiple design reviews.\nOwned scheduling infrastructure for dynamic workflows including recurring tasks and user-triggered events, maximizing resource efficiency across multi-cloud deployments.\nDefined SLAs for API performance and job processing, ensuring adherence to strict operational guidelines and significantly enhancing billing accuracy.\nSpearheaded post-mortem analyses and led incident response teams, deriving actionable insights that informed subsequent architectural enhancements.\nContributed to major architectural improvements, such as implementing API Gateway patterns to manage traffic loads while maintaining versioning and security via **OAuth2**.\nCollaborated closely with C-suite executives to align technical priorities with business goals, fostering a culture of transparency and direct impact on customer satisfaction rates.\nDrove the adoption of containerization strategies with **Docker** and **Kubernetes**, leading to improved deployment processes and minimized downtime during upgrades.\nRefined data retention and consistency strategies in line with evolving business requirements, ensuring compliance and performance across distributed databases.\nIncorporated logging practices using **OpenTelemetry**, significantly enhancing the ability to trace issues and understand system behavior under various operational conditions.\nStreamlined CI/CD pipelines with **GitHub Actions**; reduced deployment times for new features by 60% while ensuring compliance with architectural standards."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Engineered a modular application that served a high-availability healthcare platform, enabling the processing of sensitive data for thousands of active users in real-time leading to a significant improvement in patient care outcomes.\nContributed to system design decisions that emphasized data consistency and integrity while also minimizing latencies during peak service hours, achieving an impressive transaction completion rate of over 98%.\nDesigned asynchronous messaging patterns utilizing **RabbitMQ** to ensure reliable task processing and reduce bottlenecks, ultimately improving system throughput by 25%.\nPlayed a pivotal role in developing detailed testing strategies leveraging unit and integration tests to ensure service reliability under varying loads, leading to a significant reduction in post-release incidents.\nCollaborated with leading healthcare providers to evaluate architectural decisions against regulatory compliance, facilitating seamless data flows while systematically ensuring information security and patient confidentiality.\nEnhanced microservices’ deployment strategies using **AWS ECS**, ensuring better resource allocation across services and streamlined operations; resulted in direct cost savings of 20% annually.\nParticipated in code reviews and knowledge-sharing sessions that fostered a collaborative coding environment, ultimately reducing average code complexity metrics as measured by sonar tools.\nProvided technical leadership in troubleshooting critical incidents impacting product availability; executed root cause analyses that informed subsequent architectural refinements."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Developed a robust set of backend services for a healthcare application focusing on patient data management and interactions while ensuring compliance with local health regulations leading to improved user trust.\nImplemented caching solutions using **Redis**, achieving an average response time of less than 250 ms during peak usage hours which optimized user interaction significantly.\nContributed to the design of APIs with a focus on security and scalability, allowing endpoint management for over 15,000 active users while ensuring secure data exchange through implemented **OAuth2** standards.\nExecuted detailed user acceptance testing strategies, enhancing the product's reliability and reducing incident reports by streamlining the feedback integration process.\nAssisted in the migration of legacy services to a microservices architecture, meaningfully reducing load times and enhancing the platform's ability to scale during unpredictable traffic peaks.\nParticipated in cross-functional teams to assess user requirements, informing architecture design that met both technical and business needs, leading to improved stakeholder satisfaction."
+    }
+  ],
+  "skills": "Programming Languages: Go, Python, Java\n\nBackend Frameworks: Spring, Express\n\nAPI Technologies: REST, GraphQL, gRPC\n\nCloud & Infrastructure: AWS (EC2, ECS, RDS, S3), GCP\n\nDevOps: Docker, Kubernetes, GitHub Actions, Jenkins, Terraform\n\nMessaging Technology: Kafka, RabbitMQ, BullMQ\n\nDistributed Systems: Microservices, CQRS, Saga\n\nObservability: Prometheus, Grafana, OpenTelemetry\n\nDatabases: MySQL, PostgreSQL, Redis",
+  "apply_company": "ZenRows",
+  "method": "Tymon"
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Operations Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Operations Engineer with 9+ years of experience in implementing CI/CD pipelines and managing Infrastructure as Code to enhance application deployment and operational efficiency. Proficient in Automation and Monitoring strategies, ensuring robust solutions are deployed while maintaining high security standards. Skilled in troubleshooting and incident management, adept at minimizing downtime and optimizing performance. Strong background in both frontend and backend development, specializing in **.NET**, **C#**, and diverse frameworks like **ReactJS** and **NextJS**. Demonstrated ability to lead cross-functional teams through Agile methodologies to achieve digital transformation goals and drive successful project outcomes.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Operations Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Implemented CI/CD pipelines using **Azure DevOps**, enhancing deployment efficiency by **40%** and streamlining development cycles.\nEmployed Infrastructure as Code practices to automate the infrastructure deployment process, increasing setup speed and reducing manual errors.\nEstablished comprehensive monitoring systems to proactively track application performance and resource usage, improving overall system reliability.\nExecuted security measures, including JWT-based authentication and authorization, ensuring data protection and safeguarding user information.\nAutomated operational tasks to enhance efficiency and reduce downtime, contributing to a smoother workflow.\nConducted incident management processes to swiftly resolve system issues, minimizing service interruptions and maintaining high uptime.\nApplied configuration management tools to standardize system setups, ensuring consistency across multiple environments.\nFacilitated optimal backup strategies to protect critical data and ensure business continuity during outages.\nDiagnosed and troubleshot system performance issues, driving improvements in application responsiveness.\nCollaborated with cross-functional teams in an Agile environment, focusing on continuous improvement and digital transformation initiatives.\nCommunicated effectively with stakeholders to align project objectives with business goals and manage expectations.\nManaged costs and compliance related to IT operations, ensuring adherence to both internal standards and external regulations.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Implemented CI/CD pipelines using **GitHub Actions**, leading to a **30% reduction** in production deployment errors and enhancing overall automation in the development process.\nDesigned and developed cloud-based solutions with a microservices architecture using **.NET Core** and **RabbitMQ**, optimizing task orchestration for better operational efficiency.\nIntegrated infrastructure as code practices to streamline the deployment processes, supporting the company's digital transformation initiatives.\nDeveloped and maintained performance monitoring strategies, resulting in a **25% boost** in system performance through effective use of **Redis** for caching.\nCollaborated in an Agile environment with stakeholders to define system requirements, ensuring timely delivery of projects.\nCreated robust and secure RESTful APIs integrated with a **PostgreSQL** database for real-time data access and **MSSQL** and **MySQL** databases for optimized data retrieval solutions.\nConducted troubleshooting and incident management to address and resolve production issues, reducing downtime and improving service reliability.\nBuilt and maintained user interface components using **ReactJS** and **Tailwind CSS**, which contributed to a **25% improvement** in user engagement metrics on the platform.\nLed process automation initiatives through custom configurations and maintained compliance with internal security standards.\nProvided mentorship sessions and technical guidance to junior developers, enhancing team productivity and collaboration.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Implemented CI/CD pipelines to automate builds and releases using **Azure**, which improved deployment times by **30%**.\nUtilized Infrastructure as Code (IaC) principles to streamline environment setup, enhancing reproducibility and consistency across **cloud environments**.\nEnhanced monitoring capabilities for application performance by integrating **Azure Monitor**, resulting in a **25%** reduction in incident response times.\nDeveloped automation scripts for infrastructure management, significantly reducing manual effort and human error during deployments.\nImproved application security by implementing best practices in code reviews and security protocols, aligning with compliance requirements.\nCollaborated with cross-functional teams in Agile project management to ensure timely delivery of features and adherence to project goals.\nParticipated in troubleshooting incidents and provided solutions that decreased system downtime by **15%**.\nDelivered comprehensive technical documentation for automation processes, improving knowledge sharing and onboarding efficiency.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "Frontend Frameworks: ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\tBackend Frameworks: NodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\tAPI Technologies: RESTful API, GraphQL\n\tDatabases: MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\tCloud & Infrastructure: AWS, Azure, CI/CD pipelines, Infrastructure as Code, Security, Monitoring, Incident Management, Backup\n\tDevOps: Automation, Configuration Management, Troubleshooting, Agile, Digital Transformation, Communication, Cost Management, Compliance, Process Automation\n\tOther: UX/UI Design, Git, GitHub, Python, Redux, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Messaging & Caching: Apache Kafka, RabbitMQ, Redis",
+  "apply_company": "smapOne AG"
+}

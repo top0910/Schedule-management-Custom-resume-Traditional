@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Backend Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Result-oriented Senior Backend Engineer with over 8 years of experience in backend development, specializing in decentralized finance (DeFi) systems and exchange core architectures. My expertise encompasses designing robust, high-performance systems and optimizing real-time data processing pipelines for applications dealing with financial transactions. I have a proven track record of owning system architecture decisions, contributing to horizontal scaling and performance enhancements in production-scale environments, particularly within high-frequency trading scenarios.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the design and implementation of the exchange's core system architecture, establishing RPC interaction layers and event stream processing frameworks for an on-chain derivatives trading platform, improving transaction throughput by 40% during peak trading hours.\nBuilt real-time data pipelines leveraging **Kafka** to facilitate seamless transactions with reduced latency under high concurrency, achieving real-time updates for pricing and trading activities.\nDeveloped high-performance REST and GraphQL APIs to support low-latency trading operations, ensuring effortless integration of trading functionalities across user interfaces.\nArchitected microservices for wallet interaction services, enabling efficient management of transactions across multiple wallets, while successfully reducing gas fees through strategic optimizations.\nImplemented comprehensive risk control systems for trade simulation engines, enhancing system reliability and user trust by maintaining accurate trading simulations based on market data.\nOrchestrated asynchronous architecture using **RabbitMQ** to manage trading queues and ensure the stability of trading operations, thereby minimizing downtime and maximizing user engagement.\nEnforced security best practices in the API layer, incorporating rate limiting and input sanitization to prevent replay attacks and bolster the integrity of trading data.\nManaged cloud-based infrastructure on **AWS** for the application, integrating containerization best practices with **Docker** and applying Infrastructure as Code (IaC) principles to streamline deployment processes.\nOversaw the database optimization initiatives on **PostgreSQL**, achieving significant performance improvements through effective indexing strategies, enabling faster query responses even under high-load conditions.\nDirected efforts to scale infrastructure reliably, incorporating failover systems and load balancing techniques to enhance system availability and performance across all trading functionalities.\nMentored junior engineers, fostering their growth through architectural discussions, code reviews, and guidance on best practices in microservices development and deployment strategies.\nParticipated in cross-functional teams to drive product roadmaps and architectural standards that aligned with business objectives, enabling the successful launch of multiple key features in the trading platform.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Designed microservices architectures for various healthcare applications, ensuring modularity and flexibility while facilitating development across teams and projects.\nDeveloped API services utilizing **Spring Boot** for secure patient data management, improving data retrieval times by 30% through refined caching strategies with **Redis**.\nParticipated in architectural discussions to enhance system reliability and scalability in the context of healthcare applications processing large datasets, leading to solutions that handled a volume of up to 3000 requests per minute.\nIntegrated third-party services using **GraphQL** to provide seamless access to patient data, achieving a reduction in client-side data fetching times and improving overall user experience.\nUtilized CI/CD processes with **Jenkins** to automate deployment pipelines, enhancing the deployment frequency to twice a week and effectively reducing lead time for changes.\nCollaboration with cross-functional teams to define and implement standards for API development, security practices, and performance monitoring, aligning development processes with organizational goals.\nImproved system observability using monitoring tools like **Prometheus**, resulting in proactive issue detection and resolution, which enhanced system uptime by 20%.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Assisted in designing and developing a document management system for clients in the healthcare sector, focusing on efficient data storage and retrieval processes that streamlined client operations.\nCollaborated with senior engineers in refactoring legacy codebases to enhance maintainability and performance, directly contributing to a 25% reduction in application response times.\nImplemented unit and integration testing strategies using **JUnit** to ensure software quality, achieving higher test coverage and reducing bug rates during feature deployments.\nEngaged in the development of RESTful APIs for data integration, ensuring secure transactions in data sharing while maintaining compliance with healthcare regulations.\nContributed to the migration of data to cloud-based solutions, optimizing data access speeds and reducing operational costs for the organization.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: Java, TypeScript, Rust, Go\n\n**API Technologies**: REST, GraphQL, WebSocket\n\n**Databases**: PostgreSQL, Redis, TimescaleDB\n\n**Messaging Technologies**: Kafka, RabbitMQ\n\n**Cloud & Infrastructure**: AWS, GCP, Docker, Kubernetes, Infrastructure as Code\n\n**DevOps**: CI/CD, GitHub Actions, Jenkins\n\n**Other**: Microservices architecture, Security practices, Asynchronous architecture design",
+  "apply_company": "Aster",
+  "method": "Tymon"
+}

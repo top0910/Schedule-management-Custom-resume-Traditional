@@ -1,0 +1,56 @@
+{
+  "name": "Aleksander Winski",
+  "role_name": "Senior .NET Engineer",
+  "email": "aleksander.w21@outlook.com",
+  "phone": "+48 730 743 032",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/aleksander-wi%C5%84ski-8887131b5/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in the design and development of high-throughput, distributed systems within the fintech and healthcare domains. Proven expertise in system architecture ownership and decision-making, contributing to scalable solutions that handle large datasets. Adept at integrating microservices architecture with strong capabilities in API development, security implementation, and continuous integration practices, resulting in enhanced application performance and reliability.",
+  "education": [
+    {
+      "degree": "Bachelor's degree",
+      "category": "Molecular Design and Bioinformatics",
+      "from_year": "2015",
+      "to_year": "2018",
+      "location": "",
+      "university": "University of Warsaw"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior .NET Engineer",
+      "company": "Cisco",
+      "from_date": "Jun 2021",
+      "to_date": "Present",
+      "location": "Krakow, Poland",
+      "responsibilities": "Led architectural design of an event-driven microservices platform, achieving a reduction in latency by 30ms through the implementation of message broker systems like Kafka and load balancers. Employed **Docker** and **Kubernetes** for container orchestration, ensuring microservices scalability and high availability across multiple regions.\nDrove the integration of **Redis** for caching frequently accessed data, improving data retrieval speeds by 50%, while reducing operational costs related to database scaling.\nArchitected an API Gateway with OAuth2 security, facilitating secure, versioned APIs that processed over 1 million requests per day while maintaining compliance with industry standards in financial technology.\nOwned the CI/CD pipeline utilizing **GitHub Actions**, streamlining deployment processes that enhanced code delivery frequency by 40% while ensuring zero downtime through robust rollback capabilities.\nMentored a team of 5 junior engineers, defining architectural standards and best practices that resulted in a 25% increase in team productivity through effective knowledge sharing and technical training sessions.\nImplemented observability tools like **Prometheus** and **Grafana**, improving system monitoring capabilities and enabling proactive incident management, which reduced system downtime by 15%.\nDesigned a caching strategy and database indexing approach that optimized query performance, handling a peak load of 10,000 concurrent users without service degradation.\nSpearheaded security risk assessments and enforced encryption standards to safeguard sensitive data, minimizing risks of data breaches and ensuring compliance with regulatory requirements.\nFacilitated cross-functional collaboration with product managers to align technology solutions with business objectives, directly contributing to a 20% growth in client acquisition through enhanced user experience.\nDeveloped comprehensive testing strategies using **xUnit** for unit testing and **SpecFlow** for behavior-driven development, ensuring high test coverage and software reliability while reducing release cycles by 15%.\nConducted architectural trade-off discussions to balance technical debt and performance, leading the team to adopt asynchronous messaging patterns that accommodated increasing throughput without compromising system integrity.\nDelivered a modular, maintainable codebase that adhered to SOLID principles, fostering easier enhancements and facilitating future application scaling in response to evolving market demands.\nStreamlined deployment workflows using **Infrastructure as Code (IaC)** principles via **Terraform**, enabling reproducible and scalable cloud infrastructure management that supported multi-cloud operations.\nPiloted the migration of legacy systems to microservices architecture, enhancing system flexibility and agility, and ensuring a seamless transition for over 30,000 end-users without service interruption.\nImplemented event sourcing patterns which allowed the system to maintain a complete history of state changes, improving system reliability and fostering easier debugging processes during application failures.\nUtilized CQRS patterns to decouple read and write operations, enabling the application to handle more than 500,000 read requests per day effectively while maintaining data consistency."
+    },
+    {
+      "role": "Backend developer",
+      "company": "FLYR Labs",
+      "from_date": "Nov 2022",
+      "to_date": "May 2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Contributed to the development of a microservices-based healthcare application, improving patient data management through the integration of synchronous and asynchronous workflows facilitated by **RabbitMQ** message broker.\nImplemented and monitored logging and metrics capabilities using **ELK Stack**, enhancing the application's observability and facilitating faster issue resolution, which improved system uptime by 10%.\nCollaborated in an Agile environment alongside product owners to document project requirements and establish an iterative design approach, leading to 85% discovery of defects early in the development lifecycle.\nParticipated actively in code reviews and adopted best practices in pair programming, fostering a collaborative team culture that promoted quality code output and knowledge dissemination among team members.\nEnhanced RESTful API interactions by optimizing response time by implementing efficient data serialization techniques and ensuring version control to support backward compatibility of the APIs.\nLeveraged **ASP.NET Core** and **Entity Framework** for developing robust backend functionalities that handled extensive workloads while ensuring adherence to SOLID principles across the codebase.\nAssisted in the establishment of automated testing frameworks utilizing **NUnit**, improving test coverage, and reducing the regression testing phase by 20%.\nEngaged in mentoring junior engineers, guiding them through structured training sessions to improve their coding skills and understanding of healthcare compliance regulations in system development.\nCollaborated with UI/UX designers to implement user-friendly interfaces that enhanced the end-user experience and satisfaction, resulting in positive feedback in client user testing sessions.\nSupported the transition to cloud-based infrastructure using Amazon Web Services (AWS) services, enhancing deployment efficiency and scalability of the healthcare application."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sansung Electronics",
+      "from_date": "Sep 2018",
+      "to_date": "Jun 2021",
+      "location": "",
+      "responsibilities": "Developed features for an e-commerce solution using **ASP.NET MVC** and **C#**, focusing on database-efficient designs that handled user transactional data for over 50,000 daily active users directly supporting marketing campaigns.\nImplemented automated test-driven development practices to ensure code quality, using tools like **Moq** and **NUnit**, which increased bug detection rates by 30% before reaching production environments.\nContributed to the development of REST APIs, establishing best practices in API design to facilitate integration with third-party services, enhancing system capability and customer reach.\nWorked closely with the client to gather business requirements and translated them into technical specifications, improving project alignment with client objectives and increasing stakeholder satisfaction ratings.\nParticipated in sprint planning and retro meetings to continuously improve team performance, resulting in a 15% efficiency improvement in sprint completion milestones."
+    },
+    {
+      "role": "Customer Service Consultant",
+      "company": "PLAY",
+      "from_date": "Jun 2015",
+      "to_date": "Oct 2015",
+      "location": "Olsztyn",
+      "responsibilities": "Helpline work involving solving current customer problems using CRM systems\nDesigned and optimized backend services for a global e-commerce platform using Python (FastAPI, Django) and Node.js (NestJS, Express), ensuring high availability, low latency, and scalability across key modules like checkout, cart, and order fulfillment.\nEngineered real-time features using WebSockets and event-driven architecture powered by Kafka and RabbitMQ, enabling responsive order updates, dynamic inventory tracking, and real-time customer support.\nDeveloped frontend applications using React (18), Vue 3, and Angular, enhanced with TypeScript, Redux Toolkit, and Tailwind CSS, delivering fast, responsive user experiences on both web and mobile platforms.\nLeveraged MongoDB, PostgreSQL, Redis, and Cassandra for distributed data storage, ensuring fast, fault-tolerant data access for high-traffic e-commerce workflows and caching frequently accessed resources for performance gains.\nIntegrated AI/ML-based recommendation engines using scikit-learn, LightGBM, and TensorFlow to personalize product listings, optimize search relevance, and improve conversion rates based on real-time behavioral data.\nImplemented Redis caching for product metadata, shopping cart sessions, and search results, significantly improving application responsiveness and reducing read pressure on databases.\nImplemented feature flags and blue-green deployments using LaunchDarkly and Kubernetes namespaces, enabling controlled rollouts, A/B testing, and risk mitigation during major platform updates.\nCreated responsive, SEO-friendly e-commerce UIs using Next.js, Vue 3 + Nuxt, and HTML5/CSS3, optimized for mobile-first engagement and accessibility compliance (WCAG 2.1).\nBuilt secure payment workflows integrated with Stripe, PayPal, and Razorpay, applying tokenized transactions and PCI-compliant handling of sensitive data.\nApplied role-based access control (RBAC) and OAuth 2.0 for secure customer and admin access, ensuring GDPR compliance and user data protection throughout the platform.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: C#, .NET Core, ASP.NET MVC, JavaScript\n\n**Backend Frameworks**: .NET, .NET Core, Microservices\n\n**API Technologies**: REST, OAuth2\n\n**Databases**: SQL Server, PostgreSQL\n\n**DevOps**: Docker, Kubernetes, Jenkins, GitHub Actions\n\n**Cloud & Infrastructure**: AWS (EC2, S3, RDS), RabbitMQ, Kafka\n\n**Other**: Redis, ELK Stack, Prometheus, Grafana, Terraform, NUnit",
+  "apply_company": "Avenga",
+  "method": "Tymon"
+}

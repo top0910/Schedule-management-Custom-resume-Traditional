@@ -1,0 +1,58 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior QA Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-9254ab392/",
+  "profile_summary": "As a highly skilled Senior QA Engineer with 8 years of experience, I specialize in **Automation** and quality assurance across complex software environments. My deep expertise in **Python**, **SQL**, and **AWS/Azure** enables me to implement robust testing frameworks that ensure high performance and compliance with industry standards.\n\nI excel in **Continuous Integration** practices, leveraging modern **Test Frameworks** to achieve seamless and efficient testing processes. My strong foundation in **Agile** methodologies and **Problem Solving** empowers me to tackle challenges effectively, ensuring that applications are resilient and meet business requirements.\n\nAdditionally, I have extensive experience in microservices architecture and big data environments, and I am adept in using tools like **DBeaver** and **GitHub** to enhance team collaboration and streamline testing workflows. My commitment to quality and compliance aligns with standards like HIPAA, FHIR, PCI DSS, and SOC 2, making me an asset in sectors like healthcare and finance.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2017",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2015",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior QA Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Architected and developed scalable automation solutions in healthcare and financial platforms using **Python**, ensuring full compliance with regulatory standards.\nImplemented robust CI/CD pipelines leveraging **AWS** and **Azure**, enhancing deployment efficiency for various projects.\nApplied **SQL** for effective data management and storage, optimizing performance across multiple database systems.\nDesigned comprehensive test strategies utilizing **TestFrameworks** such as Jest, Cypress, and PyTest to ensure high-quality code delivery.\nCollaborated with cross-functional teams on **bigdata** projects, improving data handling and processing capabilities.\nUtilized **ContinuousIntegration** practices with tools like **GitHub** Actions and **Azure DevOps**, streamlining development workflows.\nIntegrated advanced automation tests into development pipelines, significantly increasing test coverage and reliability.\nDeveloped and maintained data ingestion processes for large healthcare datasets, enhancing data accuracy and availability.\nEmployed analytical problem-solving techniques to troubleshoot and resolve complex automation issues.\nManaged UNIX-based environments to ensure smooth operation and deployment of applications.\nActively participated in Agile methodologies, contributing to sprint planning and retrospectives for continuous improvement.\nEngaged in knowledge sharing sessions to enhance team capabilities in automation testing and software quality assurance.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Automated financial operations and testing processes, enhancing workflow efficiency through innovative strategies and tools.\nDeveloped and maintained robust backend systems using **Python (3.8)** and SQL, ensuring high-performance data processing for financial transactions.\nImplemented and integrated reliable solutions on **Azure** platforms to facilitate cloud-based services, improving scalability and data handling capabilities.\nLeveraged **AWS** and Continuous Integration tools to streamline deployment processes, resulting in a **30% reduction** in release cycles.\nUtilized **Test Frameworks** effectively to enhance testing coverage and ensure high-quality deliverables in fast-paced Agile environments.\nCollaborated on big data projects involving **Apache Airflow** for orchestrating ETL pipelines, achieving real-time data ingestion with minimal latency.\nApplied UNIX-based scripts for automation tasks, enhancing system operations and reducing manual intervention by **40%**.\nProduced comprehensive documentation for SQL databases and data workflows, empowering teams with clear guidelines for future reference and trend analysis.\nEngaged in problem-solving sessions to identify bottlenecks in systems, leading to innovative solutions and improved financial processing workflows.\nUtilized **Github** for version control and collaborative coding, enhancing team productivity and code integrity.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Automated backend service deployments and tests, utilizing **Python** and **SQL** to enhance the setup and ensure scalability by employing scripts that reduce manual intervention.\nDesigned and implemented robust data-driven features for a global e-commerce platform, leveraging **Python** for clean and efficient coding practices while managing data integrity across **SQL** databases.\nEngineered CI/CD pipelines that integrate automation tools to streamline testing and deployment processes, improving release cycle times by **30%** through effective use of Automated Testing Frameworks.\nCollaborated in an Agile development environment to solve complex engineering challenges, applying **problem-solving** skills to enhance team productivity and workflow.\nDeveloped and maintained data storage solutions implemented with reliable database strategies, ensuring high availability and quick data access crucial for high-demand e-commerce applications.\nParticipated in continuous integration practices with tools like **GitHub**, resulting in lower bug rates and higher-quality software releases.\nConducted performance analysis and optimization of existing workflows by generating precise reports, improving operational efficiency by **25%** across key application metrics.\nAssured security compliance through the implementation of role-based access and data protection strategies, guaranteeing adherence to GDPR regulations.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages:**\n\tPython, JavaScript/TypeScript\n\n **Backend Frameworks:**\n\tFastAPI, Flask, Django\n\n **Frontend Frameworks:**\n\tReact, Vue, Angular\n\n **API Technologies:**\n\tJWT, OAuth2\n\n **Serverless and Cloud Functions:**\n\tAWS (ECS, Lambda, RDS, S3), Azure (App Services, Blob, SQL)\n\n **Databases:**\n\tPostgreSQL, MySQL, MongoDB, Redis, SQL\n\n **DevOps:**\n\tDocker, Kubernetes, GitHub Actions, GitLab CI/CD, Terraform, Ansible, Helm, Docker Compose\n\n **Cloud & Infrastructure:**\n\tAWS, Azure\n\n **Other:**\n\tAutomation, Continuous Integration, Test Frameworks, Problem Solving, Agile, UNIX, Big Data, Keycloak, Let’s Encrypt, Nginx, Certbot, MLflow, Airflow, Kubeflow, DBeaver",
+  "apply_company": "Anthill by Exadel"
+}

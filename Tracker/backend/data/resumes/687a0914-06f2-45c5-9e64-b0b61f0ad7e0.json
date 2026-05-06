@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Software Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-212b113b3/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience in building scalable distributed systems and analytics platforms. Core expertise in event-driven architecture and data engineering techniques to support high-throughput applications. Proven track record in mentoring teams, making architectural decisions, and delivering robust solutions in dynamic environments. Specialized in designing data ingestion pipelines, ensuring data quality, and optimizing performance for web analytics, particularly in understanding AI-driven user behavior.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2013",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the architectural design of a high-throughput ingestion pipeline capable of processing billions of daily events, enhancing real-time analytics capabilities for a web analytics platform targeting AI consumption behavior. Implemented idempotent event processing using **Kafka** for message brokering, achieving a latency reduction of 30% across the data pipeline under peak load conditions.\n\nDrove the creation and optimization of multiple tracking SDKs in diverse languages, supporting various web stacks, which increased data collection accuracy and improved usability by 40% based on user feedback.\n\nManaged a cross-functional team of engineers, defining architecture standards and best practices for data integrity and performance, resulting in a more cohesive and maintainable codebase that reduced onboarding time for new team members by 50%.\n\nDesigned and implemented a comprehensive observability strategy, integrating tools like **Prometheus** and **Grafana** to monitor system health and performance, which improved incident response times by 35% during critical downtimes.\n\nExecuted the migration of the analytics platform to **AWS**, utilizing services such as **S3**, **ECS**, and **RDS** to enhance scalability and reliability, contributing to a 25% reduction in operational costs.\n\nEstablished CI/CD pipelines with **GitHub Actions** to automate deployment processes, increasing deployment frequency by 60% and reducing errors during release cycles.\n\nArchitected a self-recovering workflow system leveraging **serverless** technologies, ensuring uninterrupted data processing and significantly minimizing downtime, resulting in a 15% improvement in service level agreements.\n\nConducted in-depth analysis of user behavior through semantic clustering and path analysis, providing actionable insights that informed product enhancements and improved customer satisfaction scores by 20%.\n\nDefined transactional patterns to ensure data consistency across distributed systems, employing **CQRS** practices that enhanced data access speed by 40% during peak query times.\n\nCollaborated with product teams to refine requirements and enhance user experience based on rich analytics data, significantly contributing to the strategic roadmap of the analytics platform.\n\nUtilized **PostgreSQL** for data modeling and analytics, implementing advanced indexing strategies that decreased query processing time by 50%.\n\nEngaged in trade-off discussions about architectural decisions, balancing performance, scalability, and cost-effectiveness while ensuring a high-quality product delivery.\n\nMentored junior developers, fostering their technical growth and development, which resulted in a 30% skill improvement as reflected in their individual performance reviews.\n\nParticipated in knowledge-sharing sessions on distributed infrastructures, enhancing the overall technical capabilities of the engineering team.\n\nImplemented **Terraform** for Infrastructure as Code, streamlining resource management and deployment processes for the cloud environment.\n\nConstructed event-driven architectures utilizing **AWS Lambda**, reducing data processing latency and enabling real-time analytics for client-facing applications."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Played a pivotal role in constructing an analytics platform focused on healthcare data reporting and insights, improving operational workflows for clinical practitioners by delivering real-time insights through efficient data processing.\n\nEngineered data pipelines for ETL processes, utilizing **Apache Airflow** for orchestration, which streamlined data handling and improved processing times by 40%.\n\nCollaborated with cross-functional teams to deliver improvements in data integrity using **PostgreSQL** for relational data modeling, which enhanced report accuracy by 25%.\n\nContributed to the scaling of a distributed systems architecture, employing techniques such as database sharding and horizontal scaling to manage growing datasets efficiently.\n\nImplemented logging and monitoring solutions using **ELK Stack** to enhance observability, leading to more proactive identification of potential system issues and minimizing downtime by 20%.\n\nOptimized querying processes by leveraging **OLAP** concepts, resulting in increased analytical performance and response time improvements that benefitted end-users significantly.\n\nDeveloped robust unit and integration test suites using **JUnit** and **Mockito**, ensuring code reliability and a decrease in post-deployment errors by 50%.\n\nParticipated in various Agile initiatives to drive product enhancements and facilitated sprint planning sessions to ensure alignment with project goals.\n\nConducted workshops on best practices for data governance, enhancing compliance in handling sensitive healthcare data."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Developed web applications in a healthcare-focused consulting environment, contributing to the creation of patient management systems that significantly improved clinician efficiency and patient outcomes.\n\nImplemented front-end features using **React**, enhancing user interface responsiveness and user experience, which led to a 15% increase in user engagement.\n\nCollaborated closely with backend developers to integrate RESTful APIs, ensuring seamless data flow between the front and backend systems, which improved application performance by 20%.\n\nIntroduced versioning strategies for APIs to support backward compatibility and minimize disruption during updates, facilitating smoother transitions for clients using legacy systems.\n\nUtilized **Docker** for containerization of applications, simplifying the deployment process and improving consistency across various environments.\n\nEngaged in code reviews and pair programming sessions to foster a collaborative coding environment, ultimately raising overall code quality and team cohesion."
+    }
+  ],
+  "skills": "**Programming Languages**: Java, Python, Go, JavaScript\n\n**Backend Frameworks**: Spring Boot, Express.js\n\n**API Technologies**: REST, GraphQL\n\n**Databases**: PostgreSQL, ClickHouse\n\n**Cloud & Infrastructure**: AWS, Terraform, Docker, Kubernetes\n\n**Data Engineering**: ETLs, Snowflake/Star schemas, event streaming\n\n**DevOps**: GitHub Actions, CI/CD pipelines, Infrastructure as Code\n\n**Messaging Tech**: Kafka\n\n**Caching**: Redis\n\n**Observability**: Prometheus, Grafana, ELK Stack",
+  "apply_company": "Siteline",
+  "method": "Tymon"
+}

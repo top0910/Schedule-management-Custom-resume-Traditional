@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Software Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6285863b9/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in developing scalable distributed systems and high-throughput web applications. Demonstrated architectural ownership in fintech domain, with a focus on system reliability and security best practices. Expertise in Go programming language and significant background in third-party API integrations, ensuring robust and maintainable code across production environments.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2013",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Redesigned the architecture of a payment processing system to support 10,000 concurrent users, employing event-driven architecture with message queues that improved transaction latency by 30% under peak load scenarios. \nSpearheaded the implementation of a CI/CD pipeline using GitHub Actions and Docker, reducing deployment times by 50% and improving recovery time from outages by ensuring seamless rollbacks. \nImplemented robust security layers utilizing OAuth2 and JWT for authentication, significantly reducing unauthorized access risks and enhancing overall system security. \nDeveloped scalable microservices for transaction handling with data persistence through PostgreSQL, achieving a 95% success rate in transaction processing while maintaining data integrity through distributed transactions. \nMentored a team of 5 junior engineers on best practices in Go programming and API design, elevating the overall code quality and knowledge sharing in the engineering team. \nLed architecture trade-off discussions that prioritized reliability and scalability, influencing major design decisions around caching, data partitioning, and load balancing across distributed system components. \nIntegrated AI-assisted development tools that improved code efficiency by 40%, while ensuring that all AI-generated code adhered to stringent quality standards through critical evaluations and reviews. \nCreated comprehensive documentation for architecture decisions, API specifications, and operational runbooks, promoting a high standard of knowledge sharing within the team. \nEnsured system observability by implementing logging best practices with structured logging and metrics collection, which enabled troubleshooting and improved system reliability. \nConducted regular threat modeling sessions to identify vulnerabilities within the architecture, ensuring adherence to OWASP top 10 standards, thereby proactively mitigating security risks. \nOptimized database queries and introduced indexing strategies that reduced average query response time by 25%, directly impacting user satisfaction and system performance. \nEstablished a performance monitoring strategy using pprof, allowing for real-time profiling of production systems, leading to a 20% reduction in system resource consumption. \nFostered a culture of continuous improvement by conducting post-mortems after incidents, leading to enhanced operational resilience and reduced future downtime. \nImplemented a proactive approach to API version management, ensuring smooth transitions and upgrades without service interruptions. \nContributed to product roadmap discussions, aligning engineering efforts with business goals to enhance product offerings and customer experience."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Developed and maintained several web applications for healthcare systems, focusing on high availability and user-centric design, which resulted in a 15% increase in user engagement. \nContributed to the redesign of a patient record management system, improving data retrieval time by 30% through optimized database schemas and caching mechanisms using Redis. \nCollaborated with cross-functional teams to define project scopes and requirements, ensuring that developed solutions met both business and technical needs efficiently. \nImplemented unit testing and integration testing strategies using Go testing frameworks, which elevated the codebase's reliability and reduced bug incidence by 20%. \nEngaged in technical debt discussions, proactively addressing code quality issues, and promoting best practices within the development team to foster maintainable code. \nEffectively integrated third-party APIs for lab results and scheduling systems, significantly streamlining workflows and enhancing the integration reliability through error handling techniques. \nLed knowledge-sharing sessions with team members regarding Go language features and web frameworks, raising overall team proficiency and expertise. \nParticipated in the development of RESTful APIs that handled sensitive patient data securely, applying encryption and secure coding practices according to HIPAA regulations."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Designed and developed essential modules for healthcare applications, directly contributing to improved patient care and information flow within medical facilities. \nImplemented fundamental features for an appointment scheduling system, which improved patient satisfaction scores as reflected in subsequent surveys. \nAssisted in migrating legacy systems to modern architectures, reducing system response times and operational costs through effective refactoring. \nContributed to the development of internal tools that aided in data entry, reducing time spent on administrative tasks by enabling efficient user interactions. \nWorked collaboratively with project managers and stakeholders to gather and analyze requirements, ensuring clear communication throughout the development lifecycle."
+    }
+  ],
+  "skills": "Programming Languages: Go, SQL\n\nBackend Frameworks: gin, chi, sqlx\n\nAPI Technologies: REST, gRPC, OAuth2, JWT\n\nDevOps: Docker, Kubernetes, GitHub Actions\n\nTesting Frameworks: Go testing, golangci-lint, staticcheck\n\nDistributed Systems: Message Queues, Event-Driven Architectures, Eventually Consistent Systems\n\nObservability: Structured Logging, Metrics, Distributed Tracing\n\nSecurity: OWASP Top 10, Secure Coding Practices, Encryption, TLS/HTTPS\n\nDocumentation: Architecture Decision Records (ADRs), Operational Runbooks, API Documentation",
+  "apply_company": "Advanced Payment Solutions",
+  "method": "Tymon"
+}

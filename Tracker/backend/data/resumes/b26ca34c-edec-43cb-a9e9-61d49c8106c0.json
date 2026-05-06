@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Software Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in cloud infrastructure and platform engineering. I have a proven track record in designing, building, and maintaining highly reliable and scalable systems, particularly in the realm of identity verification and cybersecurity. My architectural ownership has spanned distributed systems and microservices, delivering solutions that enhance reliability and performance. Skilled in managing infrastructures that process sensitive data, with a focus on security and maintaining uptime in mission-critical applications.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Designed and implemented an event-driven architecture for an identity verification platform to support an average of 10 million secure transactions daily, reducing latency by 40% through optimized microservices communication protocols.\nLed architectural tradeoff discussions regarding cloud service providers, selecting AWS for its robust security features which minimized security vulnerabilities and improved operational efficiency by 20%.\nMentored a team of 8 engineers while defining and enforcing architectural standards to ensure compliance with security and reliability best practices, enhancing code quality and reducing incident rates by up to 30%.\nDeveloped API Gateways secured with OAuth2, designed for high throughput, and implemented rate limiting which ensured uptime during peak traffic periods, effectively handling up to 5,000 concurrent user requests.\nEngineered a CI/CD pipeline using GitHub Actions that increased deployment frequency by 60% and automated testing, reducing deployment errors to less than 2%.\nImplemented caching strategies with Redis across microservices layers, resulting in a 50% reduction in database load during peak hours, leading to faster response times for end-users.\nEstablished an observability framework utilizing distributed tracing with tools like Jaeger to monitor service performance, allowing proactive identification and resolution of incident response times, effectively reducing time to recovery by 35%.\nArchitected scalable infrastructure leveraging Terraform for infrastructure-as-code, which improved reproducibility and audit compliance across cloud deployments.\nImplemented security measures including encryption at rest and in transit using AWS KMS, significantly lowering potential data breach risks and improving trust with enterprise clients.\nDesigned and operated efficient data pipelines that supported machine learning models for fraud detection, enabling 95% accuracy in identity fraud prevention scenarios.\nOversaw system performance optimizations that led to an average resource cost reduction of 25%, showcasing my ability to balance cost with technical performance demands.\nCreated tooling for engineers that abstracted complex infrastructure setups, thereby increasing developer productivity, reducing onboarding time by 50%.\nConducted thorough code reviews, ensuring adherence to security best practices and architectural guidelines, thereby cultivating a robust development culture.\nDrove post-incident analysis and championed a culture of continuous improvement, establishing runbooks and process documentation that equipped teams to improve response accuracy and speed on critical incidents.\nArchitected a robust notification system for alerting stakeholders on system outages, enhancing communication across teams during incidents, streamlining recovery processes."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Developed a resilient microservices architecture for a healthcare platform that processed up to 500,000 patient records daily, enhancing data availability and speed of access for medical professionals.\nSpearheaded database schema design and created optimized SQL queries for PostgreSQL, improving query response times by 30% during peak load periods.\nImplemented effective CI/CD strategies using Jenkins, which shortened the release cycle from weeks to days, increasing team agility and project turnaround.\nCollaborated with cross-functional teams to establish best practices for data security, leading to a successful audit and no security incidents reported during a 12-month monitoring period.\nConstructed logging and monitoring frameworks that helped reduce downtime by conducting root cause analyses that streamlined issue resolution processes across multiple teams.\nCreated internal documentation to guide product engineers in best practices for leveraging infrastructure, improving developer efficiency and system reliability.\nEngaged in technical discussions around cloud infrastructure utilized with AWS to ensure effective use of resources, leading to reduced operational costs by 15% annually.\nManaged resource allocation across cloud environments to maintain optimal performance levels, overseeing transitions that involved migration of legacy systems to microservices-based architecture."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Contributed to the development of RESTful APIs adhering to industry standards, providing data exchange capabilities for a healthcare client, which improved integration speed with third-party applications.\nAssisted in database migration projects, ensuring seamless transitions to PostgreSQL with minimal downtime and zero data loss.\nParticipated in proactive monitoring strategies that identified potential performance issues early, leading to a 20% improvement in system reliability metrics.\nSupported code review processes that enhanced overall application performance, promoting adherence to coding standards across the development team.\nCollaborated with senior developers to troubleshoot and resolve issues related to system performance, which improved application stability significantly during high-traffic periods."
+    }
+  ],
+  "skills": "Cloud & Infrastructure: AWS, Fly.io, Terraform, CloudFormation\nInfrastructure-as-Code: Terraform, CloudFormation\nDatabases: PostgreSQL\nCI/CD: GitHub Actions, Jenkins\nLanguages: Go, Python\nObservability: Jaeger, Grafana, ELK Stack\nMLOps & Data Pipelines: Docker, Kubernetes\nSecurity: OAuth2, Encryption\nDeveloper Enablement: Tooling Automation, Best Practices Design",
+  "apply_company": "Nametag",
+  "method": "Tymon"
+}

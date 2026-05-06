@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Software Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-7535483b9/",
+  "profile_summary": "Senior Software Engineer with over 8 years of expertise in architecting high-throughput, distributed systems specifically in the search domain. Possess extensive experience in designing scalable software architecture, ensuring low-latency, real-time search capabilities, and enhancing relevance for both structured and unstructured data. Proven ownership of system design, cross-functional collaboration, and mentoring of engineering teams, significantly improving performance and efficiency in high-stakes environments.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Led architectural design initiatives within search platforms, optimizing Elasticsearch to handle peak traffic of 500,000 queries per minute, resulting in improved response times by up to 30% while enhancing accuracy of search relevance.\nImplemented advanced search algorithms including HNSW and IVF, improving search speed and relevance, ultimately increasing user engagement by 25% within the first quarter post-implementation.\nConducted critical architectural trade-off discussions and resolved systemic bottlenecks by employing message queues with Kafka and enhancing data caching mechanisms with Redis, leading to a 40% reduction in system latency under high concurrency conditions.\nMentored a team of 10 engineers on Elasticsearch best practices, significantly boosting code quality and team output through extensive code reviews and collaborative design sessions.\nDesigned and deployed a CI/CD pipeline with GitHub Actions, automating deployment processes and reducing deployment times from days to hours while ensuring system stability.\nImplemented observability tooling with tools like Grafana and Prometheus, providing real-time insights into system performance and errors, which reduced troubleshooting times by 50%.\nDeveloped secure, idempotent APIs, ensuring data integrity while allowing for higher concurrency and throughput, and effectively addressing potential race conditions.\nOwned the roadmap for enhancing vector and keyword search functionalities in Elasticsearch, coordinating efforts across global teams to align development with strategic objectives.\nDrove initiatives for security enhancements, implementing OAuth2 for API authorization, reducing unauthorized access incidents by 85% while maintaining system integrity.\nIntroduced infrastructure as code practices with Terraform, enabling rapid provisioning of cloud resources and improving scalability and reliability of deployments across multiple environments.\nCollaborated with product stakeholders and engineers to develop comprehensive inter-service communication strategies, enhancing system resilience and fault tolerance.\nOptimized data storage strategies through the use of Elasticsearch APIs for indexing and search functionalities, resulting in improved storage efficiency and data retrieval speed.\nConducted performance benchmarking to evaluate new features, leading to the identification of key system improvements that increased overall system throughput by 20%.\nEngaged with the open-source community by triaging issues and contributing to pull requests, fostering closer collaboration and feedback loops which enhanced product quality and user satisfaction.\nDelivered tech talks on best practices for search relevance and Elasticsearch optimization, enhancing team knowledge and skills across the engineering division."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Enhanced the core search functionalities by implementing efficient caching strategies with Redis, which led to a 15% increase in search request throughput while ensuring minimal latency during peak times.\nCollaborated closely with QA teams to streamline testing processes, reducing the release cycle by ensuring automated testing frameworks were integrated into the CI/CD pipeline.\nParticipated in architecture design discussions that prioritized maintainability and performance, which optimized existing search algorithms and reduced average query response time by 20%.\nFacilitated knowledge-sharing sessions to upskill junior engineers on search technologies, resulting in improved team productivity and innovation rates.\nImplemented monitoring solutions for existing search services that provided actionable insights and significantly reduced downtime during peak operations, maintaining service-level agreements."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Engaged in the development of search modules that interacted with Elasticsearch, ensuring compliance with real-time data processing requirements.\nDeveloped API endpoints securing communication channels with authentication mechanisms enhancing the safety of data interchange.\nSupported infrastructure updates by implementing basic containerization practices with Docker, thereby elevating deployment efficiency and encouraging team adoption of modern development practices."
+    }
+  ],
+  "skills": "Programming Languages: Java, Python\n\nAPI Technologies: RESTful APIs, GraphQL\n\nBackend Frameworks: Spring, Hibernate\n\nDatabases: Elasticsearch, PostgreSQL, MongoDB, Cassandra\n\nDevOps: Docker, Kubernetes, Git, CI/CD, Terraform, Jenkins, GitHub Actions\n\nCloud & Infrastructure: AWS (EC2, S3), Azure\n\nData Management Tools: Kafka, RabbitMQ, Redis\n\nPerformance Monitoring: Grafana, Prometheus\n\nOther: Security protocols, ID-based authentication, OAuth2",
+  "apply_company": "Elastic",
+  "method": "Tymon"
+}

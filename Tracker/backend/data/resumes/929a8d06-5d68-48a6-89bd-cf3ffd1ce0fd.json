@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior DevOps Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior DevOps Engineer with 8+ years of experience, specializing in cloud infrastructure and automation. Proven expertise in building and maintaining production-grade systems across AWS, Azure, and GCP. Ownership of architectural design and implementation ensuring compliance with FedRAMP standards, enabling reliable multi-tenant environments for mission-critical applications in the government sector. Experienced in optimizing CI/CD pipelines for high security and operational efficiency, facilitating rapid deployment with strict adherence to compliance requirements.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior DevOps Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Designed and implemented an event-driven architecture leveraging **AWS Lambda**, **S3**, and **DynamoDB** to improve system responsiveness for a public safety application, resulting in a reduction of response times by 40% under peak traffic conditions.\n\nConducted architectural tradeoff discussions to foster cross-functional understanding of performance improvements, leading to the adoption of **microservices** that decreased system friction and increased overall throughput by 30%.\n\nLed a team of 5 engineers to establish best practices for system observability, implementing **Prometheus** and **Grafana** dashboards to monitor service health, which enhanced fault detection capabilities and improved uptime to 99.98% across critical services.\n\nOwn the development of **CI/CD pipelines** using **Jenkins** and **GitHub Actions**, embedding security and deployment validation steps, which reduced deployment time by 50% while maintaining compliance with **NIST 800-53** standards.\n\nImplemented **Infrastructure as Code** (IaC) using **Terraform** across multiple cloud environments, automating infrastructure provisioning and achieving a cost reduction of 20% through efficient resource utilization.\n\nEstablished a centralized secrets management system using **AWS KMS** and **HashiCorp Vault**, which improved security by enforcing least-privilege access and reducing the risk of credential exposure.\n\nDeveloped a disaster recovery strategy incorporating **AWS Backup** and multi-region deployment strategies that ensured data resiliency, achieving RTO and RPO goals within 30 minutes for critical services.\n\nArchitected a multi-tenant Kubernetes solution using **EKS** that supports load balancing, container orchestration, and service mesh capabilities, allowing the system to scale dynamically to burst traffic demands by 300%.\n\nMentored junior engineers in cloud-native technologies, fostering a culture of innovation and knowledge sharing, which resulted in a 25% increase in project delivery metrics.\n\nDefined and tracked Service Level Indicators (SLIs) and Service Level Objectives (SLOs) aligned with operational goals to proactively manage service performance and reliability.\n\nDesigned and maintained robust policies as code using **OPA** and **Terraform**, automating compliance checks that reduced manual audit efforts by 80%.\n\nCreated automated testing frameworks integrating unit, integration, and security tests within CI pipelines, reducing production bugs by 70% and increasing overall code quality.\n\nConducted architectural workshops contributing to a best practices playbook for cloud security, which enhanced team capability to meet evolving compliance requirements efficiently.\n\nEngaged with stakeholders to refine operational requirements, significantly enhancing alignment between engineering output and business objectives, thereby increasing customer satisfaction by 35% over the last three quarters."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Delivered end-to-end cloud infrastructure projects using **Terraform** and **Ansible**, optimizing deployment processes and reducing provisioning times from hours to minutes, increasing development team productivity significantly.\n\nExecuted migration of legacy systems to **AWS**, enhancing scalability and reliability while maintaining robust security configurations that complied with industry standards.\n\nCollaborated closely with cross-functional teams to implement observability solutions via **CloudWatch** and **Datadog**, resulting in a more resilient architecture with improved latency tracking and faster incident response times.\n\nActively participated in the design and implementation of CI/CD workflows using **GitLab CI** to facilitate automated deployments, which streamlined operations and cut down on human errors by 65%.\n\nImproved application performance by employing **Redis** caching strategies, reducing data retrieval times by 50% and enhancing user experience for high-traffic healthcare applications.\n\nIntegrated identity management solutions using **AWS IAM** and **Azure AD**, ensuring compliance with regulatory requirements while optimizing access controls across multiple environments.\n\nCollaborated in implementing security-by-design practices, embedding security controls within deployment pipelines that minimized vulnerabilities and upheld compliance standards."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Implemented basic CI/CD practices using **Jenkins**, focusing on automation of routine tasks and reducing development cycles for a healthcare application, achieving a 30% faster deployment process.\n\nAssisted in setting up cloud infrastructure on **AWS** for development environments, ensuring all instances complied with performance benchmarks and reliability metrics.\n\nLearned and utilized **Docker** to containerize applications, improving deployment consistency across environments and simplifying the management of application dependencies.\n\nMonitored application performance metrics using **CloudWatch**, providing actionable insights to the development team which led to enhancements in scalability and performance by optimizing resource allocation.\n\nSupported the migration of monolithic applications to a microservices architecture, which improved development agility and facilitated independent scaling of critical components.\n\nCollaborated with senior engineers to implement basic security measures in cloud deployments, leading to increased awareness and early identification of potential risks during the development cycle."
+    }
+  ],
+  "skills": "**Cloud Services**: AWS, Azure, GCP\n**Infrastructure as Code**: Terraform, Ansible, CloudFormation\n**CI/CD Tools**: Jenkins, GitHub Actions, GitLab CI, Azure DevOps\n**Containerization**: Docker, Kubernetes, EKS, AKS, GKE\n**Observability Tools**: Grafana, CloudWatch, Datadog, Azure Monitor\n**Security Practices**: KMS, Vault, IAM, Policy-as-Code\n**Programming**: Bash, Python, PowerShell\n**Compliance Standards**: FedRAMP, NIST 800-53\n",
+  "apply_company": "Knox Systems, Inc.",
+  "method": "Tymon"
+}

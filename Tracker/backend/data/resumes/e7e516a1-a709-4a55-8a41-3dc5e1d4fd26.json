@@ -1,0 +1,48 @@
+{
+  "name": "Oskar Pilarski",
+  "role_name": "Senior Software Engineer",
+  "email": "patrykjokel1@outlook.com",
+  "phone": "+48 787 958 032",
+  "address": "Lublin, PL",
+  "linkedin": "https://www.linkedin.com/in/oskar-b%C5%82a%C5%BCej-pilarski-321107407/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in building scalable, high-frequency low-latency backend systems. Demonstrated ownership of architecture decisions, particularly in data processing and real-time incident management systems. Extensive experience in developing production-scale distributed systems that handle high throughput and complex data pipelines in industry domains such as geospatial data and real-time navigation. Proven track record of optimizing performance and system reliability while ensuring compliance with global data security standards.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2016",
+      "to_year": "2019",
+      "location": "UK",
+      "university": "The University of Manchester"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "EPAM Systems",
+      "from_date": "2023",
+      "to_date": "Present",
+      "location": "Remote (Lublin, Poland)",
+      "responsibilities": "Designed and implemented an event-driven architecture employing ***Kafka*** and ***AWS ECS*** to handle millions of streaming requests daily, significantly reducing latency by 40%, thereby improving service response times for navigation applications. \n\nLed performance optimizations that enhanced data ingestion and processing pipelines, capable of scaling to accommodate over 5 petabytes of geospatial data, directly contributing to a 30% increase in operational efficiency while maintaining high availability. \n\nDefined and established architectural trade-offs in microservices design, focusing on data consistency and system resilience, which resulted in a 25% decrease in system downtime through robust monitoring and observability strategies. \n\nImplemented automated testing frameworks for CI/CD pipelines using ***GitHub Actions***, achieving a 50% reduction in deployment time and lowering release-related risks through rigorous pre-deployment testing and validation protocols. \n\nMentored a team of 10 engineers, sharing expertise in cloud architecture, system design best practices, and the importance of adopting an empirical approach to hypothesis-driven testing, which fostered a culture of continuous improvement and innovation. \n\nOrchestrated workflows for error detection and data validation in collaboration with the AI and data science teams, ensuring the integrity of system outputs following significant design modifications, leading to a more accurate source of truth in real-time services. \n\nChampioned the integration of caching mechanisms using ***Redis*** to optimize data retrieval operations, which decreased load times by 60% for user-facing applications enhancing overall user satisfaction. \n\nImplemented security layers by utilizing OAuth2 for API authentication mechanisms, which mitigated risks of unauthorized access and ensured compliance with security protocols, reducing potential vulnerabilities. \n\nConceived and executed strategies for managing technical debt, resulting in improved code quality and maintainability, which facilitated quicker adaptation to rapidly changing user requirements. \n\nApplied principles of load balancing and horizontal scaling within cloud environments to support the growing demands of high-frequency user requests without degradation of service quality. \n\nDeveloped comprehensive system documentation and knowledge-sharing resources, significantly improving onboarding processes for new engineers and enhancing team collaboration. \n\nFacilitated regular operational reviews and incident post-mortems, leading to actionable insights that informed continuous operational excellence strategies across the engineering teams. \n\nCreated and maintained a set of performance benchmarks that guided engineering decisions and clarified the impact of system modifications on user experience and operational capacity."
+    },
+    {
+      "role": "Software Engineer ",
+      "company": "Ailleron",
+      "from_date": "2021",
+      "to_date": "2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Engineered backend services for a healthcare navigation platform, optimizing data pipelines to accommodate up to 2 million requests per hour, ultimately improving response times during peak user interactions by 30% on average. \n\nDeveloped cleanup algorithms to manage stale data while merging reports from different sources into a cohesive database, increasing data accuracy and delivering a reliable service to end users. \n\nCollaborated with cross-functional teams to integrate user feedback mechanisms directly into the system, thereby enhancing AI-driven service recommendations and ensuring alignment with user needs. \n\nImplemented unit testing and integration testing strategies across the application stack using ***Python*** and ***NodeJS***, which led to a 40% reduction in critical production bugs through proactive defect management practices. \n\nOptimized use of ***AWS Lambda*** and ***S3*** for serverless computing needs, successfully reducing operational costs while maintaining expected performance levels for variable data load scenarios. \n\nGuided the documentation of APIs and system architecture, streamlining communication among development teams and ensuring alignment throughout project lifecycles. \n\nDrove the migration of legacy systems to microservices architecture, which facilitated greater flexibility and scalability in response to evolving business requirements. \n\nParticipated in code reviews and contributed to coding standards that elevated the overall quality of the software produced, ensuring maintainable and robust application frameworks."
+    },
+    {
+      "role": "Junior Software Engineer",
+      "company": "Qumak",
+      "from_date": "2019",
+      "to_date": "2021",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Contributed to the development of healthcare-related applications emphasizing data integrity and patient safety, performing system testing to validate that all components met regulatory compliance standards. \n\nAssisted in the development of a RESTful API to handle patient data securely, implementing security measures that ensured sensitive information was encrypted and protected against data breaches. \n\nCollaborated with senior engineers to analyze system performance metrics, providing insights that informed key architectural decisions leading to improved system reliability. \n\nConducted performance reviews and stressed the importance of clean code practices by mentoring junior developers, ensuring all deliverables adhered to best practices. \n\nEngaged in troubleshooting and resolving issues in coordination with operations teams to optimize application performance, maintaining services at a 99.9% uptime rate. \n\nEmployed ***Docker*** for containerization, enhancing application deployment processes and environment consistency for both development and production phases."
+    }
+  ],
+  "skills": "Programming Languages: Python, NodeJS, TypeScript, C++ \n\nBackend Frameworks: Kafka, Redis \n\nAPI Technologies: RESTful APIs, OAuth2 \n\nCloud & Infrastructure: AWS (CDK, ECS, Fargate, Step Functions, Lambda, S3) \n\nDevOps: GitHub Actions, CI/CD, Docker, Kubernetes \n\nOther: High Availability Architecture, Event-Driven Systems, Observability, Security Best Practices",
+  "apply_company": "Mapbox",
+  "method": "Tymon"
+}

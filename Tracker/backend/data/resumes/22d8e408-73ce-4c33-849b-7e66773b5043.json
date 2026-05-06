@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior BI Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior BI Engineer with 9+ years of experience in data analysis and visualization, specializing in **SQL**, **Power BI**, and **Tableau**. Proficient in transforming raw data into meaningful insights through effective **ETL** processes and leveraging **Snowflake** for data warehousing. Skilled in employing **DBT** for data transformation and ensuring robust data models while maintaining high standards for data integrity. Expertise in utilizing powerful data visualization techniques to communicate findings clearly and concisely. Track record of fostering collaboration across cross-functional teams to drive continuous improvement initiatives, supported by meticulous documentation and strong communication skills.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior BI Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Designed and developed interactive data visualizations using **Power BI** and **Tableau** for enhancing data comprehension and analytics capabilities across the organization.\nLed data analysis initiatives utilizing **SQL** to extract insights and drive decision-making processes, ensuring accuracy and relevance.\nImplemented effective ETL processes for data integration and transformation, optimizing workflows for data handling and reporting.\nCollaborated extensively with cross-functional teams, facilitating effective communication and documentation throughout projects for better alignment.\nSpearheaded the deployment of data warehousing solutions leveraging **Snowflake**, enhancing data accessibility and storage capabilities.\nUtilized **DBT** for data modeling, ensuring high-quality data standards and performance across databases.\nFostered continuous improvement practices within the team, identifying opportunities for more efficient data processing and visualization.\nConducted thorough documentation of processes and data flows, enhancing knowledge sharing within the team.\nExecuted meticulous strategies for attention to detail in data representation, ensuring accuracy in reporting metrics.\nPromoted effective collaboration across departments to align on data strategies and project goals, leading to improved performance outcomes.\nDeveloped and refined database queries in **SQL**, achieving a reduction in execution time for reports by **20%**.\nEnhanced user experience by gathering feedback and iterating on data visualization designs, contributing to an increase in user satisfaction by **25%**.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Utilized **Power BI** for data visualization, creating interactive dashboards that increased data accessibility and insights for stakeholders by 30%.\nEmployed **SQL** for data extraction and manipulation, optimizing complex queries and improving query performance by 25%.\nDeveloped ETL processes contributing to data warehousing solutions, integrating **Snowflake** as a primary data storage system, enhancing data retrieval times by 20%.\nConducted thorough data analysis to inform business strategies, leveraging tools like **Tableau** for presenting analytical findings which facilitated decision-making processes.\nImplemented automated reporting processes, reducing manual report generation time by 50% and allowing more focus on analysis.\nPerformed data integrity checks and documentation, ensuring compliance and accuracy across datasets for team collaboration.\nLed cross-departmental collaboration initiatives to align data strategies with business goals, improving overall project outcomes.\nFacilitated training sessions on data visualization and analysis best practices, enhancing team capabilities in using analytical tools.\nEmphasized continuous improvement practices, leading to a 15% increase in overall team efficiency through process refinements.\nMaintained an attention to detail during project execution, significantly reducing data discrepancies and enhancing the quality of deliverables.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Leveraged **SQL** to enhance data retrieval processes, resulting in a **25%** improvement in query efficiency for internal reporting.\nDeveloped and maintained data visualizations using **Power BI** and **Tableau**, enabling insights that drove strategic decisions across teams.\nExecuted **ETL** processes to integrate diverse data sources, improving data accessibility and business analytics capabilities by **30%**.\nParticipated in cross-functional collaboration to streamline documentation practices, enhancing knowledge transfer within teams.\nCreated technical guidance and user manuals, promoting effective use of BI tools and ensuring users' satisfaction with data resources.\nConducted thorough data analysis to identify trends and recommend improvements, contributing to continuous enhancements in workflows.\nEngaged in iterative feedback loops with stakeholders, fostering open communication and alignment with project goals.\nCommitted attention to detail and quality assurance during development processes, ensuring high standards and compliance with best practices.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "  **Frontend Frameworks**\n\tHTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n  **Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n  **Database Systems**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, SQL\n\n  **API Technologies**\n\tRESTful API, GraphQL\n\n  **Serverless and Cloud Functions**\n\tAWS, Azure\n\n  **DevOps**\n\tCI/CD pipelines\n\n  **Other**\n\tPower BI, Tableau, ETL, Snowflake, DBT, Data Visualization, Data Analysis, Data Warehousing, Documentation, Collaboration, Communication, Attention to Detail, Continuous Improvement, Git, GitHub, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, UX/UI Design",
+  "apply_company": "TechTorch"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Security Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Dynamic Senior Security Engineer with over 8 years of experience specializing in cybersecurity, infrastructure scalability, and detection engineering. Proven track record in designing high-throughput, event-driven architectures that enhance application performance and security posture while reducing risks. Demonstrated architectural ownership in enterprise-level systems and a solid foundation in cloud technologies, specifically within AWS infrastructures, supporting various industries including fintech and healthcare.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Security Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Designed and implemented a multi-region AWS architecture leveraging **EC2**, **ECS**, and **VPC**, resulting in a 40% improvement in application resilience and reduced latency for over 500,000 concurrent users during peak traffic periods. \nConducted architectural tradeoff discussions, evaluating options such as serverless frameworks against traditional EC2 deployments, which led to a decision that optimized both cost and system performance. \nLed a team of 8 engineers in establishing best practices for infrastructure-as-code using **Terraform**, ensuring consistent deployment across various environments and maintaining zero critical incidents in production for 12 months. \nDeveloped and maintained detection content within Splunk that allowed real-time anomaly detection, greatly reducing the investigation time for security incidents by 30%. \nImplemented automated SOAR playbooks, enhancing response capabilities and reducing manual intervention in incident handling processes, leading to a significant improvement in mean time to resolution (MTTR). \nRefined the log collection and processing architecture, integrating **AWS CloudWatch** and **S3** for secure and efficient storage, which improved the accessibility of security data during audits and investigations. \nEstablished a cross-functional approach with Product and DevOps teams to enforce secure-by-default practices, which elevated compliance scores for industry standards like SOC 2 and ISO27001. \nConducted proactive security assessments and remediated vulnerabilities within AWS services, contributing to an overall risk reduction of 25% in the security posture of applications. \nArchitected and guided the development of a distributed event-driven system that supported real-time data processing using **Kafka**, which allowed for efficient handling of over 10 TB of data daily. \nEnhanced network security by designing advanced security measures across AWS infrastructure, including implementing a zero trust model that significantly minimized potential attack vectors. \nEngaged in mentorship for junior engineers, providing comprehensive training in detection engineering and secure coding practices, which improved team competency and readiness. \nImplemented CI/CD pipelines using **GitHub Actions** that streamlined the deployment process and increased deployment frequency from bi-weekly to daily. \nDeveloped a strategy for database performance optimization through indexing and query tuning, which reduced read latencies by 50% for critical applications. \nOptimized the existing infrastructure for cost and performance, achieving over $50,000 in annual savings through effective resource management and rightsizing of services. \nBuilt an observability framework that utilized monitoring tools to provide insights on system health and performance, minimizing downtime and enhancing user experience."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Led the implementation of security measures across cloud and on-premises environments, which resulted in a 20% decrease in average incident response time. \nDesigned and maintained a comprehensive log onboarding process, improving data visibility and incident investigation efficiency by integrating Splunk with existing infrastructure applications. \nDeveloped automated scripts using **Python** to facilitate routine security checks and configuration audits, which decreased manual effort by 40%. \nEngaged with cross-functional teams to implement identity and access management best practices, achieving a 15% reduction in unauthorized access incidents. \nContributed to the architectural design of security tools integration using APIs, enhancing the overall security effectiveness of the systems. \nImplemented security incident detection methodologies that aligned with industry frameworks, attaining a robust incident response capability that improved security posture. \nDrove initiatives for automated compliance reporting, which resulted in faster audit cycles and stronger visibility into compliance posture. \nSupported technology migrations and major releases, ensuring security assessments were conducted and that potential risks were addressed proactively. \nCollaborated with IT teams to refine patch management processes, significantly reducing vulnerabilities in production systems. \nMentored new team members, fostering knowledge sharing and best practices which uplifted the team's operational capabilities. \nDeveloped and documented standard operating procedures for incident response, streamlining processes and ensuring consistency across the team."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Assisted in the configuration and maintenance of security tools and systems, ensuring optimal performance and alignment with security best practices. \nHelped support incident response team by gathering logs and data needed for investigations, contributing to a quicker resolution of security incidents. \nParticipated in vulnerability assessments and penetration testing initiatives that provided insights into system weaknesses and guided remediation efforts. \nContributed towards the documentation of security processes and protocols, enhancing overall team efficiency and knowledge retention."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Bash \n**Cloud & Infrastructure**: AWS (EC2, ECS, Lambda, CloudWatch, S3), Terraform, **Docker**, **Kubernetes** \n**DevOps**: CI/CD (GitHub Actions), Infrastructure as Code \n**Security Technologies**: Splunk, EDR tools (CrowdStrike, Sentinel One), SOAR technologies, API Security \n**Networking**: VPC, Transit Gateway, Security Protocols, Network Troubleshooting \n**Observability**: Monitoring and Logging (Splunk, ELK) \n**Other**: Detection Engineering, Cybersecurity Compliance Standards (SOC 2, ISO27001)",
+  "apply_company": "SpyCloud",
+  "method": "Tymon"
+}

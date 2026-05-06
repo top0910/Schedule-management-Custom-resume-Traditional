@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Solutions Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-4b3b41397/",
+  "profile_summary": "Results-driven Senior Solutions Engineer with 9+ years of experience in delivering innovative SaaS solutions, specializing in **Smartsheet** integrations and workflow enhancements. Proven expertise in solution design and technical leadership, adept at collaborating with cross-functional teams to drive customer engagement and implement effective technical strategies. Skilled in using **Salesforce**, **Google Apps**, and the **MS Suite** to streamline processes and enhance business acumen. Demonstrated success in problem solving and applying a consultative approach to align with client needs. Comprehensive knowledge of application development and utilizing **Apache Kafka**, **RabbitMQ**, and **Redis** technologies, ensuring robust and scalable solutions are delivered efficiently.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Solutions Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Spearheaded the design and development of a web-based customer management platform as a **SaaS** solution, utilizing **.NET 7**, **ReactJS**, and **Next.js**, enhancing user satisfaction by **25%**.\nDesigned a modular **solution architecture** and implemented a microservices strategy using **.NET Core**, ensuring scalability and maintainability.\nIntegrated **Apache Kafka** for real-time data streaming and **RabbitMQ** for task queuing to enhance system resilience and throughput.\nEmployed **Redis** for efficient caching of frequently accessed data, leading to a **35%** improvement in response times and reduced database load.\nDeveloped and documented RESTful APIs in **.NET**, connected to a **MongoDB** database to facilitate seamless data access and **integrations** across multiple services.\nEstablished CI/CD pipelines in **Azure DevOps**, dramatically reducing deployment time by **40%** through improved workflows.\nOptimized **MSSQL** database queries, resulting in a **20%** reduction in average query execution time.\nCollaborated closely with UX/UI designers to enhance customer engagement through an intuitive and user-friendly platform interface.\nDeveloped a reporting engine leveraging **D3.js** and **Three.js** for robust and interactive data visualizations, delivering actionable insights.\nImplemented **JWT**-based authentication and authorization protocols, enhancing application security effectively.\nProvided technical leadership and support within cross-functional teams, ensuring a consultative approach to problem-solving and strategy execution.\nEngaged in continuous collaboration and communication, demonstrating adaptability and business acumen to meet evolving project demands.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and implemented a cloud-based project management solution utilizing **Smartsheet** and best practices for **SaaS** applications, resulting in a 15% increase in team collaboration efficiency.\nEnhanced solution architecture with a focus on **solution design** and **workflow** optimization, enabling seamless integrations with existing systems.\nEngaged in technical leadership by creating custom integrations and facilitating workflows that improved **customer engagement** metrics and streamlined project delivery.\nLeveraged **PostgreSQL** for efficient data storage and retrieval, developing **RESTful APIs** that facilitated real-time access while ensuring robust performance.\nUtilized **RabbitMQ** and **Apache Kafka** to establish microservices architecture, enhancing overall system scalability and responsiveness.\nImplemented CI/CD pipelines using **GitHub Actions** that decreased production deployment errors by 30%, promoting a culture of continuous improvement and adaptability.\nConducted intensive code reviews and mentoring sessions, fostering a collaborative environment that improved team productivity and encouraged problem-solving initiatives.\nDeveloped interactive reporting solutions using **D3.js**, enhancing collaboration through visual project tracking and status updates.\nOptimized **MSSQL** and **MySQL** databases for better performance and retrieval capabilities, ensuring that critical data is readily accessible.\nCollaborated with stakeholders using tools like **Google Apps** and **MS Suite** to define project requirements and timelines, ensuring successful and timely project execution.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Implemented **Smartsheet** integrations to streamline the workflow and boost efficiency, contributing to a 20% increase in team productivity.\nDesigned and developed **SaaS** solutions for customer engagement using **Angular** and C#, improving user interaction and satisfaction.\nExecuted technical leadership by coordinating with cross-functional teams to ensure successful project delivery, resulting in improved collaboration and teamwork.\nOptimized existing systems with a consultative approach, enhancing solution architecture and business acumen for strategic development.\nCreated and maintained reusable components, providing flexibility for future projects and reducing development time.\nFacilitated workflow automation and integration with **Salesforce** for sales support, improving data accuracy and reducing manual errors.\nProduced comprehensive technical documentation and user guides, significantly enhancing knowledge transfer across teams.\nParticipated in problem-solving sessions and code reviews, ensuring adherence to coding standards and alignment with project goals.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks**\n\tHTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Cloud & Infrastructure**\n\tAWS, Azure, CI/CD pipelines\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tGit, GitHub\n\n**Other**\n\tUX/UI Design, Python, Redux, Solidity, Ether.js, Web3.js, Ethereum, Smartsheet, SaaS, solution design, workflow, integrations, Salesforce, Google Apps, MS Suite, technical leadership, customer engagement, solution architecture, consultative approach, collaboration, problem solving, business acumen, sales support, communication, adaptability, teamwork",
+  "apply_company": "Smartsheet"
+}

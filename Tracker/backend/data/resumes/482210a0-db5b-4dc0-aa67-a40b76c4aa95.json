@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Platform Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Platform Engineer with over 8 years of experience in developing high-throughput, low-latency distributed systems. Expertise in system architecture, cloud technologies, and automation to enhance the reliability and scalability of production environments. Demonstrated ownership in designing complex infrastructure solutions while focusing on performance metrics and business outcomes in the adtech industry. Heavy involvement in establishing observability standards and CI/CD practices to enable seamless operational excellence.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Platform Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Led the architectural redesign of a distributed ad-serving platform using **Kubernetes** and **Terraform**, optimizing system performance to handle over 200,000 requests per second with less than 100 milliseconds latency.\nImplemented composable **Infrastructure as Code** (IaC) patterns, which resulted in a 30% reduction in deployment time and improved resource utilization across multiple environments.\nDeveloped monitoring and alerting pipelines utilizing **Prometheus** and **Grafana**, enabling a proactive approach to incident management and improving uptime to 99.9%.\nExecuted strategic scaling techniques including horizontal scaling and load balancing, resulting in reductions of over 40% in operational costs while achieving optimal performance metrics.\nOwned the roadmap and architectural standards for a multi-team project encompassing over 15 engineers, driving technical discussions on trade-offs between cost efficiencies and system reliability.\nImplemented CI/CD pipelines using **GitHub Actions**, allowing safe deployment and rollback, eliminating downtime during releases by 90%.\nDesigned and developed a real-time monitoring solution to track service-level indicators (SLIs) and service-level objectives (SLOs) for critical services, significantly enhancing system reliability and performance tracking.\nSpearheaded incident response initiatives and postmortems, which led to the identification and mitigation of recurring issues, decreasing service interruptions by 60%.\nConceived an event-driven fallback architecture integrated with **Kafka**, which improved data processing times for advertisement delivery, ensuring consistent performance even under peak loads.\nMentored junior engineers on best practices in system observability, automation, and security, fostering a culture of continuous improvement within the engineering team.\nDeveloped comprehensive security measures including IAM, network segmentation, and encryption practices, reducing potential vulnerabilities by addressing key risks at each layer of the architecture.\nCollaborated with cross-functional teams to enhance data processing efficiency by developing advanced **API Gateways** that allowed for idempotent and rate-limited request handling.\nIntegrated advanced **GitOps** workflows utilizing **Argo CD** for streamlined deployments, improving operational consistency and traceability.\nChampioned the implementation of observability tools such as **Loki** and **Tempo**, supporting enhanced visibility and troubleshooting capabilities across multi-cloud platforms.\nAchieved performance optimization through the careful analysis of application bottlenecks using **PromQL**, directly leading to improved user experience in ad delivery metrics."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Designed high-availability services for a healthcare application using **AWS** services such as **EKS**, **EC2**, and **RDS**, which enhanced system uptime and response times for over 20,000 concurrent users.\nCollaborated with multiple engineering teams to establish CI/CD pipelines with **AWS CodePipeline**, resulting in a 50% decrease in deployment failures.\nBuilt a secure API Gateway leveraging **OAuth2** for authentication, providing improved security and access control while streamlining the user experience across interconnected applications.\nImplemented caching mechanisms with **Redis**, reducing data retrieval times by 70% and enhancing overall application responsiveness.\nEngaged in trade-off discussions regarding system architecture, focusing on cost-effective solutions that maintained compliance with healthcare regulations while maximizing service availability.\nCreated data processing workflows that reduced operational costs by 20% through strategic cloud resource allocation and efficient data management patterns.\nUtilized **Docker** containers for microservices, enhancing system modularity and facilitating seamless updates without service interruptions.\nDrove a metrics-driven culture by establishing key performance metrics across the platform, enabling faster decision-making and improved operational transparency.\nEnhanced application observability by implementing **Kubernetes** logging and monitoring tools, which resulted in shorter incident response times and increased team efficiency.\nFacilitated knowledge sharing sessions with peers to discuss best practices in cloud infrastructure automation and maintenance, contributing to the team's continuous learning environment."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Contributed to the development of healthcare solutions within a team, focusing on backend service optimizations that improved data processing efficiency by 30%.\nParticipated in system design discussions, contributing insights on the implementation of robust and scalable backend architectures that supported the business's evolving needs.\nEngaged in code reviews and pair programming to ensure high code quality and adherence to best practices across the engineering team.\nUtilized **Python** for automation tasks, streamlining repetitive processes and reducing manual workload, which allowed for a greater focus on new features.\nAssisted in the deployment of CI/CD practices that improved release cycles, helping the team adapt swiftly to changing requirements in the healthcare landscape.\nDeveloped lightweight microservices that handled critical data integration tasks, facilitating effective communication between different healthcare systems.\nCollaborated with QA teams to implement comprehensive testing strategies, ensuring high-quality releases and minimizing production issues."
+    }
+  ],
+  "skills": "Programming Languages: Go, Python, TypeScript\n\nCloud & Infrastructure: AWS (EC2, EKS, RDS, S3), Terraform, CDK\n\nDevOps & Automation: GitHub Actions, AWS CodePipeline, Kubernetes, Docker, GitOps\n\nMonitoring & Observability: Prometheus, Grafana, Loki, Tempo, distributed tracing\n\nMessaging Technologies: Kafka\n\nCaching: Redis\n\nCI/CD & Deployment: Infrastructure as Code, CI/CD Pipelines, API Gateway\n\nSecurity: IAM, encryption, network segmentation, zero trust strategies\n\nPerformance Optimization: horizontal scaling, load balancing, idempotency, eventual consistency",
+  "apply_company": "AppLovin",
+  "method": "Tymon"
+}

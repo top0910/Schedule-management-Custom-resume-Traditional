@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Infrastructure Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Infrastructure Engineer with over 8 years of experience in building and optimizing high-throughput, distributed systems. Core expertise includes system architecture, scalability, and data management, driving architectural ownership in production-scale environments. Proven ability to design, implement, and manage expansive backend systems that handle concurrent connections while addressing business-critical challenges across the globe.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Infrastructure Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the architectural design of a multi-threaded backend infrastructure, optimizing data management for hundreds of billions of files, resulting in support for millions of concurrent connections while maintaining around-the-clock system reliability.\nEngineered and implemented event-driven architecture using **Kafka** and **RabbitMQ**, significantly enhancing inter-service communication and reducing latency for file operations by 30%.\nDeveloped a security layer utilizing **OAuth2** and multi-factor authentication, which streamlined access control and reduced unauthorized access incidents by 50%.\nEstablished best practices for microservices integration and implemented a CI/CD pipeline using **GitHub Actions** that decreased deployment times by 40%, facilitating faster feature delivery.\nImplemented caching strategies with **Redis** to store frequently accessed data, which resulted in a 60% reduction in read latency and optimized resource utilization.\nMentored a team of 5 junior engineers through knowledge-sharing sessions, enhancing the team's implementation of design patterns such as **CQRS** and **Saga**, thus increasing code quality and maintainability.\nInitialized data observability practices utilizing **Prometheus** and **Grafana** for system metrics, leading to 20% faster incident response times.\nDesigned a phased approach to system scaling, successfully enhancing throughput capacity to manage over 60 petabytes of user data, which was crucial for sustaining growth.\nCrafted a roadmap for cloud services adoption, leveraging **AWS EC2**, **ECS**, **RDS**, and **S3** to ensure resilient and scalable architecture across services.\nPerformed detailed trade-off analysis during architecture discussions that shaped direction for system component integration, thereby increasing project efficiency by minimizing technical debt.\nIntroduced robust backup and disaster recovery protocols that facilitated a recovery time objective (RTO) reduction from 24 hours to 1 hour, safeguarding data consistency and availability.\nImplemented performance tuning strategies on databases by optimizing index utilization which improved query response times by 25%.\nCollaborated with product teams to create versioned APIs that were secured and rate-limited, ensuring robust interaction between client applications and backend services.\nDrove initiatives for interoperability enhancements across diverse ecosystems by integrating APIs across multiple platforms, facilitating better service accessibility and user experience.\nAnalyzed and optimized system performance for Dropbox’s analytics platform, maintaining its competitive edge in data extraction capabilities and enabling deeper insights into user interactions."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Contributed to the development of high-availability systems in a healthcare platform by designing service-oriented architecture that supported thousands of concurrent users, ensuring seamless service delivery during peak demand.\nCollaborated with cross-functional teams to implement RESTful APIs, ensuring they were well-documented, versioned, and included security features, enhancing integrability with third-party services.\nAssisted in the migration of legacy systems to modern frameworks, which improved deployment frequencies and reduced response times under high-load conditions.\nExecuted performance monitoring strategy using **Datadog** and integrated alerts for proactive system management, leading to a 15% decrease in downtime incidents.\nFacilitated knowledge transfer sessions, focusing on coding best practices, which improved team productivity and reduced onboarding time for new developers, resulting in a smoother transition of processes."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Played a key role in developing and maintaining a planned peer-to-peer healthcare application framework, which improved patient data sharing capabilities and decreased administrative delays.\nInvolved in the empirical analysis of system patterns and performance metrics for applications, directly leading to targeted optimizations based on user feedback and system output analysis.\nImplemented automated testing strategies, setting up **Jenkins** for CI processes to assure code quality and consistency throughout the software lifecycle.\nEngaged with stakeholders to gather requirements and translate them into technical tasks, improving cross-team communication and project visibility."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Java, Go, C/C++  \n**Backend Frameworks**: Node.js, Spring  \n**Databases**: MongoDB, PostgreSQL  \n**API Technologies**: REST, GraphQL, OAuth2  \n**DevOps**: GitHub Actions, Jenkins, Docker, Kubernetes  \n**Cloud & Infrastructure**: AWS (EC2, ECS, RDS, S3), Infrastructure as Code  \n**Other**: Kafka, RabbitMQ, Redis, Prometheus, Grafana, Semaphores, Mutexes",
+  "apply_company": "Dropbox",
+  "method": "Tymon"
+}

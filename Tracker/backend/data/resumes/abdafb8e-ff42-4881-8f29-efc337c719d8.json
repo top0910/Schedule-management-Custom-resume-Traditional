@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior DevOps Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior DevOps Engineer with over 8 years of experience specializing in high-scale AWS environments and cloud infrastructure. Proven expertise in architecting solutions that drive performance, reliability, and security in production systems. Demonstrated ownership of complex projects involving infrastructure as code, workload migration, and containerization strategies, specifically within AdTech and enterprise domains. Adept at mentoring teams and implementing robust DevOps practices to enhance operational efficiency and facilitate organizational growth.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior DevOps Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Led the transition of high-traffic workloads from EC2 to a modern, containerized Amazon EKS architecture, ensuring a 30% reduction in latency during migration by utilizing deployment strategies that facilitated minimal downtime. \nArchitected AWS account separation into distinct environments (Dev, Staging, Prod) with robust guardrails, achieving a 25% improvement in security compliance and operational efficiency. \nDesigned and maintained a DRY, component-driven infrastructure using **Terraform** and **Atmos**, enhancing the team's ability to manage complex infrastructure configurations across multi-account structures. \nArchitected and operated multi-tenant Kubernetes platforms focusing on namespace isolation, RBAC models, and cluster security, successfully reducing unauthorized access incidents by 40%. \nImplemented and optimized CI/CD pipelines using **GitOps** principles, integrating **ArgoCD** and **GitHub Actions** to automate the software delivery lifecycle, which reduced deployment time by 50%. \nActed as a subject matter expert, mentoring engineering teams on troubleshooting and architectural best practices, leading to a 15% increase in team capability and project delivery speeds. \nManaged cloud-native security components, including secrets and encryption using **AWS Secrets Manager** and **KMS**, ensuring secure cross-account access and integration with Kubernetes infrastructure. \nCollaborated with cross-functional teams to enforce security guardrails such as IAM Permission Boundaries and SCPs, significantly lowering security vulnerabilities across environments. \nDeveloped custom automation and migration tooling using **Golang** and **Python**, reducing manual operational tasks by 70% and improving overall productivity. \nImplemented enterprise monitoring suites like **Datadog** and **Prometheus**, enhancing observability of systems and providing actionable insights that informed infrastructure improvements. \nIntroduced **Argo Rollouts** for effective **Canary** and **Blue/Green deployments**, which minimized risk during production releases and improved user experience metrics. \nExecuted strategies for FinOps and cost governance, utilizing tools like **KubeCost** to optimize spending during account migrations, achieving noticeable cost savings and improved allocation of resources. \nDesigned and enforced compliance policies using tools like **OPA** and **Kyverno**, ensuring governance aligned with industry standards and regulations. \nAdopted progressive delivery practices to enhance feature rollouts while maintaining platform stability and reliability. \nSpearheaded initiatives towards building internal developer platforms (IDPs), streamlining workflows and promoting self-service capabilities within the new EKS architecture."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Orchestrated deployments for a healthcare client, leveraging **Docker** and **Kubernetes** to containerize applications, leading to a 20% enhancement in resource utilization and scalability. \nDeveloped automation scripts using **Bash** and **Python** to streamline software deployment processes, significantly reducing deployment times from hours to minutes. \nImplemented monitoring solutions using **Grafana** and **Prometheus**, creating dashboards that provided insights into application performance metrics and reducing incident response times by 30%. \nCollaborated with development teams to establish a CI/CD pipeline leveraging **Jenkins**, achieving seamless integration and quicker release cycles that improved customer satisfaction rates. \nDesigned and executed disaster recovery plans, ensuring high availability and data integrity, achieving 99.9% uptime for critical healthcare applications. \nLed migration projects to move legacy systems to the cloud, resulting in enhanced system resilience and reduced operational costs by 15%. \nEstablished governance frameworks using **AWS Organizations**, ensuring compliance and efficient resource management across multiple accounts. \nArchitected secure networking strategies for cloud connections, dramatically improving security posture through strategic design and implementation of VPCs and subnets. \nCoached junior engineers on DevOps practices and best standards, contributing to their professional development and increasing team capacity to deliver projects successfully. \nImplemented data encryption and security measures across multiple services, safeguarding sensitive data and ensuring compliance with healthcare regulations."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Assisted in the development of infrastructure as code practices using **Terraform**, facilitating consistency and speed in environment provisioning and management. \nConducted security audits of cloud resources, identifying vulnerabilities and implementing corrective actions that enhanced overall security protocols. \nParticipated in team efforts to optimize cloud costs, implementing tagging strategies that improved resource visibility and accountability. \nContributed to the setup of CI/CD processes, focusing on quality assurance through automated testing frameworks which enhanced reliability in software deployments. \nResolved deployment issues within Kubernetes environments, improving the stability of applications and leading to increased user satisfaction. \nActively engaged in capacity planning discussions to ensure optimal resource allocation, which reduced resource wastage and improved application responsiveness. \nDocumented system architectures and workflows to create a knowledge base, fostering better collaboration among teams and supporting onboarding processes for new team members. \nFacilitated cross-team workshops on **Cloud security**, promoting awareness of best practices and compliance standards. \nSupported incident response efforts, conducting root cause analysis on outages to improve resilience and prevent future occurrences. \nInitiated performance tuning tasks for existing applications, which enhanced application throughput and reduced response latency significantly."
+    }
+  ],
+  "skills": "**Programming Languages**: Golang, Python, Bash\n\n**Backend Frameworks**: Docker, Kubernetes, Terraform, Atmos\n\n**DevOps Tools**: GitHub Actions, ArgoCD, Jenkins\n\n**Cloud Services**: AWS (EC2, EKS, S3, RDS, Secrets Manager, KMS)\n\n**Observability**: Datadog, Grafana, Prometheus\n\n**Security**: IAM, OPA, Kyverno\n\n**Other**: FinOps, Cost Allocation, Multi-Account Governance, Infrastructure as Code, GitOps",
+  "apply_company": "EverOps",
+  "method": "Tymon"
+}

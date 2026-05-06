@@ -1,0 +1,48 @@
+{
+  "name": "Alexander Babai",
+  "role_name": "Senior Software Engineer",
+  "email": "alexbabai08@outlook.com",
+  "phone": "732 779 264",
+  "address": "Warsaw, Mazowieckie, Poland",
+  "linkedin": "https://www.linkedin.com/in/alebabai/, https://github.com/alebabai",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in developing distributed systems and scalable web applications. Demonstrates a strong architectural ownership with expertise in building high-throughput platforms, implementing containerized microservices architecture, and making data-driven solutions in the live events and ticketing industry. Proven track record of engineering leadership and performance optimization with the ability to transition complex business challenges into robust technical solutions.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Information Technology Software",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "Belarus",
+      "university": "Yanka Kupala State University of Grodno"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "SOFTSWISS",
+      "from_date": "Jan 2021",
+      "to_date": "Present",
+      "location": "Warsaw, Poland (Remote)",
+      "responsibilities": "Designed and implemented a containerized microservices architecture using **Docker** and **Kubernetes** to facilitate continuous deployment and high scalability, resulting in a reduction of deployment times by 30% while supporting over 15k concurrent users.\nLed the architectural design of a distributed event-driven system leveraging **AWS services** including **EC2**, **ECS**, and **S3**, enabling data processing of over 1 million transactions per day while ensuring low latency and high reliability.\nArchitected and maintained a comprehensive **CI/CD pipeline** using **GitHub Actions** for automated testing and deployment, increasing code deployment frequency from bi-weekly to multiple times a day while ensuring a rollback capability to mitigate downtime.\nImplemented **observability tools** with **Datadog** to monitor system performance, proactively identifying bottlenecks and reducing service response times by 25% through optimized API calls.\nManaged and mentored a team of 6 engineers, driving architectural discussions and establishing coding standards that improved team productivity and code quality, leading to a 40% reduction in critical bugs post-release.\nDeveloped secure RESTful APIs adhering to **OAuth2** standards with rate limiting and fallback mechanisms for resilience, enabling seamless integrations with third-party services in the ticketing ecosystem.\nEvaluated and integrated new technologies, including **Elasticsearch** for enhanced search functionality within the platform, improving user query response times from several seconds to under 200 milliseconds.\nImplemented caching strategies with **Redis** to reduce database load and decrease data retrieval times by 50%, leading to an overall improvement in user experience metrics.\nDesigned and executed a database sharding strategy considering data locality, which resulted in improved data access patterns and optimized performance under peak loads of ticket sales events.\nCreated and maintained efficient transactional patterns using **CQRS** and **Saga** architecture, ensuring eventual consistency and reliability across extensive inventory management systems.\nDeveloped and deployed high-performance **React** front-end applications using **TypeScript**, enhancing user-facing features that led to a 20% increase in user engagement.\nConducted system trade-off analyses to balance between performance optimization and budget constraints for cloud resources, achieving a 15% reduction in operational costs per transaction.\nEstablished robust monitoring and alerting systems across services, resulting in a significant decrease of incident response time and improved service availability to 99.9%.\nParticipated in cross-functional teams to align technical solutions with business objectives, enhancing collaboration across design and development for improved product outcomes.\nProduced detailed documentation and architectural diagrams to facilitate knowledge sharing and onboarding for new team members, significantly enhancing team onboarding effectiveness."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Sprial Scout",
+      "from_date": "Oct 2020",
+      "to_date": "Jan 2021",
+      "location": "Minsk, Belarus",
+      "responsibilities": "Developed core functionalities of a healthcare management system using **Python** and **FastAPI**, achieving seamless integration with existing Electronic Health Record (EHR) systems and improving operational efficiency by 40%.\nImplemented secure **RESTful APIs** with JWT authentication for access control, reducing unauthorized access incidents and enhancing patient data security measures by adhering to HIPAA compliance standards.\nCollaborated with cross-functional teams to design user-friendly interfaces in **React** and **TypeScript**, resulting in a marked improvement in user satisfaction and retention rates by 30%.\nParticipated in architectural discussions to refine application design, integrating microservices while enhancing scalability, leading to an increase in application capacity to handle double the usual request volumes during peak times.\nDesigned and optimized database schemas in **Postgres**, improving data access speeds through indexing strategies, which cut down data retrieval times by 15% and improved overall system performance.\nDrove performance optimizations using structured logging and monitoring, implementing **Datadog** to identify performance bottlenecks, resulting in a 25% reduction in average response times across the application stack.\nEnhanced reliability through automated testing strategies utilizing **pytest**, which decreased the incidence of post-deployment defects and improved overall code coverage by 20%.\nWorked closely with product managers to understand user requirements and translate them into technical specifications, ensuring deliverables met business needs and user expectations consistently.\nFacilitated team knowledge-sharing sessions on best coding practices and architectural patterns, fostering an environment of continuous learning that improved team collaboration and performance."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EPAM Systems",
+      "from_date": "Aug 2016",
+      "to_date": "Oct 2020",
+      "location": "Grodno, Belarus",
+      "responsibilities": "Contributed to the development of an online ticket booking platform by implementing backend services using **C#** and **.NET Core**, leading to an increase in transaction throughput by 25% during high-traffic events.\nParticipated in the migration of legacy systems to modern cloud infrastructure using **AWS** services, ensuring minimal downtime and a successful transition within budgetary constraints.\nDesigned and implemented a caching strategy utilizing **Memcached** to improve system performance, reducing average load times of the platform by 50% and supporting an increase in user traffic.\nWorked within an Agile team environment to develop user stories, iteratively improving the system flexibility, and enhancing the overall response from user feedback processes.\nEngaged in code reviews and pair programming activities, which improved team cohesion and code quality while educating less experienced developers on software design principles."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Go, C#, TypeScript\n**Frameworks**: FastAPI, .NET Core, React\n**Datastores**: PostgreSQL, Redis, Memcached, Elasticsearch\n**Cloud**: AWS, Kubernetes, Argo\n**Version Control**: GitLab\n**Observability**: Datadog\n**AI Tooling**: Cursor, GitHub Copilot, Claude Code\n**Client-side**: Swift, Kotlin",
+  "apply_company": "SeatGeek",
+  "method": "Tymon"
+}

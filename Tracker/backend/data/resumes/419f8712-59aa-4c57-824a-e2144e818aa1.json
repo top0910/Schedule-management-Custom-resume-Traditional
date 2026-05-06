@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Site Reliability Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Site Reliability Engineer with over 8 years of experience specializing in building highly available, distributed systems. Proven expertise in designing, implementing, and maintaining production-scale architectures that process millions of transactions daily. Architected systems with a focus on fault tolerance, data consistency, and performance optimization in fintech environments, including payment processing platforms. Extensive experience collaborating with cross-functional teams to ensure reliability and operational excellence, leveraging a strong background in cloud infrastructure and observability tools.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Site Reliability Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Owned the reliability and performance of a high-throughput fintech payments platform, reaching over 4 million transactions daily across 20 countries, ensuring low latency and high availability.\nDesigned system architecture emphasizing atomic transactions, handling external dependencies that varied by market, and implemented granular SLOs to maintain merchant trust and conversion rates.\nLed efforts in improving incident response processes by defining and automating alerting mechanisms, resulting in a 30% reduction in incident resolution time and improved SLA compliance.\nDeveloped and implemented monitoring strategies utilizing distributed tracing and logging, which enhanced observability and made failure patterns more predictable, enabling proactive incident management.\nBuilt scalable infrastructure using infrastructure as code with Terraform, facilitating rapid scalability by leveraging AWS services like EKS, enhancing deployment efficiency by 40%.\nImplemented strategies for failure handling, including graceful degradation and retries, preventing inconsistencies and ensuring reliable transaction processing, resulting in a 20% decrease in failed transactions.\nConducted postmortems on incidents, driving preventative improvements that led to a 15% decrease in recurring incidents and ensuring robust learnings were encoded into operational practices.\nAutomated operational workflows that reduced manual interventions, increasing system resilience and enabling the team to respond to incidents with speed and accuracy.\nMentored junior engineers in SRE best practices, fostering a culture of ownership and proactive problem-solving within the engineering team, which led to the successful onboarding of 5 new team members within 6 months.\nParticipated in on-call rotations, maintaining 100% uptime under peak traffic conditions, developing strategies for load balancing and resource allocation that absorbed unpredictable traffic spikes effectively.\nActively collaborated with product teams to integrate reliability considerations into system designs, thereby reducing potential liabilities and maintaining system integrity across features.\nDefined and enforced architectural standards for the team, ensuring scalability and performance best practices across various projects while aligning with business objectives."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Contributed to the design and implementation of high-availability healthcare systems ensuring compliance with regulatory requirements while improving patient data availability.\nDeveloped infrastructure automation scripts using **Terraform**, streamlining deployment workflows and reducing deployment errors by 25% in a mission-critical healthcare environment.\nLed initiatives to enhance system observability by introducing monitoring solutions that provided real-time insights into system performance, reducing mean time to recovery by 20%.\nCollaborated with cross-functional teams to devise and implement disaster recovery strategies, achieving a recovery time objective (RTO) of under 2 hours and ensuring patient data integrity during outages.\nIdentified and resolved performance bottlenecks through rigorous analysis and tuning, resulting in latency reductions of up to 15% across key application functionalities.\nParticipated in designing and executing a comprehensive testing strategy that included automated and manual testing processes, ensuring high-quality code releases and system stability."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Engaged in maintenance and improvement of legacy healthcare systems, focusing on enhancing reliability and user experience through targeted system updates.\nSupported incident management processes, responding to issues in a timely manner, and performing root cause analysis to implement appropriate fixes and updates to systems.\nContributed to defining service level agreements (SLAs) and metrics that aligned operational capabilities with business objectives, maintaining high levels of service reliability.\nAssisted in the migration of on-premise legacy systems to cloud infrastructure, advocating for **AWS** solutions to achieve operational efficiency and scalability."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Python, Bash\n\n**Cloud Services**: AWS (EKS, networking, IAM, scaling patterns), Terraform, Kubernetes\n\n**Monitoring & Observability**: Metrics, logs, distributed tracing, incident response tools\n\n**DevOps Tools**: Infrastructure as Code, CI/CD tools\ndocker, helm, jenkins\n\n**Transactional Patterns**: Idempotency, graceful degradation, retries, backoff strategies\n\n**System Design**: High-availability systems, fault tolerance, distributed systems architectures\n\n**Other Skills**: Incident management, performance tuning, automation of operational tasks",
+  "apply_company": "PawaPay",
+  "method": "Tymon"
+}

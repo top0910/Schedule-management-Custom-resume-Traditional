@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Site Reliability Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-7535483b9/",
+  "profile_summary": "Senior Site Reliability Engineer with over 8 years of expertise in building and operating high-performance, scalable systems. Core competencies include architectural design ownership, system reliability, and operational excellence in distributed environments. Demonstrated success in enhancing system performance, improving SLOs, and implementing self-healing mechanisms for high-throughput platforms. Experienced in the API-first approach within SaaS environments, particularly in search and discovery technologies.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Site Reliability Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and implemented automated incident response systems resulting in a 30% reduction of mean time to recovery (MTTR) under high concurrency conditions across a multi-cloud infrastructure. Developed and optimized monitoring frameworks using **Datadog** to compute SLOs and maintain error budgets, significantly enhancing system reliability for over 10,000 clients.\nImplemented operational scalability for the search platform, enabling handling of over 1.5 trillion searches annually with a 99.999% availability, achieving robust performance metrics and operational excellence.\nLed architectural tradeoff discussions on deploying **Kubernetes** clusters alongside **AWS** and **Azure**, which improved infrastructure efficiency and reduced operational costs by 25% while ensuring service availability.\nMaintained the infrastructure as code through **Terraform**, contributing to a smooth deployment pipeline with **GitHub Actions**, which increased deployment frequency by 40% while ensuring rollback capabilities and adherence to CI/CD best practices.\nMentored a team of 6 engineers on best practices for building reliable systems, fostering a culture of quality and performance optimization that inspired enhanced team productivity and instilled leadership values in the team.\nEngineered self-healing systems utilizing proactive monitoring strategies that automated recovery processes, which significantly reduced technical debt and manual errors, consequently increasing uptime metrics and customer satisfaction scores.\nDeveloped a comprehensive API gateway to support secure, versioned, and rate-limited access to services, ensuring compliance with security standards while facilitating seamless integration across internal and external services.\nBuilt a robust caching layer using **Redis** to store frequently accessed data, reducing read latency by 85% under peak loads and enhancing overall user search experience for thousands of concurrent users.\nImplemented security layers with OAuth2 for every API endpoint, significantly reducing unauthorized access risks and ensuring data integrity across all customer interactions.\nDrove strategic initiatives for capacity planning and performance benchmarking, leading tests that established service response times below 20 milliseconds while managing over 30 billion search requests weekly.\nConducted incident resolution drills that improved response time and incident management efficiency, directly impacting customer retention rates by improving service reliability.\nAchieved significant cost optimization in cloud spend by analyzing usage patterns and implementing resource scaling strategies, achieving a 40% reduction in overall cloud costs while maintaining high service levels.\nParticipated in cross-departmental collaborations to integrate new search features, aligning with product teams while ensuring technical feasibility and operational support is provided.\nEstablished a continuous feedback loop with product stakeholders to constantly refine operational metrics and SLOs, improving alignment with customer needs and business objectives.\nPromoted a collaborative engineering culture by initiating peer code review sessions fostering knowledge sharing, resulting in a 50% decrease in code conflicts and faster iteration cycles.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Developed and maintained the monitoring systems using **Datadog** and custom dashboards to ensure system health, enabling proactive management for healthcare applications that processed sensitive data for hundreds of clients.\nArchitected solutions that automated deployment pipelines across multiple environments, leveraging **CircleCI** which helped decrease deployment errors by 30% and increased the team’s operational velocity.\nImplemented a microservices architecture focused on service boundaries, which decreased system dependencies and promoted individual service scalability, enhancing overall system performance with reduced latency.\nManaged capacity planning efforts ensuring optimal resource utilization, implementing horizontal scaling strategies that supported traffic spikes by 200% during peak healthcare usage periods.\nEnhanced incident response capabilities by designing and integrating comprehensive observability practices, leading to a 40% faster incident resolution time and improved overall quality of service delivery.\nSupported a team of engineers by mentoring them on best practices for configuration management utilizing **Chef**, which streamlined processes and improved the flow of software delivery.\nParticipated in architectural discussions focusing on trade-off methodologies, optimizing system performance in line with business goals while enhancing system reliability and efficiency in service delivery.\nEnabled cross-functional collaboration with product management to address system performance bottlenecks, which improved user experience and resulted in increased user engagement metrics by 20%.\nContributed to scaling the architecture for a healthcare application that serviced millions of queries, ensuring data security and privacy by implementing robust access controls and auditing procedures.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Engineered API endpoints for a healthcare application using **Python**, focusing on reliability and securing sensitive patient data, which facilitated integrations across multiple platforms while adhering to strict compliance standards.\nSupported backend development by debugging and optimizing existing systems that improved application performance metrics by reducing response time under load conditions.\nCollaborated with teams on deploying projects in a **Linux** environment, contributing to enhanced configurations that optimized server performance and resource utilization during core business hours.\nParticipated in resilience testing initiatives that increased system uptime, achieving an operational reliability rate which exceeded contractual obligations with key clients.\n"
+    }
+  ],
+  "skills": "Programming Languages: Golang, Python, Ruby\nCloud Services: AWS, Azure\nCI/CD Tools: GitHub Actions, CircleCI\nInfrastructure as Code: Terraform, Chef\nContainerization: Kubernetes, Docker\nMonitoring Tools: Datadog\nCaching: Redis\nObservability: Custom Monitoring Solutions\nSecurity: OAuth2, Network Security Strategies\nSystems Management: Linux Administration, Networking, Troubleshooting\nTransactional Patterns: Self-Healing Mechanisms, Microservices, API Gateways, Scalability Strategies\n",
+  "apply_company": "Algolia",
+  "method": "Tymon"
+}

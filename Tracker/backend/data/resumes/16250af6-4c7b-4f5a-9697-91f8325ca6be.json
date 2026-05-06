@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior C Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-4b3b41397/",
+  "profile_summary": "Dynamic Senior C Engineer with over 9 years of extensive experience in high-performance application development, specializing in **dqlite**, **Raft**, and **C**. Proficient in **Golang** with a strong foundation in asynchronous programming and concurrency patterns. Hands-on expertise with **MicroK8s** and **LXD** enhances my ability to innovate and integrate within cloud-native environments. Committed to elevating project standards through automated testing, rigorous code reviews, and detailed architectural evaluations. A proven problem-solver adept at engaging with open-source communities and fostering collaboration among teams to drive performance and efficiency.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior C Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Developed features in **Golang** for a web-based platform, enhancing real-time data handling through **asynchronous programming** practices.\nArchitected the system with **MicroK8s** for container orchestration, promoting scalability and distributed architecture.\nUtilized **Raft** consensus algorithm principles to ensure high availability and data consistency across services.\nConducted **automated testing** and **stress tests** on the platform, leading to a 30% increase in reliability metrics.\nImplemented effective **code review** and **architectural review** processes to elevate code quality and maintainability.\nContributed to the **open source community engagement** initiatives, fostering collaboration and knowledge sharing with peers.\nApplied **problem-solving** techniques to address complex issues encountered during system integration.\nEngaged in **rapid learning** to adapt to emerging technologies pertinent to the project lifecycle.\nEmployed communication skills to collaborate with cross-functional teams, ensuring project goals were met on time.\nEngineered the performance of concurrent processes, utilizing effective **concurrency patterns** for enhanced application throughput.\nManaged system upgrades using **dqlite**, ensuring smooth transitions while maintaining data integrity.\nDocumented system architecture and development processes for future reference and onboarding new team members.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed a distributed database system using **Dqlite** with **Raft** consensus algorithm, enhancing data reliability and availability.\nImplemented **Golang** for scalable microservices architecture, improving system performance significantly through efficient asynchronous programming.\nConducted architectural and code reviews, ensuring adherence to best practices and boosting team productivity through mentorship sessions with junior developers.\nUtilized **MicroK8s** for creating a local Kubernetes environment, streamlining deployments and improving management of containerized applications.\nExecuted stress tests to validate the system's robustness in handling concurrent operations, which optimized query performance across **MSSQL** and **MySQL** databases.\nEngaged actively with the open source community to leverage shared resources and enhance skills, driving project advancements and innovation.\nDeveloped automated testing strategies to identify and rectify system vulnerabilities, ensuring high-quality software delivery and reducing bugs by 20%.\nImproved communication skills to effectively collaborate with stakeholders for defining system requirements, leading to timely project deliveries.\nImplemented code review practices that resulted in a 30% reduction in production errors, promoting a culture of continuous improvement.\nEnhanced rapid learning techniques among the team to quickly adapt to emerging technologies and strengthen project outcomes.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "\n- Developed scalable and efficient applications using **dqlite** and **C** to enhance system performance, implementing **asynchronous programming** techniques for improved data processing.\n- Engaged with the open source community, promoting collaboration and sharing of resources while maintaining a focus on quality through regular **code reviews** and **architectural reviews**.\n- Conducted performance assessments and **stress tests** on applications to ensure reliability and optimize concurrency patterns, resulting in a 30% increase in system throughput.\n- Integrated **Golang** features into existing codebases to leverage its concurrency capabilities, thus streamlining processes.\n- Participated in knowledge-sharing sessions, delivering insights and documentation to enhance team understanding and efficiency, fostering an environment of **rapid learning**.\n- Collaborated with cross-functional teams to enhance project delivery timelines and streamline workflows through streamlined **communication skills**.\n- Conducted automated testing to ensure code stability and reliability, resulting in a reduction of bugs reported by 25% post-deployment.\n- Supported the implementation of **MicroK8s** for container orchestration, significantly improving the deployment processes and resource management.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "Frontend Technologies: HTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n\t**Backend Frameworks**\n\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n\t**API Technologies**\n\n\tRESTful API, GraphQL\n\n\t**Databases**\n\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, dqlite\n\n\t**Cloud & Infrastructure**\n\n\tAWS, Azure, CI/CD pipelines, MicroK8s, LXD\n\n\t**Other**\n\n\tUX/UI Design, Git, GitHub, Python, Redux, Solidity, Ether.js, Web3.js, Ethereum, asynchronous programming, concurrency patterns, open source community engagement, communication skills, problem-solving, rapid learning, code review, architectural review, automated testing, stress tests\n\n\t**DevOps**\n\n\tApache Kafka, RabbitMQ, Redis\n\n\t**Testing Tools**\n\n\tNUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest",
+  "apply_company": "Canonical"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Data Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior software engineer with 8+ years of experience specializing in building data acquisition solutions and high-throughput distributed systems. Proven ownership of architecture decisions and system design in healthcare domains. Expertise in constructing resilient data pipelines that ensure operational stability and effective data retrieval. Committed to enhancing healthcare interoperability by leveraging advanced technologies, optimized deployment strategies, and secure API implementations.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Designed a scalable data acquisition platform that handles over 1 million patient records daily, focusing on API integration for seamless access to diverse health data sources. \nLed architectural decisions impacting system performance through careful tradeoff analyses between data retrieval speed and data storage costs, enabling reduction of average data latency by 30%. \nDeveloped and implemented data pipelines using **AWS Step Functions**, **Lambda**, and **DynamoDB** to ensure efficient processing of health records while ensuring a high availability SLA of 99.9%. \nMentored a team of 5 engineers, shaping best practices in CI/CD pipelines with **GitHub Actions** for rapid deployment of data acquisition services. \nEstablished a robust security framework using OAuth2 for secure API interactions, reducing potential vulnerabilities by 50% when accessing external data sources. \nSpearheaded the integration of **Redis** caching mechanisms to optimize response times for data requests, resulting in a 40% decrease in service latency under peak loads. \nCollaborated closely with cross-functional teams to create RESTful services for internal and external access to patient data, ensuring compliance with **FHIR** standards for healthcare data interoperability. \nImplemented monitoring and observability tooling to track the health of data pipelines, reducing downtime incidents by 60%. \nExecuted transaction patterns like idempotency and eventual consistency for data updates, ensuring high reliability under high concurrency scenarios. \nRefined data storage strategies utilizing **S3** for archiving health records, achieving a 20% cost reduction compared to previous solutions. \nDeveloped documentation for architecturally significant decisions, paving the way for future scalability and maintainability of the system. \nGuided discussions regarding selecting appropriate messaging technologies, favoring **Kafka** for event-driven architecture to facilitate real-time data processing. \nStandardized code quality and testing methodologies, implementing unit and integration testing frameworks to ensure high reliability of health data services. \nParticipated in capacity planning and horizontal scaling discussions, effectively preparing the system for anticipated increases in data processing requirements. \nDelivered presentations on architectural innovations and improvements, positioning the team as thought leaders in healthcare data integration."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Developed backend services utilizing **NodeJS** to support health data ingestion functionalities, processing over 200,000 transactions per day with a focus on scalability and cost efficiency. \nDesigned and implemented API endpoints that allowed for secure data transmissions to client applications, achieving compliance with security guidelines outlined in healthcare regulations. \nCollaborated on the enhancement of existing data retrieval processes by integrating **Amazon S3** for scalable storage solutions, resulting in increased accessibility of patient data. \nConducted system tests and performance reviews, successfully reducing system response times by 25% under load conditions by optimizing database queries. \nParticipated in team workshops to innovate new features, enhancing operational capabilities, and ensuring alignment with business goals for client-driven outcomes. \nStreamlined CI/CD processes using **CircleCI** for automated deployment, contributing to a more agile development cycle and higher code quality standards. \nCoordinated with healthcare specialists to translate business requirements into technical specifications, facilitating better alignment with user needs. \nUtilized Terraform for infrastructure as code practices, ensuring consistent and reproducible cloud resource management. \nEngaged in architectural synchronization meetings to ensure alignment across systems, contributing to overall design coherence and technical debt reduction."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Implemented essential backend APIs that supported user interfaces with a focus on reliability and performance, serving over 50,000 users with minimal downtime. \nCollaborated with cross-functional teams to troubleshoot and optimize data storage solutions, ensuring efficient access and retrieval of healthcare-related data.\nLearned and adapted to the architectural practices of the healthcare sector, understanding regulatory guidelines and integrating them into built systems late in the project lifecycle ensuring compliance. \nAssisted in the deployment of applications using containerization techniques with **Docker** ensuring environment consistency from development to production. \nParticipated in code reviews and pair programming sessions to establish knowledge sharing and maintain high coding standards."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, NodeJS\n\n**Backend Frameworks**: RESTful services, APIs\n\n**Databases**: DynamoDB, S3\n\n**Cloud & Infrastructure**: AWS, Terraform, Lambda, EC2\n\n**DevOps**: GitHub Actions, CircleCI, CI/CD\n\n**Caching**: Redis\n\n**Messaging Technologies**: Kafka\n\n**Data Processing**: Large-scale data pipelines, data extraction\n\n**Security**: OAuth2, Compliance with FHIR standards, Healthcare data integration\n\n**Observability**: Monitoring and logging tools\n\n**Infrastructure Management**: Infrastructure as Code, Automation strategies",
+  "apply_company": "Zus Health",
+  "method": "Tymon"
+}

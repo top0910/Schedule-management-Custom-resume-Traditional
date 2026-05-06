@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Software Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Software Engineer with 8+ years of experience in designing and developing high-throughput platforms and distributed systems. Expertise in building scalable, event-driven architectures that effectively connect families and businesses across borders while handling sensitive payment transactions securely. Proven track record of system design ownership, leading architectural decisions, and mentoring teams in fast-paced consulting environments heavily focused on communication and payment services.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed a high-scale event-driven architecture utilizing **Kafka** for messaging and **Redis** for caching, reducing payment processing latency by 35% under peak traffic conditions with over 1 million concurrent users.\nDrove architectural decision-making that established API gateway standards, integrating **OAuth2** for security, which significantly enhanced user authentication workflows and reduced breach risks by implementing robust security layers.\nDeveloped a microservices framework that facilitated seamless communication among services, ensuring idempotent APIs secured against information leakage during transactions.\nMentored a team of 12 engineers on best practices for CI/CD using **Jenkins** and **GitHub Actions**, achieving a 50% reduction in deployment times and enhancing software reliability.\nOwned the redesign of the data processing layer, implementing **AWS ECS** and **S3** for scalable data storage solutions, which improved data retrieval times by over 40% under varying loads.\nImplemented horizontal scaling strategies that allowed services to gracefully handle spikes in requests, increasing system availability to 99.9%.\nConducted trade-off analysis for choosing distributed SQL databases, improving transaction consistency and enabling eventual consistency across components in payment processing services.\nAutomated observability and monitoring using tools such as **Prometheus** and **Grafana**, which reduced incident response time from hours to minutes, enhancing overall service uptime.\nEstablished system architecture standards that guided the integration of **Docker** and **Kubernetes**, optimizing resource management in cloud environments and facilitating smoother rollbacks during critical failures.\nReduced operational costs by 25% through strategic use of Infrastructure as Code (IaC) with **Terraform**, promoting repeatable deployments and enhancing infrastructure management practices.\nImplemented Saga and CQRS patterns to manage business processes across multiple services efficiently, improving transaction auditability and process reliability.\nCollaborated cross-functionally with Business and Product teams to design user-centric solutions, ensuring alignment with business goals and bridging the gap between technical and non-technical stakeholders."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Engineered robust backend services for healthcare payment systems, employing **Node.js** and **Express** frameworks, resulting in a 30% increase in transaction volumes handled efficiently.\nIntegrated third-party payment gateways using **RESTful APIs**, enabling real-time transaction updates and substantially reducing user wait time during critical operations.\nOptimized database performance through indexing and sharding strategies on **PostgreSQL**, which improved query response times by 20% across high-frequency access patterns.\nSpearheaded the implementation of microservices-based solutions in a cross-functional team setting, enhancing service modularity and reducing deployment friction.\nParticipated in architectural review sessions to facilitate scalability discussions and establish service reliability benchmarks that aligned with healthcare regulatory requirements.\nContributed to API development ensuring compliance with data protection regulations, thereby securing sensitive patient information during transactions, improving data integrity.\nLed testing initiatives for integration and stress testing using **Jest** and **Postman**, confirming stable deployments and preventing performance degradation in production environments.\nFacilitated workshops to upskill junior engineers on asynchronous programming patterns in **JavaScript**, significantly reducing average development time for new feature rollouts."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Developed and maintained web applications in **Java** and **Spring Boot** for healthcare clients, ensuring adherence to user accessibility standards and improving user adoption rates by providing a dependable platform.\nAssisted in migrating monolithic applications to a microservices architecture, laying the groundwork for increased scalability and flexibility in ongoing development efforts, which enabled faster time-to-market for new features.\nWorked closely with QA teams to establish testing frameworks and code review processes, resulting in improved code quality and a reduction in production bugs by 15%.\nManaged integrations with existing CRM and ERP tools within the enterprise, streamlining the data collaboration process and improving operational efficiency by allowing seamless access to client information across teams.\nParticipated in sprint planning and retrospectives, contributing to process improvements that led to a cohesive development environment and timely project deliveries."
+    }
+  ],
+  "skills": "**Programming Languages**: Java, JavaScript, TypeScript, Python\n\n**Backend Frameworks**: Spring Boot, Node.js, Express\n\n**API Technologies**: RESTful APIs, OAuth2, CQRS, Saga patterns\n\n**Databases**: PostgreSQL, **Redis**, DynamoDB\n\n**Messaging Technologies**: Kafka, RabbitMQ\n\n**DevOps**: GitHub Actions, Jenkins, Docker, Kubernetes, Terraform\n\n**Cloud & Infrastructure**: AWS (EC2, ECS, RDS, S3), Infrastructure as Code\n\n**Observability and Monitoring**: Prometheus, Grafana\n\n**Testing**: Jest, Postman, Integration Testing Strategies",
+  "apply_company": "Innovative Communications and Payment Services",
+  "method": "Tymon"
+}

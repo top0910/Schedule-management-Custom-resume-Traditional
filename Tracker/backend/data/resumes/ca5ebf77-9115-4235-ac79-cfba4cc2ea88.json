@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Data Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6296183bb/",
+  "profile_summary": "Senior Data Engineer with over 8 years of experience specializing in data engineering and analytics across distributed systems at scale. Proven expertise in designing and building reliable data infrastructures, including multi-tenant architectures that serve enterprise clients in the SaaS domain. Developed production-scale systems enabling real-time analytics, achieving significant business outcomes through comprehensive systems architecture and data strategies. Demonstrated leadership in architectural decision-making and mentoring junior engineers while optimizing performance and security standards in line with best practices.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2009",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Data Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the design and implementation of ETL pipelines that successfully migrated transactional data to a columnar analytical data warehouse, enhancing data retrieval speeds by reducing average query time from 3 seconds to less than 1 second for 1,000+ concurrent users. Defined an event-driven architecture utilizing technologies like **Apache Kafka** for real-time data ingestion, improving campaign data processing speed. Guided architectural tradeoff discussions, balancing performance optimization against cost and complexity for a multi-tenant data ecosystem serving over 1,300 clients. Mentored a team of 10 engineers on modern data practices, fostering a culture of learning and innovation within the team.\nCreated comprehensive data quality frameworks that included precise validation, monitoring, and alerting tools, reducing data discrepancies by 40% through the implementation of **dbt** for streamlined transformations. Designed multi-tenant data models with effective partitioning strategies that enhanced data isolation and secured access control.\nImplemented Row-Level Security (RLS) and Role-Based Access Control (RBAC) frameworks in analytical databases, ensuring compliance with security protocols and reducing data access risks. Enhanced session-based context management, allowing secure multi-tenant queries while maintaining performance, particularly during peak dashboard usage on a SaaS platform.\nArchitected database schemas utilizing advanced indexing and partitioning strategies, improving query performance by minimizing response time for complex analytical queries. Developed materialized views and aggregated tables that enabled rapid data reporting, elevating real-time analytics and decision-making for enterprise clients.\nBuilt custom data ingestion systems processing millions of social media posts and creator metrics, resulting in a 30% increase in actionable insights generated for marketing campaigns. Led the integration of an analytics platform where optimized SQL transformations created flat, denormalized tables that supported complex dashboard visualizations.\nImplemented compression techniques that reduced data storage needs by 25% without sacrificing query performance while ensuring robust data lineage and audit trails. Collaborated closely with cross-functional teams to iterate and enhance data solutions, doubling the productivity of analytics teams through efficient operational flows. Designed dynamic permission models that supported granular data access based on organization and division levels, enhancing client trust and compliance in data handling.\nCreated a monitoring and observability layer using tools such as **Prometheus** and **Grafana**, providing unified dashboards for performance metrics that enabled quick identification of bottlenecks in data processing workflows. Streamlined the CI/CD process using **GitHub Actions** for data pipelines, reducing deployment times by 70%. Advocated for shared best practices in data engineering across the organization, significantly elevating the team's overall technical proficiency and project delivery speed."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Developed and maintained ETL processes using **Apache Airflow**, streamlining data movement and transformation from diverse sources to analytics databases, resulting in a 50% increase in data processing efficiency. Designed scalable data models that supported complex queries and insights for healthcare analytics, impacting patient care decisions based on data-driven insights.\nOptimized existing data frameworks which improved report generation speed by implementing advanced query techniques during high concurrency scenarios, drastically reducing slowness and enhancing user experience. Engaged with cross-functional teams to specify business requirements, translating them into technical solutions that resolved critical data sourcing challenges.\nCollaborated in a team of engineers to establish data governance policies that aligned with HIPAA regulations, ensuring data integrity and security across healthcare applications. Mentored junior engineers in best practices in data modeling, enhancing their skills in SQL and ETL workflows which improved team performance and project deliverables.\nParticipated in architectural reviews where I identified bottlenecks and proposed reliable solutions that eliminated downtime of data pipelines, leading to a more resilient infrastructure for data access and reporting. Enhanced data accessibility for internal clients by implementing efficient indexing strategies, reducing time for data retrieval across various dashboards. Streamlined data ingestion processes using tools like **Python** libraries (**Pandas**, **Numpy**) for data transformations, integrating seamlessly with existing architecture without impacting system performance.\nExplored new analytics tools and frameworks which broadened the capabilities of the analytics platform, leading to improved visualization and richer insights from processed data. Built custom solutions that integrated with third-party healthcare applications, enhancing user engagement and satisfaction through real-time data availability."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Assisted in the development of data processing scripts using **Python**, which supported basic ETL workflows from modular healthcare databases, providing substantial insights for research projects. Collaborated on data projects aimed at improving healthcare service delivery by recognizing patterns within processed data, leading to increased reporting accuracy.\nParticipated in team workshops aimed at enhancing technical skills of junior developers on core technologies, elevating project execution capabilities. Assisted in the creation of documentation for system processes ensuring compliance with HIPAA standards, thus supporting the governance of sensitive data access. Engaged with data cleansing and preparation workflows that facilitated effective transitions from raw data to actionable insights, allowing better utilization of analytics for healthcare metrics."
+    }
+  ],
+  "skills": "Programming Languages: Python, SQL, Java\n\nData Engineering: ETL, Data Modeling, Data Warehousing, Data Governance\n\nAnalytical Tools: Apache Airflow, dbt, Apache Kafka, Prefect\n\nDatabase Technologies: Redshift, BigQuery, ClickHouse, Snowflake\n\nCloud Services: AWS (S3, EC2, RDS)\n\nDevOps: GitHub Actions, Docker, Kubernetes\n\nTesting Frameworks: Pandas Testing, pytest\n\nObservability Tools: Prometheus, Grafana\n\nSecurity Frameworks: Row-Level Security (RLS), Role-Based Access Control (RBAC)",
+  "apply_company": "CreatorIQ",
+  "method": "Tymon"
+}

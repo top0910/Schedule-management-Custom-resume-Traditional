@@ -1,0 +1,48 @@
+{
+  "name": "WenShuo Huang",
+  "role_name": "Senior Backend Engineer",
+  "email": "wenshuohuang005@outlook.com",
+  "phone": "+18183907559",
+  "address": "San Francisco, CA, United States",
+  "linkedin": "https://www.linkedin.com/in/wenshuohuang/",
+  "profile_summary": "Senior Backend Engineer with over 8 years of experience in designing and implementing distributed systems within the computer games industry. Adept in high-throughput platforms, owning system architecture decisions, and leveraging cloud technologies for production-scale systems. Proven track record of delivering robust, scalable architectures and optimizing performance to enhance user experience.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2012",
+      "location": "US",
+      "university": "University of California, Berkeley"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "Google",
+      "from_date": "May 2022",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Demonstrated architectural ownership by designing a microservices architecture that supports 500,000 concurrent users, implementing technologies such as **Kafka** for messaging, **Redis** for caching, and leveraging cloud services like **AWS EC2** and **S3** for storage and scalability. This reduced latency by 30% under peak traffic conditions, directly improving the end-user experience.\n\nDrove architectural trade-offs by evaluating the performance impact of a new **API Gateway**, which improved service responsiveness and security while maintaining an SLA of 99.98% availability. This ensured critical game features remained operational during high-demand events.\n\nImplemented robust monitoring and observability strategies using **Prometheus** and **Grafana**, enabling real-time insight into system performance and reducing incident response time by 40%, which minimized downtime and enhanced overall system reliability.\n\nLed a team of 5 engineers to execute a comprehensive CI/CD pipeline using **GitHub Actions**, improving deployment frequency by 50% and reducing rollback incidents by 60% through rigorous testing strategies and quality assurance workflows.\n\nMentored junior engineers on best practices in system design, API development, and cloud infrastructure management, ensuring consistent knowledge transfer and improved team efficiency.\n\nEngineered a secure authentication layer implementing **OAuth2**, which mitigated potential risks in data access and significantly enhanced security compliance.\n\nArchitected a data processing layer utilizing **AWS RDS** with sharding strategies for a game analytics system, accommodating 10TB of data and improving query performance by 50% through optimized indexing strategies.\n\nCollaborated with cross-functional teams for feature rollout planning, ensuring that new game features were deployed seamlessly without any downtime, thus maintaining player engagement and satisfaction.\n\nContributed to tradeoff discussions on service ownership and database consistency models, opting for eventual consistency to balance performance and reliability as the user base grows.\n\nDesigned fallback strategies for critical APIs, implementing event-driven patterns to maintain functionality during service interruptions, ensuring a seamless gaming experience.\n\nManaged the evolution of architecture standards within the engineering team to align with industry best practices and enhance the overall software development lifecycle.\n\nOversaw high availability architecture using load balancing strategies across multiple regions, ensuring minimal latency and maximum uptime for players accessing the game globally.\n\nOptimized costs associated with cloud deployments by implementing Infrastructure as Code (IaC) practices with **Terraform**, resulting in a 20% reduction in cloud expenses through more efficient resource utilization.\n\nParticipated actively in code reviews and architectural decision-making processes, leading to improved code quality and team accountability, which enhanced project delivery timelines significantly."
+    },
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "BrightBytes",
+      "from_date": "Jul 2019",
+      "to_date": "May 2022",
+      "location": "US",
+      "responsibilities": "Contributed significantly to the backend system design, ensuring APIs were versioned and secured with **OAuth2**, which established a reliable integration platform for third-party game services and improved security by limiting unauthorized access.\n\nDesigned and implemented APIs that supported real-time interactions for gaming users, reducing response times to under 100ms during peak usage, which greatly improved user engagement and satisfaction metrics.\n\nEngaged in system optimization tasks that involved analyzing database performance, and implementing indexing strategies in **PostgreSQL** to reduce query times by 40%, enhancing gameplay analytics accuracy and usability.\n\nCollaborated on developing a service-oriented architecture that increased the flexibility of game feature additions and improved the overall speed of iterations from ideation to deployment.\n\nCoordinated closely with front-end teams to ensure seamless integration with web-based game interfaces, leading to an overall improvement in player's interactive experience and feedback scores by addressing sync issues effectively over APIs.\n\nImplemented a robust logging framework using **Elastic Stack**, ensuring that insights from user interactions were fed back into development processes, enhancing features driven by actual usage data.\n\nParticipated in cross-team collaborations to enhance performance metrics dashboards that provided visibility into backend system health for stakeholders and management, improving transparency in reporting.\n\nSuccessfully completed refactoring of legacy systems which improved code maintainability and reduced technical debt, ensuring long-term sustainability of project goals."
+    },
+    {
+      "role": "Senior FrontEnd Engineer",
+      "company": "BrightBytes",
+      "from_date": "Sep 2012",
+      "to_date": "Jul 2019",
+      "location": "US",
+      "responsibilities": "Assisted in the development of RESTful APIs for gaming functionalities with an emphasis on scalability, which facilitated the successful launch of several new game releases.\n\nImplemented testing strategies utilizing **JUnit** and **Mockito**, which resulted in reduced bugs and increased test coverage by 30%, contributing to greater product reliability.\n\nSupported the migration of monolithic services to microservices architecture, which enabled faster release cycles and higher code modularity, fostering innovation within the team.\n\nEngaged in the agile development process, partaking in sprint planning and retrospectives that enhanced team collaboration and project delivery efficiency.\n\nWorked extensively with **MySQL** and **MongoDB** to design and optimize data schema that met the scaling requirements of game data management, leading to improved performance and speed."
+    }
+  ],
+  "skills": "**Programming Languages**: Java, Python, JavaScript, SQL\n\n**Backend Frameworks**: Spring Boot, Node.js, Express.js\n\n**API Technologies**: RESTful APIs, GraphQL\n\n**Cloud & Infrastructure**: AWS EC2, AWS S3, Docker, Kubernetes, Terraform\n\n**Databases**: PostgreSQL, MySQL, MongoDB\n\n**DevOps**: Jenkins, GitHub Actions, CI/CD\n\n**Messaging & Caching**: Kafka, RabbitMQ, Redis\n\n**Performance Monitoring & Observability**: Prometheus, Grafana, Elastic Stack\n\n**Other**: Infrastructure as Code, horizontal scaling, load balancing, transactional patterns (idempotency, eventual consistency), Saga, CQRS",
+  "apply_company": "Playsaurus Inc.",
+  "method": "Tymon"
+}

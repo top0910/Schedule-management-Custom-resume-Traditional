@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Software Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-212b113b3/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in building high-throughput distributed systems and resilient architectures. Proven expertise in system design and architectural ownership demonstrating the ability to solve complex performance challenges in rapidly scaling environments. Developed solutions that significantly impact operational efficiency and business outcomes, with a strong emphasis on energy, utility, and climate resilience domains. Skilled in utilizing advanced technologies to optimize system performance and enhance service reliability while addressing critical business needs related to climate change.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2013",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the architectural redesign of a high-throughput API gateway system enabling a seamless flow of satellite data for vegetation risk assessment, enhancing data ingestion speed by 40%, thereby improving the throughput to handle 2 million requests daily.\nDefined and implemented a microservices architecture with Event-Driven patterns, utilizing **Kafka** for communication between services, which resulted in a more scalable solution that could handle 3x year-over-year growth in user traffic and data size.\nDrove technology choices for core system components, integrating **Redis** for caching and enhancing data retrieval times by 55%, while achieving significant latency reductions in processing client requests.\nImplemented a CI/CD pipeline using **GitHub Actions**, leading to a 70% decrease in release cycle times and reducing operational overhead, which directly accelerated time-to-market for new features.\nSpearheaded the adoption of **Docker** and **Kubernetes** for container orchestration, leading to a more resilient application environment capable of dynamic scaling, thus supporting peak loads without downtime during critical system updates.\nMentored a team of 10 engineers, fostering a culture of technical excellence and best practices in coding standards, which led to a 30% decrease in bug reports in production.\nDesigned and enforced security protocols encompassing OAuth2 for API authentication and authorization, effectively mitigating unauthorized access risks and protecting sensitive data.\nCollaborated cross-functionally with product managers and CTO, influencing product strategy through insights on emerging technologies and best practices in system design, which enhanced the overall alignment between engineering and business objectives.\nConducted high-level architectural trade-off discussions, weighing performance, cost, and maintainability to ensure the chosen solutions effectively addressed immediate and future business needs.\nDeveloped observability tools using **Grafana** and integrated monitoring solutions to track system performance metrics, establishing a proactive approach to system issues that resulted in a 40% reduction in incident response times.\nPioneered the introduction of scalable data pipelines utilizing **Python** and **FastAPI**, streamlining data processing tasks and achieving a 50% reduction in time spent on manual data ingestion tasks.\nImplemented robust error handling and recovery procedures in distributed systems, enhancing overall system reliability and maintaining operation continuity during failures, which improved uptime by 99.5%.\nEnhanced system resilience by designing fault-tolerant systems using patterns like **CQRS**, allowing for better data consistency across services and significantly improving data query performance.\nContributed to a climate resilience initiative through technological innovations aimed at minimizing vegetation risks and improving grid safety, positioning the company as a leader in eco-friendly technological solutions.\nChampioned internal knowledge sharing sessions that improved team productivity and kept engineers updated on industry trends and technology advancements, resulting in higher employee engagement and satisfaction."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Engineered a suite of customer-facing tools leveraging **React** and **TypeScript** for utility companies, resulting in a 25% improvement in user interactions and a positive impact on client satisfaction scores.\nCollaborated in cross-functional teams to define product requirements and translate them into technical solutions, ensuring alignment between engineering execution and market demands, which reduced response times for feature requests by 30%.\nApplied domain-driven design principles to enhance system interoperability, which effectively resolved integration issues leading to a 20% increase in the efficiency of data workflows.\nDefined and implemented automated testing strategies utilizing frameworks such as **Jest** and **Pytest**, which improved code quality and reduced integration issues during deployments by 35%.\nLed the deployment of data management best practices that optimized database interactions and improved response times for data queries impacting client-facing applications, resulting in increased end-user adoption.\nPlayed a vital role in establishing performance metrics and reliability benchmarks for all applications, which facilitated better tracking of system health and informed future architectural decisions."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of a data-driven application for healthcare clients utilizing a mix of **Python** and cloud services, which provided critical data visualizations enabling faster decision-making processes.\nImplemented backend services using **FastAPI** that streamlined processes and improved data acquisition efforts within cloud environments, effectively reducing server costs by 15% through optimized resource management.\nDeveloped and maintained key data integration flows enhancing the accuracy of data processing and ensuring timely availability of information to clients, correlating to improved operational decisions.\nAssisted in implementing caching strategies using **Redis** to optimize response times in high-load scenarios, achieving a consistent user experience even during peak periods."
+    }
+  ],
+  "skills": "Programming Languages: Python, TypeScript\n\nBackend Frameworks: FastAPI, React\n\nDatabases: PostgreSQL\n\nDevOps: Docker, Kubernetes, GitHub Actions\n\nCloud & Infrastructure: GCP, Cloud Run, Grafana\n\nOther: Kafka, Redis, CQRS, Event-Driven Architecture",
+  "apply_company": "Overstory",
+  "method": "Tymon"
+}

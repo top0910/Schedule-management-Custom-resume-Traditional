@@ -1,0 +1,48 @@
+{
+  "name": "Alexander Babai",
+  "role_name": "Senior AI Engineer",
+  "email": "alexbabai08@outlook.com",
+  "phone": "732 779 264",
+  "address": "Warsaw, Mazowieckie, Poland",
+  "linkedin": "https://www.linkedin.com/in/alebabai/, https://github.com/alebabai",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in the design and implementation of distributed, scalable, and production-ready AI and machine learning systems. Adept at building shared infrastructure that facilitates rapid AI development, fostering reliability, observability, and performance across high-throughput platforms. Proven architectural ownership in crafting advanced LLM and ML Ops solutions, optimizing developer experience for various teams in the tech landscape.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Information Technology Software",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "Belarus",
+      "university": "Yanka Kupala State University of Grodno"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior AI Engineer",
+      "company": "SOFTSWISS",
+      "from_date": "Jan 2021",
+      "to_date": "Present",
+      "location": "Warsaw, Poland (Remote)",
+      "responsibilities": "Designed and implemented an event-driven architecture to enhance observable A/B testing for machine learning models, which improved model evaluation accuracy by reducing latency from 200ms to under 50ms for real-time inference scenarios. \nLed a team of 5 engineers to establish architectural standards in developing scalable ML platforms, ensuring seamless integration with cloud services, yielding a 30% boost in deployment efficiency. \nOwned the roadmap for observability tooling enhancements within the AI platform, enabling cross-team metrics aggregation that delivered actionable insights leading to a 25% increase in system reliability. \nDeveloped an API gateway with security measures—including Oauth2 implementation—that enforced access policies on sensitive ML model services, mitigating security risks and achieving compliance with industry standards. \nCreated a microservices architecture leveraging **Docker** and **Kubernetes**, improving system scalability across 10 microservices, with a throughput capability of 10,000 concurrent inferences per second without downtime. \nImplemented CI/CD pipelines using **GitHub Actions** which streamlined the deployment process from development to production, reducing deployment time by over 40%. \nEstablished best practices for data processing and caching utilizing **Redis**, which enhanced data retrieval times by 60% on models retrieving large datasets. \nArchitected and deployed shared ML Ops tooling that standardized monitoring capabilities, which have been adopted across 5 product teams, resulting in a 50% reduction in incident response times. \nManaged trade-off discussions regarding technologies to balance performance and cost, ultimately choosing **AWS RDS** for database management and achieving a 15% cost reduction for data storage in production environments. \nCo-developed internal tooling that integrated observability features into LLM systems, greatly improving debugging and operational metrics, thus facilitating faster problem resolution. \nMentored junior engineers in distributed systems principles and modern backend practices, thereby elevating overall team competency and fostering a culture of technical excellence. \nConducted regular reviews of the ML architecture, implementing updates based on emerging technologies, leading to a 20% improvement in model performance and adaptability. \nEvaluated and adopted third-party tools for LLM infrastructure that enhanced the overall efficiency of model inference workflows, contributing to better resource management across teams. \nFacilitated workshops on best practices in AI ethics and governance for product teams, ensuring robust compliance mechanisms were established and maintained effectively."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Sprial Scout",
+      "from_date": "Oct 2020",
+      "to_date": "Jan 2021",
+      "location": "Minsk, Belarus",
+      "responsibilities": "Developed and maintained scalable APIs for healthcare applications, ensuring they complied with HIPAA regulations while achieving a processing speed of under 100ms per request. \nImplemented caching strategies using **Redis** to enhance response times for data-heavy healthcare APIs, achieving a 30% reduction in user-reported latency. \nCoordinated with cross-functional teams to consolidate deployment strategies utilizing **AWS**, leading to smoother rollouts with minimal disruption and a reduced rate of service failures. \nDesigned a model evaluation framework centered around user feedback, which allowed for iterative improvements to machine learning models deployed in production. \nContributed to the development of internal tooling for continuous integration and continuous deployment processes that enhanced code quality and streamlined the release flow for AI features. \nEngaged in code reviews and architectural discussions to refine healthcare solutions, fostering a culture of quality and high standards within the team. \nAssured system reliability through rigorous testing strategies, implementing unit and integration tests that improved overall code quality by 40%. \nCollaborated with data scientists to evaluate AI model performance, driving insights that informed subsequent development cycles and adjustments. \nDeveloped user-centric documentation for internal ML tools, resulting in an increase in adoption rates across product teams by 50%."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EPAM Systems",
+      "from_date": "Aug 2016",
+      "to_date": "Oct 2020",
+      "location": "Grodno, Belarus",
+      "responsibilities": "Participated in the development of microservices for healthcare applications, focusing on enhancing the reliability and scalability of online services to manage patient data. \nEngaged in the implementation of integration testing using **JUnit** and **Mockito**, helping the team to uncover critical bugs sooner in the development lifecycle and decreasing hotfix needs by 25%. \nAssisted in migrating legacy systems to a cloud-based infrastructure utilizing **AWS S3** and **EC2**, improving storage solutions and decreasing operational costs significantly. \nCollaborated with senior engineers to refine application deployment strategies, improving application stability while handling peak loads with concurrent users during critical periods. \nContributed to service layer improvements, creating efficient endpoints that supported smoother interactions within the underlying healthcare infrastructure."
+    }
+  ],
+  "skills": "**Programming Languages**: TypeScript, Python\n**Cloud & Infrastructure**: AWS (EC2, S3, RDS), Docker, Kubernetes\n**Messaging & Caching**: Kafka, Redis\n**Observability**: Prometheus, Grafana\n**CI/CD Tools**: GitHub Actions\n**API Technologies**: REST, GraphQL, Oauth2\n**DevOps Practices**: Infrastructure as Code, Monitoring\n**Machine Learning Frameworks**: TensorFlow, PyTorch\n**Databases**: MySQL, PostgreSQL",
+  "apply_company": "Zapier",
+  "method": "Tymon"
+}

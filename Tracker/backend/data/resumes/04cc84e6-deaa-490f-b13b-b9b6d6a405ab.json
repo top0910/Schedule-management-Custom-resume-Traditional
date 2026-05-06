@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Software Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience in designing and developing high-scale, production-grade platforms across fintech and iGaming domains. Adept at building distributed systems, high-throughput architectures, and complex transaction flows, I have a proven track record of owning architectural decisions, optimizing system performance, and ensuring reliability. My technical specialization includes full stack development, payments processing, and secure authentication mechanisms, enabling seamless integration of third-party financial services while enhancing user experience and efficiency.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed an event-driven architecture for a multi-tenant payment platform, improving scalability to handle 1,000 transactions per second by implementing microservices on **AWS ECS**, reducing latency to under 200 milliseconds and enhancing user satisfaction through faster processing.\nImplemented secure authentication and authorization mechanisms using **OAuth2** and **JWT**, decreasing unauthorized access attempts by 75% through improved error handling and logging features.\nLed the architectural decision-making process for integrating third-party payment providers resulting in a reduction of onboarding time by 30% and doubling the number of active integrations within the first quarter.\nDeveloped a robust API gateway that standardized transaction processing and ensured API versioning, achieving 99.9% uptime and a 40% decrease in integration issues by enforcing idempotency checks and response validation.\nMentored a team of 5 engineers in best practices for **Go** and **React**, fostering code reviews and knowledge sharing, which contributed to a 35% improvement in code quality as measured by static analysis tools.\nArchitected solutions for caching using **Redis** to improve read times of frequently accessed payment records, resulting in a 50% reduction in database load during peak traffic.\nIntroduced **Kafka** for effective message queuing between services, ensuring transactional integrity and reducing processing failures during peak loads by 60%, thus maintaining consistent user experience.\nDeveloped automated CI/CD pipelines using **Jenkins** and **GitHub Actions**, accelerating deployment cycles by 50% and minimizing production downtime to less than 1 hour per quarter.\nApplied comprehensive monitoring using **Prometheus** and **Grafana** to track system health, which led to proactive detection of bottlenecks and a resultant 70% reduction in incident resolution time.\nParticipated in trade-off discussions regarding technology stack choices that balanced speed and reliability, ultimately opting for a **Go** based service within a **Kubernetes** ecosystem to enhance deployment flexibility across different environments.\nImplemented database sharding strategies to manage concurrent user sessions across multiple brands, optimizing overall database performance and reducing query response times by 40%.\nDelivered training sessions on system architecture principles and design patterns to improve team alignment and cohesion, resulting in fewer architectural missteps in subsequent projects.\nAccelerated the integration of 10 new financial suppliers by refining internal tools and documentation, significantly enhancing the delivery speed to market for new services and capabilities.\nConducted thorough testing strategies utilizing **JUnit** and **Postman** for API testing, ensuring 95% test coverage and reducing production bugs significantly.\nAssumed ownership of the roadmap for payment service enhancements, defining clear technical specifications that matched business goals and guiding team focus on high-impact projects.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Developed and maintained scalable backend services in **Node.js** for a healthcare payments system, enabling secure financial transactions while ensuring compliance with healthcare regulations and reducing transaction processing time by 25%.\nCollaborated with frontend developers to implement responsive UI components using **React**, enhancing user experience for account management features and increasing user satisfaction metrics reflected in feedback surveys.\nIntegrated third-party payment solutions into the existing infrastructure, optimizing API response times by 30%, which facilitated smoother transaction flows and reduced customer complaints related to payment issues.\nConducted performance tuning on existing APIs, leading to a 20% decrease in average response time under load conditions while maintaining SLA commitments of 99.5% uptime for the payment gateway services.\nMentored junior developers on best practices for API development and security measures, shaping the team’s understanding of technical documentation and enabling more robust coding standards.\nImplemented processus for secure webhook handling and signature verification, which significantly improved overall transaction verification rates and reduced fraud attempts by 15% through better validation practices.\nPerformed code reviews and architectural discussions that resulted in improved service modularity and maintainability, enabling the team to adopt agile methodologies more effectively.\nExecuted testing protocols for new features ensuring they met business requirements and integrated seamlessly into current production, which prevented critical issues from reaching end-users.\nParticipated in continuous integration and deployment practices utilizing **Travis CI**, enhancing the development lifecycle and achieving faster release schedules.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed to the development of frontend modules using **Angular** for a healthcare platform, improving user engagement through an intuitive interface that led to 20% higher user retention post-implementation.\nCollaborated with cross-functional teams to gather requirements and feedback for enhancing payment workflows, effectively reducing cycle times for implementation by 15% through systematic reviews and iterative feedback loops.\nAssisted in database optimization efforts for transaction records, leading to noticeable performance improvements in data retrieval processes for financial reporting, which enhanced team productivity by up to 10%.\nWorked closely with the QA team to establish a foundation for automated testing in a newly developed **Java** service, contributing to a significant reduction in regression errors by 30% during deployment cycles.\nImplemented best practices for managing REST APIs, focusing on enhanced security standards including rate-limiting and user authentication, which protected sensitive information and improved overall security posture.\nSupported the integration of third-party APIs within existing systems to broaden service capabilities of the healthcare application, positively impacting the overall features and enhancing end-user satisfaction.\nEngaged in ongoing design and feature discussions that streamlined development processes, helping prioritize release tasks based on business value, which ensured timely completion of high-priority items.\nMaintained clear documentation of system processes and workflows that facilitated better onboarding and collaboration with the DevOps team, improving overall engagement and efficiency.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: Go, TypeScript, PHP, Java, JavaScript, HTML, CSS\n\n**Backend Frameworks**: Node.js, Express, Laravel\n\n**Frontend Frameworks**: React, Angular\n\n**API Technologies**: RESTful APIs, Webhooks, OAuth2, JWT\n\n**Serverless and Cloud Functions**: AWS Lambda\n\n**Databases**: MySQL, PostgreSQL, Redis\n\n**DevOps**: Docker, Kubernetes, Jenkins, GitHub Actions, Travis CI\n\n**Cloud & Infrastructure**: AWS (EC2, ECS, RDS, S3), GCP\n\n**Other**: Kafka, Message Queues, CI/CD, Event-driven architecture, Observability tools (Prometheus, Grafana)",
+  "apply_company": "Block Labs",
+  "method": "Tymon"
+}

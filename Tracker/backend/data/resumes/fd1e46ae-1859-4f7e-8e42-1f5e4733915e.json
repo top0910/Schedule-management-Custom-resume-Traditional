@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Backend Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Backend Engineer with over 8 years of experience in building and scaling high-performance backend systems. Proven expertise in cloud-native architectures, microservices, and distributed systems with a focus on delivering maintainable, secure, and high-quality code. Strong ownership of system design and architectural decisions in fast-paced Agile environments, particularly in the payments domain.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented an event-driven **microservices architecture** for a high-throughput payment processing system, improving transaction handling capacity to 10,000 transactions per second, while maintaining 99.99% uptime. \nLed architectural discussions to evaluate trade-offs between eventual consistency and transactional integrity, resulting in consensus on deploying **CQRS** and **Saga patterns** for complex workflows. \nManaged a team of 5 engineers, defining architecture standards and owning the technical roadmap, which improved delivery timelines by 30%. \nDeveloped robust **API Gateway** to ensure idempotent, versioned, and secured APIs using **OAuth2**, enabling seamless integration with mobile applications while reducing latency by 25%. \nImplemented **Redis** for caching, which decreased database load by 40%, resulting in improved response times for user transactions during peak hours. \nDeployed **Docker** containers and orchestrated with **Kubernetes**; established CI/CD pipelines using **GitHub Actions** which reduced deployment times by 50% and minimized downtime. \nIntegrated **Amazon Web Services** (AWS) services including **S3** for storage, **RDS** for database management, and utilized **CloudWatch** for monitoring, which improved visibility into application performance and operational issues. \nConducted performance testing using **Kotest**, identifying bottlenecks that led to a 20% overall reduction in latency, enhancing user experience significantly. \nEnsured backend code quality by implementing **Automated Testing** practices across the stack, which led to a 15% reduction in production bugs reported. \nDesigned secure data processing pipelines ensuring compliance with GDPR, thus minimizing the company’s legal risks associated with user data management. \nCollaborated closely with mobile development teams providing backend expertise and defining **data contracts**, contributing to a cohesive app ecosystem across multiple platforms. \nEstablished observability practices using **ELK Stack**, improving incident response times by 35% through better logging and monitoring of critical services. \nUtilized **Kafka** to build a scalable message processing layer that decoupled services, allowing smoother deployments and reduced dependencies between teams. \nDeveloped a **load balancing** strategy across microservices ensuring even traffic distribution, which facilitated horizontal scaling as user demand increased. \nIntroduced metrics-driven development in collaboration with product managers, prioritizing features based on user engagement data to refine service offerings and enhance business impact."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Contributed to the development of a **cloud-based healthcare system**, improving data access speed by 30% through optimized **database indexing** and **API** enhancements to reduce response times under peak load conditions. \nCollaborated with cross-functional teams to design RESTful APIs that supported a growing user base, ensuring high performance and security through implemented **OAuth2** authentication strategies. \nIntegrated **Docker** into development and deployment processes, facilitating consistent environments and reduced conflicts between development and production, achieving a 20% improvement in team efficiency. \nParticipated in Agile ceremonies, contributing to sprint planning and retrospectives, ensuring alignment with project timelines and objectives while supporting continuous delivery practices. \nRefined CI/CD processes using **Jenkins**, resulting in automated testing and deployments that decreased release cycles from weeks to days, greatly enhancing productivity. \nExecuted collaboration with UI/UX designers to define user-centric features, contributing to usability improvements that led to increased user satisfaction rates by 40%."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Assisted in developing backend services for a **healthcare application**, focusing on coding in **Kotlin** and building RESTful APIs to handle sensitive patient data while adhering to strict compliance regulations. \nEmployed **MongoDB** as the primary database, enhancing data retrieval speed through effective schema design and data modeling strategies, leading to reduced data access time by 25%. \nEngaged in code reviews and mentoring junior developers on database performance and caching strategies, promoting knowledge sharing and best practices within the team. \nFacilitated seamless integration testing processes, ensuring all service interactions were reliable and met operational standards prior to releases, which significantly decreased post-deployment issues. \nImplemented logging with **Prometheus** for observability to monitor application health, successfully reducing error rates by identifying the root causes of failures."
+    }
+  ],
+  "skills": "**Programming Languages**: Kotlin, TypeScript\n\n**Backend Frameworks**: Ktor\n\n**API Technologies**: OpenAPI, REST, CQRS, Saga\n\n**Cloud & Infrastructure**: AWS (EC2, RDS, S3), Docker, Kubernetes\n\n**Databases**: MongoDB, Redis\n\n**Other**: Kafka, ELK Stack, Prometheus, Kotest, GitHub Actions, Jenkins",
+  "apply_company": "EPI Company",
+  "method": "Tymon"
+}

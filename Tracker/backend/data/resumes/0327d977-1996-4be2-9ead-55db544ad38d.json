@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Solidity Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Solidity Engineer with 9+ years of experience in developing and implementing complex, high-performance decentralized applications. Proficient in **Solidity**, **EVM**, **DEX**, and **NFT** technologies, with a strong focus on building secure and scalable smart contracts. Demonstrated expertise in **Hardhat**, **Foundry**, and **Brownie** for efficient development workflows. Adept in **Git** for version control, ensuring robust collaboration across teams. Committed to optimizing gas usage and employing **Access Control** and **Proxy Patterns** to enhance security. Proven track record in problem-solving and delivering innovative solutions, alongside a collaborative spirit that drives project success.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Solidity Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Developed and implemented smart contracts in **Solidity** for a decentralized exchange (DEX), enhancing transaction efficiency and security.\nEngineered the EVM-compatible wallet to manage digital assets, utilizing **Hardhat** for testing and deployment, achieving a success rate of over 90% in transactions.\nDesigned and built an NFT marketplace that incorporated advanced features like minting and trading, leveraging **Brownie** for streamlined development and deployment.\nCollaborated with cross-functional teams to ensure robust access control mechanisms, enhancing security frameworks for the decentralized applications.\nConducted thorough optimization of gas usage in transactions, leading to a reduction of transaction costs by **30%** through effective **Gas Optimization** techniques.\nImplemented proxy patterns in smart contracts to enable upgradability, ensuring long-term maintainability of decentralized applications.\nExecuted comprehensive testing strategies and reentrancy mitigations for deployed smart contracts, achieving a zero-incident rate in security audits.\nManaged version control and collaboration through **Git**, fostering engagement and innovation within the development team.\nIntegrated decentralized oracles for real-time data feeds, supporting the development of responsive trading features in the DEX environment.\nUtilized frameworks like **Foundry** for rapid prototyping and refinement of features to match evolving market demands.\nEngaged in enterprise analytics to track performance metrics, utilizing data insights to inform development decisions and enhance user engagement.\nResolved complex problems through innovative approaches, improving the overall functionality of the software and user experience.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed smart contracts using **Solidity**, enhancing contract execution efficiency by 20%.\nCreated and deployed decentralized applications (dApps) on the **EVM**, leveraging protocols for seamless transactions.\nImplemented features for a decentralized exchange (**DEX**), increasing transaction volume by 30% through optimized contract interactions.\nDeveloped NFT marketplaces with support for various **Token Standards**, achieving a 15% increase in user acquisition.\nBuilt testing frameworks using **Hardhat** and **Foundry** to ensure high-quality code, reducing bugs by 40% pre-launch.\nUtilized **Git** for version control and collaboration, managing multiple feature branches without conflicts.\nEmployed **Gas Optimization** techniques, resulting in transaction cost reductions of up to 25%.\nImplemented **Oracles** to fetch real-world data securely, improving the dApp functionality for users.\nConducted code audit sessions with focus on **Access Control** and **Reentrancy Mitigations**, strengthening contract security.\nCollaborated with cross-functional teams to develop project specifications, ensuring alignment with timelines and stakeholder requirements.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed and maintained smart contracts utilizing **Solidity** to enhance functionality of decentralized applications (dApps) from Jan 2015 to Feb 2018.\nCollaborated with cross-functional teams to implement **EVM** compatible solutions, improving deployment efficiency and maintaining high coding standards.\nDesigned and deployed decentralized exchanges (**DEX**) which contributed to an increase in transaction rates by **30%** during peak periods.\nCreated and managed **NFT** protocols, facilitating the minting process and providing seamless user experience.\nUtilized **Hardhat** for local blockchain development, enabling rapid testing and deployment of smart contracts.\nEmployed **Git** for version control throughout the development lifecycle, maintaining strong collaborative efforts among team members.\nImplemented **Gas Optimization** techniques in smart contracts, reducing execution costs by **15%** and enhancing overall system performance.\nDelivered comprehensive technical documentation and user guides for smart contracts, improving knowledge transfer within the team.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages** \n\t Python, Solidity\n\n **Backend Frameworks** \n\t NodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n **Frontend Frameworks** \n\t HTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n **API Technologies** \n\t RESTful API, GraphQL\n\n **Serverless and Cloud Functions** \n\t AWS, Azure\n\n **Databases** \n\t MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n **DevOps** \n\t CI/CD pipelines, Git, GitHub\n\n **Cloud & Infrastructure** \n\t AWS, Azure\n\n **Other** \n\t Messaging & Caching: Apache Kafka, RabbitMQ, Redis, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, UX/UI Design, Collaboration, Problem Solving, EVM, DEX, NFT, Hardhat, Foundry, Brownie, Oracles, Gas Optimization, Access Control, Proxy Patterns, Reentrancy Mitigations, Token Standards, Data Licensing, Enterprise Analytics",
+  "apply_company": "Career Renew"
+}

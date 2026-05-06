@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Systems Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Systems Engineer with over 8 years of experience in building and optimizing distributed systems and messaging infrastructure. Core expertise in designing robust and scalable architectures, managing performance and reliability at production scale, and contributing to high-throughput platforms. Proven track record of leading architectural decisions and optimizing messaging protocols for business relevance, ensuring seamless communication and minimal downtime in telecom environments.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Systems Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Led the architectural design for a messaging infrastructure system, implementing an event-driven architecture which managed more than 2 million messages per day, enhancing throughput by optimizing protocol handling and reducing message delivery latency to under 200 milliseconds.\nDrove architectural tradeoff discussions around using microservices vs. monolithic approaches, leading to a final architecture that improved scalability and fault tolerance while reducing operational overhead by 20%.\nDesigned and implemented a comprehensive monitoring and alerting system leveraging Grafana and Datadog, achieving a 99.9% uptime across messaging protocols, preventing outages by proactively addressing issues before they escalated.\nConstructed fallback logic using message queues (RabbitMQ) that ensured message delivery even during system anomalies, which directly reduced message failure rates by 30%.\nMentored a team of 5 junior engineers, guiding them in understanding complex distributed systems and imparting best practices in coding and system design which uplifted team productivity by 25%.\nDeveloped automated load testing frameworks that assessed performance under heavy load (up to 5,000 concurrent users), identifying system bottlenecks and informing architectural refinements that improved response times by 15%.\nEngineered solutions around handling expired certificates and rate limits through intelligent retry mechanisms, which reduced potential outages by 40% during maintenance periods.\nSpearheaded capacity planning initiatives that analyzed current and future messaging needs, aligning infrastructure to scale rapidly as user demand increased, ultimately optimizing costs by 18%.\nCollaborated cross-functionally with product managers and business analysts to prioritize features that enhanced customer delivery experiences, resulting in a 35% increase in customer satisfaction ratings over one year.\nImplemented security measures across APIs using OAuth2 and rate limiting strategies that secured sensitive messaging data, which minimized risk exposure by 50%.\nOrchestrated CI/CD pipelines with Jenkins and Docker which streamlined deployments of critical system updates, reducing deployment times from hours to mere minutes while ensuring minimal service disruption.\n"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Designed and developed microservices responsible for processing SMS and RCS messages, interfacing with multiple external APIs to collect real-time analytics, thus improving service reliability and performance metrics by tracking message delivery statuses.\nEngaged in extensive debugging and troubleshooting of messaging systems that facilitated communication in healthcare applications, leading to a notable 40% reduction in system downtime while maintaining HIPAA compliance.\nOptimized API Gateway for handling idempotent requests across various messaging channels, which enforced consistency and reliability in message transactions under peak load scenarios.\nContributed to the implementation of disaster recovery and business continuity plans focusing on messaging services, ensuring critical services could be rapidly restored, thereby reducing potential downtime by 30%.\nActively participated in designing RESTful APIs that efficiently handled large datasets and reduced latency, contributing to enhanced user experience for healthcare platforms with millions of patients.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Engaged in troubleshooting and maintaining existing messaging systems, addressing issues in SMS gateways that minimized message delivery errors, thus improving response times significantly under varying load conditions.\nAssisted in scripting deployment processes with AWS services such as EC2 and RDS, which enhanced reliability and scalability of applications during traffic spikes, ensuring steady performance for end-users.\nConducted root cause analysis on emerging issues in the messaging infrastructure, identifying inefficiencies and elaborating workflow improvements leading to resolution times decreasing by 15%.\n"
+    }
+  ],
+  "skills": "Programming Languages: Python, Java, Go, JavaScript\n\nBackend Frameworks: Spring, Node.js, Flask\n\nFrontend Frameworks: React, Angular\n\nAPI Technologies: REST, GraphQL, gRPC\n\nServerless and Cloud Functions: AWS Lambda\n\nDatabases: MySQL, PostgreSQL, MongoDB\n\nDevOps: Docker, Kubernetes, Jenkins, GitHub Actions\n\nCloud & Infrastructure: AWS (EC2, S3, RDS), Infrastructure as Code (Terraform)\n\nMonitoring/Alerting Tools: Grafana, Datadog, PagerDuty\n\nOther: Messaging technology (RabbitMQ, Kafka), Caching (Redis), Performance Testing, Security (OAuth2, Rate Limiting)",
+  "apply_company": "Linq",
+  "method": "Tymon"
+}

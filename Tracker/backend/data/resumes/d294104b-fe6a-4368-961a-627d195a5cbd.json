@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior iOS Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Senior iOS Engineer with 9+ years of experience in developing high-performance applications using **Swift** and **RxSwift**. Proficient in implementing **PromiseKit** for asynchronous programming and leveraging **Cocoapods** for dependency management. Well-versed in **Clean Architecture** and **Dependency Injection**, ensuring maintainable and scalable code. Experienced in multi-module builds and agile methodologies, including **Scrum**. Adept at crafting user experiences through **Material Design** principles and enhancing application functionality with a robust understanding of **REST** and **OAuth2** protocols. Proven track record in leading successful development projects and collaborative teamwork, driving innovative solutions to deliver exceptional results.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior iOS Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Designed and developed a mobile application utilizing **Swift** and **RxSwift**, achieving a 30% increase in user engagement.\nImplemented **Clean Architecture** principles to enhance the maintainability and scalability of the application, facilitating easier feature expansions.\nIntegrated **PromiseKit** for streamlined asynchronous programming, reducing code complexity and increasing development speed by 20%.\nUtilized **Cocoapods** for dependency management, ensuring seamless integration and updates of libraries, thus improving app stability.\nExecuted multi-module builds to optimize build times, achieving a 25% reduction in build duration.\nLed Scrum meetings to streamline project management, increasing team productivity by adhering to Agile methodologies.\nApplied **Material Design** concepts to improve user interface aesthetics, leading to a more visually appealing user experience.\nDeveloped custom SDKs to enable easier access to functionalities, enhancing developer productivity by 15%.\nConducted unit testing with **Mockito** and **MockK**, ensuring a code coverage of over 80% and enhancing application reliability.\nEmployed **REST**ful APIs for efficient data manipulation and retrieval, ensuring a smooth data flow between the app and backend.\nImplemented OAuth2 for secure authentication, safeguarding user data and boosting user trust in the application.\nAdopted MVP and MVVM architectural patterns where applicable to promote better separation of concerns and enhance testability.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and implemented custom software solutions using **Swift**, adhering to **Clean Architecture** principles to improve code maintainability.\nUtilized **RxSwift** for effective asynchronous programming, resulting in improved UI responsiveness and a smoother user experience.\nCreated and managed multi-module builds, optimizing application packages for **iOS** deployment, which facilitated a 20% reduction in load times.\nLed scrum meetings and collaborated with cross-functional teams, ensuring alignment on project objectives and timely deliveries.\nDeveloped and documented SDKs for third-party integrations, improving developer onboarding and reducing implementation time by 30%.\nImplemented continuous integration and delivery pipelines leveraging **Cocoapods**, reducing manual dependency management and increasing deployment frequency by 25%.\nConducted thorough unit testing using **Mockito** and **MockK**, improving code reliability and decreasing bug reports by 40%.\nEngineered user interfaces based on **Material Design** guidelines, resulting in enhanced user satisfaction ratings.\nDesigned RESTful APIs to enable data exchange between mobile applications and servers, improving data fetching efficiency by 15%.\nMentored junior developers on best practices in software design and architecture, boosting team productivity and knowledge sharing.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed robust applications using **Swift** and **RxSwift**, implementing clean architecture principles that improved maintainability and scalability of codebases.\nLeveraged **PromiseKit** to create asynchronous workflows, enhancing user experience by ensuring smooth data handling and resource management in applications.\nUtilized **Cocoapods** for dependency management, streamlining integration of third-party libraries and frameworks in projects.\nParticipated in agile methodologies including **Scrum** to optimize team collaboration and project delivery timelines.\nDesigned and implemented multi-module builds to improve project structure and facilitate easier testing and maintenance of applications.\nEnsured adherence to modern design standards by integrating **Material Design**, improving UI consistency across applications.\nMaintained up-to-date technical documentation, which facilitated knowledge transfer within teams and supported onboarding of new developers.\nConducted code reviews to uphold coding standards and improve code quality across projects.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tSwift, Python, JavaScript, TypeScript, C#, \n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, .NET, Clean Architecture, Microservices,\n\n**Frontend Frameworks**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS, Material Design,\n\n**API Technologies**\n\tRESTful API, GraphQL, REST, OAuth2, OIDC,\n\n**Serverless and Cloud Functions**\n\tAWS, Azure, \n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB,\n\n**DevOps**\n\tCI/CD pipelines, \n\n**Cloud & Infrastructure**\n\t,\n\n**Other**\n\tUX/UI Design, Git, GitHub, Redux, Messaging & Caching: Apache Kafka, RabbitMQ, Redis, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Dependency Injection, Multi-module Builds, SDK Design, Scrum, Mockito, MockK, Robolectric, MVP, MVVM, MVI, PromiseKit, Cocoapods.",
+  "apply_company": "SThree"
+}

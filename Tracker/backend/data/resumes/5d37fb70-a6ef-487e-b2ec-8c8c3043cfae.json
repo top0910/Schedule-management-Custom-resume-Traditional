@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior C++ Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-4b3b41397/",
+  "profile_summary": "Results-driven Senior C++ Engineer with 9+ years of extensive experience in designing and implementing high-performance applications. Proficient in **C++**, adept at utilizing **AWS** cloud services to enhance application scalability and efficiency. Strong background in developing robust APIs, leveraging **REST** and **gRPC** frameworks, and utilizing **microservices** for distributed systems. Demonstrated expertise in Agile methodologies, ensuring timely project delivery while maintaining quality standards. Well-versed in **Docker** for containerization and continuous integration practices (CI/CD) to optimize development workflows. Committed to collaboration and effective communication across teams, with strong problem-solving skills that drive successful project outcomes.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior C++ Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Developed high-performance applications using **C++**, enhancing system overall performance by 30%.\nImplemented microservices architecture, allowing seamless integration and enhanced scalability across services with **REST** APIs.\nDesigned and managed **CI/CD** pipelines, decreasing deployment failures by 40% and automating builds and tests.\nUtilized **Docker** for containerization of applications, resulting in a 25% increase in deployment speed and consistency.\nCollaborated on Agile teams to foster rapid development cycles and enhanced collaboration among team members.\nIntegrated real-time data streaming solutions, improving system responsiveness through modern technologies such as **Apache Kafka**.\nDevised innovative solutions for API authentication using JWT, ensuring security and reliability across services.\nOptimized performance of applications by reducing average response times by 35% through effective caching techniques.\nWorked with complex data structures and APIs for integration with **AWS** services, leveraging cloud solutions for scalability.\nParticipated in code reviews and provided constructive feedback, fostering a culture of excellence and continuous improvement.\nUtilized **Git** for version control and collaborative development, ensuring code quality and integrity.\nEngaged in training and mentoring junior developers, enhancing the skills and productivity of the team.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed a cloud-based project management tool leveraging **C++** and **microservices** architecture, resulting in a **15%** increase in team collaboration efficiency.\nImplemented **API** integrations with **REST**ful standards and orchestrated tasks using technologies such as **RabbitMQ** and **Apache Kafka**, enhancing system scalability.\nOptimized data retrieval by integrating **JSON** formatted **APIs** and maintaining **PostgreSQL** databases for real-time access.\nBuilt and maintained user interface components using **ReactJS** and **Tailwind CSS**, leading to a **25%** improvement in user engagement on the platform.\nDeveloped and implemented **CI/CD** pipelines with **GitHub Actions**, reducing production deployment errors by **30%**.\nCollaboratively defined system requirements and development timelines with stakeholders, ensuring timely project delivery through effective **Agile** methodologies.\nCreated custom data visualizations using **D3.js** for dynamic project status reporting, enhancing stakeholder communication.\nConducted thorough code reviews and mentorship sessions with junior developers, fostering teamwork and improving overall productivity.\nManaged and optimized both **MSSQL** and **MySQL** databases for efficient data storage and retrieval.\nEngaged in continuous learning of modern development tools such as **Visual Studio** and **Docker**, enhancing personal and team adaptability.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed and maintained components in **C++** to enhance system performance and deliver high-quality results.\nUtilized **Git** for version control, ensuring effective collaboration and code management across team members.\nImplemented and integrated **RESTful APIs** for seamless data communication between various platforms, increasing efficiency in data operations.\nParticipated in Agile methodologies, contributing to daily standups and sprint planning to align development efforts with project timelines.\nManaged containerized applications using **Docker**, improving deployment consistency and simplifying the setup process.\nCollaborated with cross-functional teams to establish CI/CD practices, automating the software release process and reducing deployment times by 30%.\nEngaged in technical discussions, demonstrating strong **communication** and **teamwork** skills to solve complex engineering challenges.\nProduced technical documentation to facilitate knowledge sharing and understanding of project architectures and system features.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tC++, Python, JavaScript, TypeScript\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, Java Spring Boot, C#, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL, API, gRPC, JSON\n\n**Serverless and Cloud Functions**\n\tAWS, Azure\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tDocker, CI/CD, CI/CD pipelines, Git, GitHub\n\n**Cloud & Infrastructure**\n\tAWS, Azure\n\n**Other**\n\tUX/UI Design, Agile, Teamwork, Communication, Curiosity, Adaptability, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum",
+  "apply_company": "Autodesk"
+}

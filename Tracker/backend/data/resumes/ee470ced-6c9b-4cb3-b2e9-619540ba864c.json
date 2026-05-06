@@ -1,0 +1,48 @@
+{
+  "name": "Damian Franciszek Pospiech",
+  "role_name": "Senior Software Engineer",
+  "email": "damianpos127@outlook.com",
+  "phone": "+48 732 143 608",
+  "address": "Mikolow, Poland",
+  "linkedin": "https://www.linkedin.com/in/damian-pospiech-48119a3a1/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in high-throughput distributed systems. Proven architectural ownership in designing resilient microservices and data processing platforms handling large volumes of sensor data. Skilled in backend technologies with deep expertise in **Go** and **Python**, focusing on system performance, scalability, and observability. Experienced in collaborating with cross-functional teams and mentoring engineers to drive technical excellence within the organization.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2007",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Architected and built a unified search backend for querying across over 20TB of historical drive data, reducing query time by 30% through optimized indexing strategies and efficient data retrieval techniques. \nLed the design and implementation of event-driven services using **AWS Lambda** and **Kafka**, facilitating data ingestion and processing for real-time telemetry data from a fleet of 10,000+ vehicles. \nImplemented CI/CD pipelines with **GitHub Actions** to automate deployment processes, enabling multiple rollouts per week while enhancing system stability and reducing downtime by 20%. \nDefined architectural standards and best practices that guided a team of 15+ engineers, ensuring consistency across microservices and prioritizing security and performance in system designs. \nDrove key architectural trade-offs between synchronous and asynchronous processing to maintain system responsiveness while ensuring data accuracy across two major platforms. \nDeveloped caching solutions using **Redis** to improve API response times by 40%, enabling low-latency data access for critical operational dashboards. \nCollaborated with the DevOps team to implement observability tooling including metrics and distributed tracing, which led to a 50% reduction in incident response times through better monitoring. \nSpearheaded initiatives to optimize backend service performance, achieving a throughput increase of 35% under high load conditions while ensuring SLA compliance and minimizing operational costs. \nDesigned a microservices architecture with efficient service boundaries to facilitate horizontal scaling, enabling the system to handle a 1.5M concurrent user load without degradation. \nMentored mid-level engineers, fostering a culture of knowledge-sharing and ensuring high-quality code standards through rigorous code review processes. \nConducted comprehensive performance profiling to identify bottlenecks, offering actionable insights that resulted in a 25% improvement in processing latency for vehicle drive reports. \nEngineered robust data pipelines for ETL processes, integrating with services like **AWS S3** and **DynamoDB**, significantly enhancing data availability for analytics. \nEvaluated and implemented data security measures such as OAuth2 for API access control, reducing unauthorized access risks while compliant with industry standards. \nDesigned transaction patterns emphasizing **idempotency** and **eventual consistency**, ensuring data integrity across distributed transactions. \nLed a project that re-engineered legacy systems into a cloud-native architecture utilizing **AWS ECS** and **EKS**, which improved deployment speed and operational flexibility."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Grupa Azoty",
+      "from_date": "Oct 2015",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Developed scalable microservices in **Python** to support healthcare applications, improving data processing efficiency by 50% and enhancing client satisfaction through reduced retrieval times. \nWorked on designing RESTful APIs for a patient management system that achieved a reduction in API response times to under 200ms, significantly impacting user experience. \nCollaborated with engineering teams to migrate traditional monolithic applications to microservices architecture, improving deployment flexibility and system resilience. \nImplemented caching strategies using **Redis** to reduce database load, leading to performance improvements that enhanced overall application responsiveness during peak usage periods. \nParticipated in architecture discussions, providing insights on system design trade-offs that balanced performance goals with maintainability and scalability requirements. \nMentored junior developers, conducting workshops on best practices in code quality and testing methodologies which contributed to a 30% decrease in production defects. \nContributed to the development of data pipelines for processing patient data, ensuring compliance with healthcare regulations and optimizing data storage solutions. \nAnalyzed system performance metrics, identifying key areas for improvement that led to a more than 20% increase in throughput metrics. \nDeveloped unit and integration tests to establish a robust testing culture within the team, improving release confidence and reducing the frequency of critical issues post-deployment."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "GoodCore",
+      "from_date": "Jan 2012",
+      "to_date": "Sep 2015",
+      "location": "UK",
+      "responsibilities": "Designed and implemented backend components in **Java** for healthcare applications, focusing on data exchange standards to facilitate compliance with regulatory requirements. \nContributed to the architecture of a centralized messaging system, streamlining communication between various application components and improving data flow efficiency. \nActively participated in code reviews, ensuring adherence to coding standards and fostering a team culture of continuous improvement and learning. \nDeveloped internal tools using **Python** to automate repetitive tasks, reducing manual effort and improving overall organizational productivity. \nCollaborated with other developers to ensure effective integration of database solutions, optimizing query performance through indexing strategies and schema design. \nExperimented with containerized deployments using **Docker**, enhancing the CI/CD process and ensuring consistent environments across development and production stages. \nAssisted in the transition towards cloud services which streamlined operational processes and drove cost savings through more efficient resource utilization."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Python, Java, C++ \n**Backend Frameworks**: Microservices, REST APIs \n**Database Technologies**: DynamoDB, SQL, NoSQL, Redis \n**Messaging Technologies**: Kafka, AWS SQS/SNS \n**Cloud Services**: AWS Lambda, AWS API Gateway, AWS ECS, AWS EKS \n**DevOps Tools**: GitHub Actions, Docker, Terraform \n**Others**: Observability (Metrics, Tracing), ETL Processes, Event-Driven Architecture, Infrastructure as Code, Agile Methodologies \n",
+  "apply_company": "Rivian",
+  "method": "Tymon"
+}

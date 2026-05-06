@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior DevOps Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior DevOps Engineer with over 8 years of experience specializing in cloud infrastructure, high-throughput systems, and enterprise-level automation. Expert in architecting and migrating large-scale workloads to Amazon EKS while ensuring security, scalability, and performance standards are met. Proven track record of leading technical projects and mentoring teams in cloud-native technologies within the AdTech and FinTech domains.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior DevOps Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Led the migration of high-traffic workloads from EC2 to a modern containerized Amazon EKS architecture, resulting in a 30% reduction in deployment times while ensuring minimal downtime for business-critical applications. \nArchitected multi-tenant Kubernetes platforms with a focus on namespace isolation, RBAC models, and cluster security, enhancing operational efficiency and reducing security vulnerabilities by 40%. \nDesigned and maintained DRY, component-driven infrastructure using Terraform and Atmos, streamlining configurations across multiple accounts and improving deployment speed by 25%. \nExecuted AWS account separation to enforce environment isolation, leveraging advanced IAM Permission Boundaries and SCPs to enhance security compliance in line with enterprise standards. \nImplemented GitOps principles by optimizing deployment processes through ArgoCD and GitHub Actions, achieving a continuous integration pipeline that supports multiple releases weekly without disrupting services. \nGuided and mentored peers on complex troubleshooting methods and architectural best practices, fostering a culture of knowledge sharing and technical improvement within the engineering team. \nManaged secrets and encryption protocols using AWS Secrets Manager and KMS, ensuring secure cross-account access and Kubernetes integration, mitigating risks associated with sensitive data exposure. \nUtilized monitoring tools such as Datadog and Prometheus to establish enterprise-grade observability practices, leading to proactive identification and resolution of system performance bottlenecks. \nEstablished cost governance and tagging strategies during account migrations, achieving an annual cost reduction of 20% by implementing KubeCost to streamline resource allocation. \nDeveloped custom automation tooling using Golang and Python for workload migrations, effectively reducing manual intervention and errors during complex transitions. \nImplemented OPA and Kyverno for policy as code practices to enforce compliance and security measures within EKS, enhancing governance across multi-account structures. \nAchieved operational stability through the use of progressive delivery practices such as Argo Rollouts for canary and blue/green deployments, minimizing user impact during updates. \nOptimized resource utilization and load balancing strategies leading to a 50% increase in application throughput while maintaining system reliability. \nDesigned and executed a comprehensive disaster recovery plan using Infrastructure as Code principles to ensure system resilience and business continuity. \nDefined architectural standards and owned the technical roadmap, establishing a clear vision and implementation timeline for enhanced platform capabilities."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Facilitated the transition of legacy systems to AWS cloud solutions, enhancing system performance and reducing operational latency by 25%. \nCollaborated with cross-functional teams to implement CI/CD pipelines using Jenkins, automating build and deployment processes that improved release cycles by 30%. \nAssisted in the design of scalable microservices architectures, employing best practices for API management while ensuring high availability and fault tolerance across all environments. \nMonitored performance metrics and provided insights on system health, utilizing Docker and Kubernetes for efficient container orchestration, reducing resource overhead by 15%. \nDeveloped infrastructure as code templates using Terraform to provision and manage cloud resources, significantly decreasing the time spent on manual configurations and minimizing setup errors. \nCoordinated with security teams to implement best practices for securing cloud environments, effectively mitigating risks and ensuring compliance with industry regulations. \nEngaged in collaborative troubleshooting sessions with developers, resulting in the resolution of critical performance issues and enhancing application stability. \nParticipated in training sessions to elevate team familiarity with AWS services, promoting a better understanding of cloud-native deployment strategies. \nImplemented monitoring solutions to report on cloud infrastructure usage, delivering actionable insights for cost-saving opportunities and performance optimization. \nContributed to the documentation of operational procedures, ensuring clarity and reference for future deployments and troubleshooting efforts."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Contributed to the development and building of cloud solutions within the DevOps framework, showcasing an understanding of deployment automation. \nAssisted in containerizing applications using Docker, leading to a more flexible deployment environment and a reduction in application startup times. \nSupported cloud resource provisioning with minimal manual intervention, leveraging automation to ensure efficient use of infrastructure resources. \nParticipated in code reviews and design discussions, providing feedback on improving team practices while enhancing code quality and maintainability. \nEngaged in continuous learning to stay updated with best practices in cloud technologies, applying newfound knowledge to improve projects and processes. \nMonitored and troubleshot application issues in production environments, improving response times and resolution rates for critical incidents. \nCollaborated with development teams to echo feedback from end-users to optimize the overall user experience of deployable services. \nFacilitated meetings to understand project requirements and provided technical solutions that aligned with strategic business goals. \nHelped maintain compliance standards within development projects, ensuring that security policies were adhered to throughout the development lifecycle. \nAssisted in documenting processes and systems architecture which improved the team's understanding of the environment and onboarding for new members."
+    }
+  ],
+  "skills": "**Programming Languages**: Golang, Python, Bash \n**Infrastructure Frameworks**: Terraform, Atmos \n**Cloud Services**: AWS EC2, EKS, Secrets Manager, KMS \n**CI/CD Tools**: GitHub Actions, Jenkins, ArgoCD \n**Containerization**: Docker, Kubernetes \n**Monitoring and Observability**: Datadog, Prometheus, Grafana \n**Infrastructure as Code Tools**: Terraform \n**Security Tools**: IAM, SCPs, OPA, Kyverno \n**Other**: KubeCost, GitOps practices, RBAC models",
+  "apply_company": "EverOps",
+  "method": "Tymon"
+}

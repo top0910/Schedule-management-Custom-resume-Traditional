@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior iOS Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Seasoned Senior iOS Engineer with over 9 years of extensive experience in iOS Development, specializing in **Swift**, **SwiftUI**, and **async/await**. Proven track record in developing and deploying innovative mobile applications that prioritize product-oriented development. Adept at utilizing **GRDB** to manage robust databases and implementing modern design patterns with **PinLayout**. Demonstrated ability to communicate effectively and collaborate seamlessly within cross-functional teams, ensuring project objectives are met efficiently. Committed to delivering high-quality solutions that enhance user experience and drive engagement.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior iOS Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Developed high-performance iOS applications utilizing **Swift** and **SwiftUI**, improving overall user engagement by 30%.\nEmployed **async/await** paradigms to enhance code readability and reduce complexity in data handling tasks within the application.\nImplemented effective data persistence solutions using **GRDB**, resulting in a **40%** reduction in data retrieval times.\nLed product-oriented development initiatives, ensuring alignment with user needs and business objectives, contributing to a **25%** increase in user satisfaction ratings.\nFacilitated team collaborations, ensuring cohesive development efforts and timely project completions, effectively managing cross-functional communication.\nDesigned UI components with **PinLayout** for responsive and flexible layouts, increasing development efficiency by **20%**.\nUtilized **RxSwift** for reactive programming, enabling real-time updates and smoother user experiences across the application.\nConducted code reviews and provided mentorship, enhancing team skills and maintaining high-quality code standards.\nManaged client relationships and gathered feature requests through effective communication channels, specifically tailoring development to customer feedback.\nIntroduced performance monitoring practices, optimizing app performance and reducing crash reports by **15%**.\nDeveloped and maintained comprehensive documentation for developed features and processes, ensuring clarity for ongoing support and future releases.\nParticipated in the entire application lifecycle from conception to deployment, focusing on quality and performance enhancements throughout.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed intuitive iOS applications utilizing **Swift** and **SwiftUI**, enhancing user interaction and ensuring a product-oriented approach to development.\nImplemented **async/await** for efficient asynchronous programming, significantly improving the app's responsiveness and performance.\nUtilized **GRDB** for seamless data management within applications, ensuring efficient data storage and retrieval.\nEnhanced team collaboration by leading communication efforts with stakeholders to align project requirements and development timelines, ensuring timely delivery.\nConducted team brainstorming sessions and code reviews to foster effective communication and improve overall team productivity.\nPromoted a culture of collaboration and knowledge sharing within the team, increasing the efficiency of development processes.\nExecuted performance optimization strategies, including analyzing and refining code components to ensure optimal functionality and speed.\nDeveloped custom UI elements using **PinLayout** to create flexible and responsive layouts that elevate user experience.\nUtilized **RxSwift** for reactive programming practices, enabling a more dynamic response to user interactions.\nEmphasized the importance of agile methodologies in project management, leading to quicker iterations and proactive feedback loops.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed and optimized iOS applications utilizing **Swift** and **SwiftUI**, ensuring a user-friendly experience and meeting high-quality standards.\nLeveraged **async/await** for efficient asynchronous programming, enhancing app responsiveness and performance.\nEngaged in product-oriented development practices to align features with user needs and business objectives, contributing to a 25% increase in user engagement.\nCollaborated with cross-functional teams to maintain effective communication and facilitate team collaboration, streamlining workflows and improving project outcomes.\nImplemented unit tests and maintained code quality across the development process to ensure seamless integrations and system reliability.\nParticipated in code reviews and agile ceremonies to ensure adherence to coding standards and project goals, bolstering team cohesion.\nDelivered technical documentation for developed applications to foster knowledge transfer among team members and support future maintenance.\nUtilized **GRDB** for efficient data handling and persistence, optimizing the overall performance of applications.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tSwift, SwiftUI, async/await, Python, JavaScript, TypeScript\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework\n\n**Frontend Frameworks**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\tAWS, Azure\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, GRDB\n\n**DevOps**\n\tCI/CD pipelines\n\n**Cloud & Infrastructure**\n\tMicroservices\n\n**Other**\n\tUX/UI Design, Git, GitHub, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Product-oriented development, Effective communication, Team collaboration, Messaging & Caching: Apache Kafka, RabbitMQ, Redis",
+  "apply_company": "Palta"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "WenShuo Huang",
+  "role_name": "Senior Messaging Engineer",
+  "email": "wenshuohuang05@gmail.com",
+  "phone": "+18183907559",
+  "address": "San Francisco, CA, United States",
+  "linkedin": "https://www.linkedin.com/in/wenshuohuang/",
+  "profile_summary": "Results-oriented Senior Software Engineer with over 8 years of experience specializing in building and maintaining high-throughput distributed systems. Strong expertise in backend development focusing on architectural decision-making and ownership of scalable messaging infrastructures. Proven track record of driving solutions to enhance performance, security, and reliability in mission-critical environments while collaborating across cross-functional teams in various domains, including individual and family services.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2012",
+      "location": "US",
+      "university": "University of California, Berkeley"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Messaging Engineer",
+      "company": "Google",
+      "from_date": "May 2022",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed and built an event-driven architecture for a real-time messaging platform that serves over 91.6 million monthly active users, resulting in a 30% increase in message delivery success rates.\nLed architectural discussions to evaluate tradeoffs between using a centralized vs. distributed message broker, ultimately choosing **Kafka** for its scalability and low latency, reducing average response times by 25% during peak traffic.\nUtilized **Spring Boot** and **Kafka Streams** to develop microservices that handle billions of events daily, providing seamless user experiences across **Android** and **iOS** apps.\nImplemented a multi-cluster data consumption pattern that increased system throughput by 40% while ensuring fault tolerance and data consistency across diverse geographic regions.\nDrove the migration from MSK to **Confluent Cloud**, resulting in improved availability and reduced operational costs by 20%.\nCollaborated closely with teams to define and implement protocols using **Protocol Buffers** and manage schema evolution, improving cross-team communication and integration reliability.\nBuilt observability tools using **Prometheus** and **Grafana** to monitor system health, achieving a significant reduction in incident response times by 50%.\nDeveloped CI/CD pipelines using **GitHub Actions** for streamlined deployment processes, enhancing code delivery frequency by 40% while maintaining high standards of quality.\nDesigned and implemented API gateways securing microservices through **OAuth2**, resulting in an increase in overall system security posture and reduced risks of unauthorized access.\nMentored junior engineers on best practices in distributed system design and operational excellence, contributing to a more knowledgeable and capable team.\nEstablished infrastructure as code practices using **Terraform**, enabling reproducible deployments and version control for cloud infrastructure.\nParticipated actively in on-call rotations and incident response, ensuring minimal downtime while improving the platform’s overall reliability and performance.\nUtilized agentic workflows with AI tools to optimize service scaffolding and accelerate developmental cycles, reducing overall deployment times by 30% through automation of code review processes.\nAdvocated for architecture standards across the organization, defining best practices that streamlined development and enhanced team cohesion.\nInfluenced the roadmap by identifying features that improved user satisfaction, leading to a 15% increase in user retention. \nContributed to cross-functional discussions with data and mobile teams to enhance API design, optimizing data contracts and resulting in improved integration speed within the product lifecycle."
+    },
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "BrightBytes",
+      "from_date": "Jul 2019",
+      "to_date": "May 2022",
+      "location": "US",
+      "responsibilities": "Developed microservices for a healthcare consulting platform that integrated various data sources, achieving 99.9% uptime with robust **Spring Boot** applications and persistent data layers.\nImplemented caching strategies using **Redis** to optimize data retrieval, resulting in a latency reduction from 100ms to 20ms for frequently accessed resources.\nParticipated in architecture reviews, contributing insights that led to improved reliability and fault tolerance of services during data-intensive operations.\nWorked closely with the client to design secure RESTful APIs that enabled seamless data exchange, maintaining HIPAA compliance and enhancing user trust.\nIntroduced automated testing strategies and CI/CD practices in the team, contributing to a 25% increase in deployment speed while improving overall code quality.\nCollaborated in a cross-functional team to define the database schema, standardizing interactions and improving overall application maintainability.\nConducted code reviews and initiated a quarterly knowledge-sharing session, fostering a culture of continuous learning and improvement among peers.\nOptimized system performance through profiling and fine-tuning, achieving service-level agreement (SLA) improvements for transaction processing speeds.\nLed initiatives to document architectural decisions and best practices, contributing to the onboarding process for new engineers and enhancing team productivity."
+    },
+    {
+      "role": "Senior FrontEnd Engineer",
+      "company": "BrightBytes",
+      "from_date": "Sep 2012",
+      "to_date": "Jul 2019",
+      "location": "US",
+      "responsibilities": "Contributed to the development of a microservice that processed healthcare data, successfully reducing processing time by 40% through algorithm optimization and efficient database queries.\nEngaged in team discussions for enhancing system design, actively proposing improvements that positively affected deployment reliability.\nAssisted in maintaining legacy systems, ensuring continued service while outlining the roadmap for transitioning to more modern architectures.\nParticipated in code reviews, emphasizing coding standards and patterns that improved overall system readability and maintainability.\nSupported QA efforts by creating automated testing scripts, reducing manual testing time by 50% and improving deployment confidence levels."
+    }
+  ],
+  "skills": "Programming Languages: Java, Go, SQL\nBackend Frameworks: Spring Boot, Spring Cloud Stream\nAPI Technologies: REST, gRPC, Protocol Buffers\nMessaging Technologies: Kafka, RabbitMQ\nDatabases: DynamoDB, MongoDB\nCloud & Infrastructure: AWS (EC2, S3, RDS), Terraform\nDevOps: GitHub Actions, Jenkins, Docker, Kubernetes\nObservability Tools: Prometheus, Grafana, DataDog\nOther: Infrastructure as Code (IaC), CI/CD, Event-Driven Architecture, Microservices",
+  "apply_company": "Life360",
+  "method": "Tymon"
+}

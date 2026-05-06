@@ -1,0 +1,56 @@
+{
+  "name": "Aleksander Winski",
+  "role_name": "Senior Python Engineer",
+  "email": "aleksander.w21@outlook.com",
+  "phone": "+48 730 743 032",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/aleksander-wi%C5%84ski-8887131b5/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience focused on backend development, specializing in high-throughput distributed systems and scalable telecommunications solutions. Proven expertise in architecting performance-driven applications with a strong emphasis on code quality, stack consistency, and architectural ownership within the telecom and IMS domain. I have led projects involving asynchronous microservices, API design, and data management for production-scale systems.",
+  "education": [
+    {
+      "degree": "Bachelor's degree",
+      "category": "Molecular Design and Bioinformatics",
+      "from_year": "2015",
+      "to_year": "2018",
+      "location": "",
+      "university": "University of Warsaw"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Python Engineer",
+      "company": "Cisco",
+      "from_date": "Jun 2021",
+      "to_date": "Present",
+      "location": "Krakow, Poland",
+      "responsibilities": "Designed a high-throughput telecom platform leveraging **Python**, ensuring the capacity to handle over 1000 active user sessions concurrently while maintaining an average response time of under 200ms, thus enhancing user experience significantly. \nArchitected and implemented an event-driven architecture utilizing **FastAPI**, allowing seamless integration for various telecom services while reducing latency by 30% through efficient asynchronous I/O operations. \nSecured API endpoints using **OAuth2** and implemented rate limiting, achieving a 40% reduction in unauthorized access attempts and improving overall system integrity. \nImplemented a robust cache strategy using **Redis**, optimizing data retrieval speeds by 50%, which resulted in decreased database load and improved application responsiveness. \nConducted architectural trade-off discussions with teams regarding service decoupling and redundancy strategies, which led to a decision that reduced maintenance costs by 25%. \nMentored a team of 6 engineers on best practices in coding and QA methodologies, fostering a culture of high-quality deliverables among junior and mid-level engineers. \nDeveloped a comprehensive CI/CD pipeline using **GitHub Actions**, streamlining deployment processes and reducing deployment time from hours to minutes. \nExecuted thorough performance testing and validation strategies utilizing **Pytest** and **unittest**, achieving a defect rate of less than 1% in production. \nIncorporated **SQLAlchemy** for ORM solutions, optimizing database interactions that resulted in a 20% reduction in query execution times. \nOversaw the integration of **monitoring** and **observability** tools, improving system uptime to achieve an SLA of 99.9%. \nDrafted and enforced architectural standards and guidelines across the engineering teams, ensuring uniformity and maintainability across services. \nBuilt out a modular service architecture that facilitated easy scaling, adopting **Docker** and **Kubernetes** for deployment, which improved scaling efficiency during traffic spikes. \nParticipated in cross-functional teams to align telecom domain knowledge with engineering efforts, resulting in quicker adoption of emerging telecom standards. \nFacilitated workshops on foundational **networking protocols** (IP, TCP, UDP) and contributed to team knowledge-sharing sessions aimed at enhancing overall domain expertise. \nCollaborated closely with domain experts to explore innovative telecom services, expanding development efforts into emerging areas of **IMS** and signaling protocols."
+    },
+    {
+      "role": "Backend developer",
+      "company": "FLYR Labs",
+      "from_date": "Nov 2022",
+      "to_date": "May 2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Engineered a set of backend services using **Python** focused on telecommunications applications, leading to an average system uptime of 99.5% across all services, thereby significantly enhancing user access to telecom functionalities. \nDeveloped APIs using **FastAPI** that supported the integration of various telecommunications solutions, achieving a throughput of 500 requests per second without service degradation. \nCollaborated with frontend teams to realize user-centric features based on gathered interactions, ensuring feature alignment with market needs and improving customer engagement by over 25%. \nParticipated in the creation of microservice architectures that enabled horizontal scaling, fostering improved performance under peak loads and leading to a 15% increase in transactional throughput. \nMaintained data integrity with **SQLAlchemy**, implementing complex transaction patterns ensuring eventual consistency which reduced error rates in financial activities for telecom clients. \nImproved test coverage by introducing **Mypy** for static type checking and establishing unit tests using **Pytest**, resulting in a 30% decrease in production bugs. \nContributed to systems documentation and code reviews, improving team efficiency and encouraging adherence to industry best practices within the telecom domain."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sansung Electronics",
+      "from_date": "Sep 2018",
+      "to_date": "Jun 2021",
+      "location": "",
+      "responsibilities": "Contributed to the development of backend systems using **Python**, focusing on supporting business-critical telecommunications operations, ensuring reliable service delivery with a 97% satisfaction rate. \nDeveloped querying capabilities with **SQLAlchemy**, facilitating efficient data handling that improved data retrieval speeds and system performance under load. \nAssisted in implementing testing frameworks with tools like **unittest** that increased the codebase reliability, allowing successful releases with fewer than 2% post-production issues. \nCollaborated with peers to examine existing systems for compatibility with telecom standards, proposing enhancements that resulted in a smoother migration path for incorporating new protocols."
+    },
+    {
+      "role": "Customer Service Consultant",
+      "company": "PLAY",
+      "from_date": "Jun 2015",
+      "to_date": "Oct 2015",
+      "location": "Olsztyn",
+      "responsibilities": "Helpline work involving solving current customer problems using CRM systems\nDesigned and optimized backend services for a global e-commerce platform using Python (FastAPI, Django) and Node.js (NestJS, Express), ensuring high availability, low latency, and scalability across key modules like checkout, cart, and order fulfillment.\nEngineered real-time features using WebSockets and event-driven architecture powered by Kafka and RabbitMQ, enabling responsive order updates, dynamic inventory tracking, and real-time customer support.\nDeveloped frontend applications using React (18), Vue 3, and Angular, enhanced with TypeScript, Redux Toolkit, and Tailwind CSS, delivering fast, responsive user experiences on both web and mobile platforms.\nLeveraged MongoDB, PostgreSQL, Redis, and Cassandra for distributed data storage, ensuring fast, fault-tolerant data access for high-traffic e-commerce workflows and caching frequently accessed resources for performance gains.\nIntegrated AI/ML-based recommendation engines using scikit-learn, LightGBM, and TensorFlow to personalize product listings, optimize search relevance, and improve conversion rates based on real-time behavioral data.\nImplemented Redis caching for product metadata, shopping cart sessions, and search results, significantly improving application responsiveness and reducing read pressure on databases.\nImplemented feature flags and blue-green deployments using LaunchDarkly and Kubernetes namespaces, enabling controlled rollouts, A/B testing, and risk mitigation during major platform updates.\nCreated responsive, SEO-friendly e-commerce UIs using Next.js, Vue 3 + Nuxt, and HTML5/CSS3, optimized for mobile-first engagement and accessibility compliance (WCAG 2.1).\nBuilt secure payment workflows integrated with Stripe, PayPal, and Razorpay, applying tokenized transactions and PCI-compliant handling of sensitive data.\nApplied role-based access control (RBAC) and OAuth 2.0 for secure customer and admin access, ensuring GDPR compliance and user data protection throughout the platform.\n"
+    }
+  ],
+  "skills": "Programming Languages: Python, \nBackend Frameworks: FastAPI, \nAPI Technologies: RESTful APIs, \nDatabases: SQLAlchemy, Redis, \nDevOps: GitHub Actions, Docker, Kubernetes, \nCloud & Infrastructure: AWS EC2, S3, \nTesting Frameworks: Pytest, unittest, Mypy, Ruff, \nOther: IP, TCP, UDP, IMS",
+  "apply_company": "ng-voice",
+  "method": "Tymon"
+}

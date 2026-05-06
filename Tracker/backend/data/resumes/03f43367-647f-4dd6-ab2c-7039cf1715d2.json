@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior QA Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-4b3b41397/",
+  "profile_summary": "Dynamic Senior QA Engineer with 9+ years of extensive experience in testing methodologies and quality assurance processes, specializing in **Python**, **Selenium**, **Playwright**, **Postman**, and advanced testing strategies. Proven expertise in designing automated testing frameworks and executing test cases to ensure the quality of applications. Proficient in cloud environments, particularly **AWS**, alongside CI tools such as **Jenkins** and orchestration with **K8S** and **Docker**. Strong background in database management with **MySQL** and **MongoDB**. Adept at integrating APIs and leveraging them in testing scenarios. Known for delivering high-quality solutions, enhancing testing processes, and collaborating effectively with cross-functional teams to drive projects to successful completion.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior QA Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Developed automated testing frameworks using **Python** and **Selenium**, ensuring high-quality software delivery with over 90% test coverage.\nDesigned and executed end-to-end tests using **Playwright** for web-based applications, resulting in a 30% reduction in production defects.\nUtilized **Postman** for API testing, enhancing the reliability of RESTful services with performance benchmarks showing 20% faster response times.\nImplemented CI/CD processes on **Jenkins**, accelerating deployment frequencies by 50% and minimizing downtime.\nLeveraged **AWS** for cloud-based infrastructure testing, integrating security best practices to safeguard applications.\nCollaborated with cross-functional teams to troubleshoot and debug complex issues, applying strong analytical skills to maintain software performance.\nConducted thorough code reviews to optimize testing scripts, leading to a 25% increase in the efficiency of the testing process.\nMentored junior team members on best practices in software testing and **Collaboration** tools such as **Jira**, fostering a culture of continuous improvement.\nDeveloped and maintained comprehensive documentation for test cases and automated testing procedures, ensuring knowledge transfer and process clarity.\nActively gathered and analyzed stakeholder feedback, enhancing testing strategies and improving overall product quality.\nParticipated in Agile ceremonies to streamline development workflows, achieving higher team productivity and engagement ratings.\nAddressed critical defects post-deployment with effective problem-solving strategies, improving customer satisfaction ratings by 15%.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "- Developed and executed automated testing scripts using **Python** and **Selenium**, ensuring application reliability and reducing testing time by **30%**.\n- Utilized **Playwright** for end-to-end testing, enhancing cross-browser compatibility and achieving a **95%** test coverage for the application.\n- Implemented API testing frameworks with **Postman**, streamlining the process and improving API response validation by **20%**.\n- Worked with continuous integration tools like **Jenkins** to automate testing processes, resulting in consistent and timely deployments.\n- Employed containerization technologies like **Docker** to create test environments, enhancing setup speed and reducing configuration errors.\n- Managed databases like **MySQL** and conducted performance optimization, improving query efficiency by **15%**.\n- Ensured effective **collaboration** with cross-functional teams to define testing requirements, leading to comprehensive test strategy and execution.\n- Provided **mentorship** to junior team members, fostering skill development and enhancing team productivity.\n- Conducted thorough **testing** and **feedback** sessions to identify areas for improvement, contributing to overall project quality.\n- Applied problem-solving techniques to troubleshoot complex issues, facilitating swift resolution and minimal impact on project timelines.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed automated test scripts using **Python**, leveraging **Selenium** to enhance test coverage and improve testing efficiency by **30%**.\nUtilized **Playwright** for cross-browser testing, ensuring consistent user experience across platforms and reducing testing time by **15%**.\nEngaged with **Postman** to design and execute API tests, increasing reliability of backend services and improving response times by over **25%**.\nCollaborated with the development team to integrate **Jenkins** for CI/CD pipelines, streamlining the testing process and reducing deployment errors.\nImplemented cloud-based solutions using **AWS**, enhancing system scalability and reliability for testing environments.\nAdopted **MySQL** for managing test data, improving query performance and ensuring accurate data handling during testing phases.\nConducted code reviews and provided constructive feedback, fostering collaboration and knowledge sharing within the team.\nDocumented testing protocols and results, ensuring clarity in communication and easy access for future reference.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "Frontend Technologies: HTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n\t**Programming Languages:** Python\n\n\t**Backend Frameworks:** NodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n\t**Frontend Frameworks:** ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n\t**API Technologies:** RESTful API, GraphQL, API\n\n\t**Serverless and Cloud Functions:** AWS, Azure, K8S\n\n\t**Databases:** MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n\t**DevOps:** CI/CD pipelines, Jenkins, Docker, CI\n\n\t**Cloud & Infrastructure:** AWS, Azure\n\n\t**Other:** UX/UI Design, Git, GitHub, Selenium, Playwright, Postman, Testing Tools: NUnit, xUnit, Moq, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Apache Kafka, RabbitMQ, Redis, Jira, Collaboration, Mentorship, Feedback, Problem-Solving",
+  "apply_company": "Sporty Group"
+}

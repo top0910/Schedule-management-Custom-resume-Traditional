@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Unity Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior Unity Engineer with 9+ years of extensive experience in **Unity** and **Game Development**, coupled with strong expertise in **C#**. Proven track record in developing and implementing innovative game solutions, specializing in both backend and mobile game architecture. Proficient in key methodologies such as **Prototyping**, **Code Refactoring**, and **Problem Solving** to deliver high-quality game experiences. Experienced in **CI/CD**, **Docker**, and utilizing cloud services for efficient game deployment. Recognized for strong **Team Leadership** and effective **Communication** skills, fostering collaboration across development teams to drive project success and maintain a culture of ownership and accountability.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Unity Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Led the design and implementation of immersive game experiences utilizing **Unity** and **C#**, enhancing user engagement by 30%.\nDeveloped backend services for game features, applying **BackendTech** practices to ensure performance and scalability.\nExecuted game simulations on various mobile platforms, integrating prototypes effectively for real-time testing and user feedback.\nImplemented continuous integration and continuous deployment (CI/CD) processes, leveraging **Docker** to streamline the development pipeline and reduce release times by 50%.\nOptimized SQL database queries, achieving a 25% reduction in load times and enhancing overall game performance.\nApplied effective **Code Refactoring** techniques to improve existing game code, resulting in a more maintainable and agile codebase.\nEmployed **Redis** for in-memory data storage and caching, increasing game responsiveness by 40% during peak usage.\nFostered a collaborative environment that focused on **Team Leadership**, ensuring project milestones were met within deadlines.\nUtilized problem-solving skills to troubleshoot and resolve complex technical issues during game development cycles.\nCommunicated effectively with cross-functional teams to align vision and objectives, ensuring streamlined project execution.\nOwned major features from conception to launch, driving successful project outcomes and user satisfaction.\nEngaged in prototyping innovative game mechanics, demonstrating iterative development to enhance gameplay experiences.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Developed and optimized interactive game mechanics using **Unity** and **C#**, enhancing gameplay experience and increasing user retention by 20%.\nDesigned and built backend infrastructures, ensuring efficient **BackendTech** implementations to support game functionalities and player data management.\nLed prototyping sessions to iterate on game concepts rapidly, fostering creativity and innovation within the team, resulting in a 15% reduction in development time.\nImplemented **CI/CD** practices to streamline the deployment process, reducing production errors by 30%. \nCollaborated with cross-functional teams for effective communication, ensuring alignment on project goals and player feedback integration.\nConducted code refactoring sessions to enhance code maintainability, improving overall project quality metrics by 25%.\nManaged databases using **SQL** for player data storage and retrieval, optimizing queries that led to a 20% improvement in load times.\nUtilized **Redis** for caching game state data, decreasing latency and improving server response times significantly.\nMentored junior developers, fostering skill development and improving overall team productivity metrics by 15%.\nSuccessfully led project ownership initiatives, guaranteeing timely delivery of game features, resulting in a 10% increase in market competitiveness.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Led the development of innovative solutions using **Unity** and **C#** to elevate game development projects, ensuring high-quality standards.\nOptimized backend technology implementation to support game functionality, enhancing overall system performance.\nImplemented effective game prototyping strategies that shortened development cycles and improved team agility.\nManaged SQL databases to streamline data retrieval processes, resulting in improved game efficiency.\nFacilitated collaboration with cross-functional teams, driving ownership and accountability in project execution.\nDemonstrated problem-solving skills by refactoring code to improve maintainability and performance.\nEngaged in continuous integration and deployment (CI/CD) practices using **Docker**, which reduced deployment time by 30%.\nProduced technical documentation and user guides for internal game systems, enhancing knowledge transfer across teams.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "Frontend Frameworks: HTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n\tBackend Frameworks: NodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n\tAPI Technologies: RESTful API, GraphQL\n\n\tDatabases: MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, SQL\n\n\tServerless and Cloud Functions: AWS, Azure, CI/CD pipelines, Docker\n\n\tDevOps: CI/CD\n\n\tOther: Unity, GameDevelopment, GoLang, ProblemSolving, Prototyping, CodeRefactoring, TeamLeadership, Communication, Collaboration, Ownership, UX/UI Design, Git, GitHub, Python, Redux, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Messaging & Caching: Apache Kafka, RabbitMQ, Redis",
+  "apply_company": "Limit Break"
+}

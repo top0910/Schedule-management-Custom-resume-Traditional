@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Network Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior Network Engineer with 9+ years of experience specializing in **Network Architecture**, **Networking Concepts**, and **Network Monitoring**. Expertise in **BGP** and **Network Security**, utilizing cutting-edge **Linux**, automation tools, and frameworks to deliver efficient network solutions. Hands-on experience in **Network Automation** and **Capacity Planning**, leveraging **Python** for data analysis and scripting. Proven track record of incident response and observability, ensuring robust network performance and reliability. Adept at collaborating with cross-functional teams, mentoring junior staff, and leading projects to success.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Network Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Designed and implemented robust network architecture leveraging requirements for BGP and network monitoring, leading to enhanced system performance and reliability.\nSpearheaded capacity planning initiatives, ensuring optimal resource allocation and network automation to streamline operations and reduce downtime.\nDeveloped incident response protocols and network security measures to protect infrastructure against vulnerabilities, achieving a 30% reduction in security incidents.\nUtilized **Python** scripting for automating repetitive tasks, resulting in a 25% improvement in operational efficiency.\nConducted observability strategies incorporating **Linux** and **Kubernetes** to monitor network health and performance, yielding improved troubleshooting capabilities.\nEstablished VLAN configurations and DNS management, optimizing network segmentation and component communication.\nExecuted real-time network monitoring procedures ensuring 99.9% network availability and uptime.\nFacilitated coaching sessions and team mentoring to uplift team capabilities in network concepts, fostering a culture of continuous improvement.\nManaged network telemetry, collecting and analyzing data from various network devices to enhance performance insights.\nProduced detailed post-mortem analysis reports to identify root causes of network failures and guide future enhancements.\nImplemented network security protocols utilizing a combination of **NetworkAutomation** tools, leading to a more resilient infrastructure.\nEnhanced network performance monitoring through the application of advanced analytics, directly contributing to improved customer satisfaction rates.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and implemented complex **network architecture** solutions, utilizing **BGP** for dynamic routing, significantly improving network efficiency by 20%.\nDeveloped scripts in **Python** for **network automation**, automating routine tasks and reducing workload by 30%.\nMonitored network performance using advanced **network monitoring** tools, leading to a 25% decrease in incident response times.\nExecuted proactive **capacity planning** strategies that resulted in a 15% increase in network reliability and performance.\nCollaborated closely with cross-functional teams to define **network security** protocols, ensuring compliance with industry standards and reducing vulnerabilities.\nLed initiatives to enhance **observability** across network components, improving troubleshooting capabilities by 35%.\nUtilized **Linux** servers to deploy and manage **Kubernetes** clusters for container orchestration, optimizing resource utilization.\nProvided hands-on **coaching** and **team mentoring** to junior engineers, fostering a collaborative and knowledge-sharing environment.\nConducted comprehensive **network security** assessments and **postmortem analysis** on incidents, implementing corrective measures that improved overall system resilience.\nImplemented telemetry solutions for real-time insights into network performance, driving operational efficiencies.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Designed and implemented robust **NetworkArchitecture** strategies to optimize system performance and connectivity, improving efficiency by 30%.\nManaged **NetworkMonitoring** tools to ensure the integrity and availability of networks, achieving a 99.9% uptime.\nAutomated routine network processes using **NetworkAutomation** techniques, leading to a 40% reduction in manual intervention.\nDeveloped and maintained documentation for **NetworkSecurity** protocols, contributing to enhanced security posture and incident response times.\nExecuted **IncidentResponse** plans, effectively minimizing system downtimes and ensuring business continuity during outages.\nConducted comprehensive **CapacityPlanning** assessments, ensuring that network resources were aligned with projected growth and demand.\nImplemented **BGP** configurations for effective route management, facilitating seamless data flow across diverse network segments.\nTrained team members on **NetworkingConcepts** and **Telemetry** best practices, fostering a culture of continuous learning and knowledge sharing.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Networking Concepts**\n\tNetworkingConcepts, BGP, NetworkArchitecture, NetworkMonitoring, NetworkAutomation, NetworkSecurity, IncidentResponse, CapacityPlanning, Observability, Telemetery, VLAN, DNS\n\n**Programming Languages**\n\tPython, HTML, CSS, JavaScript, TypeScript\n\n**Frontend Frameworks**\n\tReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\tAWS, Azure, CI/CD pipelines, Linux, Kubernetes, AutomationTools\n\n**Other**\n\tUX/UI Design, Git, GitHub, Blockchain, Solidity, Ether.js, Web3.js, Ethereum, Testing Tools (NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest), Coaching, TeamMentoring, PostMortemAnalysis",
+  "apply_company": "Forcepoint"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Staff Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Seasoned Senior Staff Software Engineer with over 8 years of experience in designing and implementing high-performance, scalable systems. Extensive expertise in asynchronous processing, developer productivity, and strategic systems architecture. Proven ability to enhance efficiency and reliability while guiding teams through architectural decisions and optimizing tooling for product engineers. Strong focus in the financial domain, utilizing cloud services and microservices architecture to support multiple applications and withstand high loads.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Staff Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Owned the architectural design of a multi-tenant asynchronous processing system, implementing **Kafka** and **Sidekiq** to handle over 50,000 concurrent background jobs daily, which resulted in a 30% reduction in job processing time and increased reliability for engineers.\nDesigned and established metrics for system observability, integrating **Prometheus** and **Grafana** for real-time monitoring, enabling proactive identification of bottlenecks and reducing downtime hours by 20%. \nLed a team of 8 engineers to implement a load-balanced microservices architecture on **AWS** using **EC2**, **ECS**, and **RDS**, facilitating horizontal scaling to accommodate a growing user base of 400,000 small businesses.\nDesigned comprehensive CI/CD pipelines using **GitHub Actions** and **Docker**, improving release cycles by 40% and significantly enhancing developer satisfaction.\nEngineered a robust API gateway layer featuring **OAuth2** security, ensuring API reliability under load and promoting a seamless experience for over 1 million API calls per week.\nImplemented infrastructure as code using **Terraform**, enabling rapid deployment and scaling of services, which facilitated cost optimization of cloud resources by 25%.\nDrove strategic discussion on architectural trade-offs, influencing decisions on **event-driven** architectures versus synchronous processing, leading to a balanced approach in handling workflow demands and developer needs.\nMentored junior engineers on best practices in system architecture design, fostering a culture of knowledge sharing within the team and enhancing overall team productivity.\nConducted performance tuning to reduce latency across multiple services by optimizing database indexing strategies, yielding improved response times by an average of 150ms.\nCreated a feedback mechanism for engineers to pinpoint tooling inefficiencies, and iteratively introduced improvements, boosting overall tooling satisfaction scores by 45%.\nHardened the infrastructure against security risks by implementing comprehensive monitoring and alerts for anomalous activities, consequently reducing security incidents by 60%.\nParticipated in cross-team collaborations to align development processes, leveraging architectural insights to successfully deliver on multiple high-impact projects.\nDesigned and developed abstractions that minimized complexity for product engineers, allowing for easier and more efficient use of backend services.\n"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Architected solutions for healthcare client projects, enhancing developer tools and services that enabled efficient asynchronous processing, reducing job retry rates by 25% through improved error handling and monitoring strategies.\nImplemented a data processing pipeline using **Sidekiq**, optimizing background job efficiency which allowed processing of over 25 million records monthly in under 2 hours.\nWorked collaboratively with product engineers to refine APIs, ensuring efficient communication across services while adhering to RESTful practices, leading to a 30% reduction in overall API response times.\nIntroduced standardized logging practices across the development team, facilitating better observability and troubleshooting, which reduced issue resolution time by 15% and improved developer efficiency.\nEstablished DevOps practices including CI/CD implementations with **Jenkins**, enhancing deployment strategies and enabling faster release cycles.\nSupported architectural review processes, providing insights that led to a re-evaluation of service interactions, ultimately leading to improved data integrity and better availability under heavy loads.\nEngaged in code reviews and provided mentorship to peers on **Ruby on Rails** optimization techniques, improving codebase maintainability, and reducing technical debt by 20%.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Designed and developed small-scale APIs for healthcare applications, ensuring high-quality and efficient services that met customer needs, achieving a 98% SLA compliance.\nCollaborated with senior engineers to address performance bottlenecks in the application, leading to a system re-architecture that improved throughput by 40% within 3 months.\nAssisted in implementing asynchronous job processing solutions, utilizing **RabbitMQ** for reliable message queuing, which minimized data loss incidents and improved system resilience.\nContributed to the team by actively participating in sprint planning and retrospective meetings, which fostered a transparent team culture and improved collaboration.\nMaintained documentation for system design and processes, ensuring clarity and accessibility for new team members, which expedited onboarding and reduced ramp-up time by 50%.\nDeveloped features that supported client requests with agile methods, leading to feature delivery six weeks ahead of schedule without compromising quality standards.\nRefined testing strategies using **RSpec** and continuous integration approaches, which decreased the number of critical bugs in production by 35%.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: Ruby, JavaScript, Python\n\n**Backend Frameworks**: Ruby on Rails, Spring\n\n**API Technologies**: REST, GraphQL\n\n**Databases**: PostgreSQL, MySQL, Redis\n\n**Messaging Technologies**: Kafka, Sidekiq, RabbitMQ\n\n**DevOps**: Docker, Kubernetes, GitHub Actions, Jenkins\n\n**Cloud & Infrastructure**: AWS EC2, ECS, RDS, S3, Terraform\n\n**Observability**: Prometheus, Grafana\n\n**Other**: Infrastructure as Code, Event-Driven Architecture, CI/CD, Microservices",
+  "apply_company": "Gusto",
+  "method": "Tymon"
+}

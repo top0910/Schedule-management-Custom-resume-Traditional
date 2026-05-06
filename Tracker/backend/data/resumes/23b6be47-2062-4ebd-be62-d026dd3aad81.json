@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior SREngineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior SREngineer with 9+ years of experience in observability, monitoring, metrics, logging, and tracing to enhance system performance and reliability. Proficient in implementing advanced observability solutions using **VictoriaMetrics**, **Splunk**, **QuickWit**, **Jaeger**, **Fluentbit**, and **Vector** for effective issue resolution and uptime maximization. Experienced in **Kubernetes** and various cloud services, integrating robust development practices while maintaining a focus on information security. An adept problem solver with a background in .NET, C#, and frontend technologies like ReactJS and NextJS, I excel in team collaboration and leading cross-functional projects to successful outcomes. Committed to driving continuous improvement in development processes and system optimization.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior SREngineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Implemented observability strategies to monitor system performance using **VictoriaMetrics**, logging, metrics, and tracing tools, enhancing application reliability and transparency.\nDeveloped and maintained a robust monitoring framework that includes **Splunk** and **Jaeger**, ensuring real-time visibility across microservices.\nUtilized **Fluentbit** and **Vector** for efficient logging and metrics collection, achieving a six-fold increase in data insights.\nArchitected a high-performance **Kubernetes** deployment for scalable applications, optimizing resource allocation and minimizing downtime.\nSpearheaded the integration of **cloud** solutions to enhance system accessibility and reliability, leading to a 30% increase in service uptime.\nDesigned and led initiatives for **information security**, including JWT-based authentication, to protect application data integrity.\nOptimized system workflows which included **programming** API integrations for seamless data flow across microservices, improving efficiency by 25%.\nCollaborated in a team-focused environment to troubleshoot and resolve complex issues, enhancing team collaboration and communication.\nManaged on-call rotations effectively, maintaining consistent system availability and performance.\nConducted regular performance reviews and applied **web protocols** to ensure compliant communication between services.\nInitiated problem-solving workshops, boosting overall team resolution effectiveness by 15%.\nPerformed comprehensive assessments of **network protocols** to streamline internal communications and support system reliability.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Implemented comprehensive **observability** solutions using **Splunk** and **VictoriaMetrics**, significantly enhancing system monitoring and logging capabilities.\nDeveloped and maintained metrics gathering tools, resulting in a 30% improvement in performance tracking and incident response times.\nIntegrated **tracing** solutions with **Jaeger**, allowing for improved visibility into system performance and reducing bottlenecks by 25%.\nDesigned and executed logging strategies with **Fluentbit** and **Vector**, optimizing log management to facilitate easier debugging and system analysis.\nChampioned the adoption of **monitoring** tools, achieving a 40% reduction in outage frequency through proactive alerting and anomaly detection.\nLed the implementation of Kubernetes orchestration for containerized applications, enhancing deployment efficiency and scalability across microservices.\nCollaborated with cross-functional teams to optimize **cloud** architecture, driving a 20% cost reduction in infrastructure expenses.\nConducted training sessions on **web protocols** and **network protocols** to elevate team knowledge, improving overall project delivery timelines.\nFacilitated team collaboration tools, fostering a more connected work environment that supported information sharing and project updates.\nEngaged in problem-solving sessions to enhance operational workflows, resulting in the successful mitigation of critical issues during on-call rotations.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Implemented **observability** tools such as **VictoriaMetrics** and **Splunk** to analyze system metrics, enhancing system monitoring and logging capabilities across applications.\nDeveloped and optimized **metrics** gathering systems, allowing for effective **tracing** and visibility of application performance, leading to a 30% reduction in error response times.\nStreamlined **cloud** infrastructure using **Kubernetes**, improving scalability of applications and operational cost efficiency by 15%.\nParticipated in the design and deployment of a microservices architecture, ensuring robust **logging** and **monitoring** practices were established from the start.\nCollaborated with cross-functional teams to improve and refine **information security** protocols, boosting overall application security during the project lifecycle.\nUtilized **RabbitMQ** for effective message queue management, enabling asynchronous processing with a 25% increase in throughput during peak operations.\nConducted troubleshooting sessions and contributed to team **collaboration** on code reviews to align with best practices and project objectives.\nDelievered comprehensive technical documentation that enhanced knowledge sharing and improved team onboarding processes.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages**\n\t HTML, CSS, JavaScript, TypeScript, Python, C#, Solidity\n\n **Backend Frameworks**\n\t NodeJS, ExpressJS, NestJS, .NET, Microservices\n\n **Frontend Frameworks**\n\t ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS, Redux\n\n **API Technologies**\n\t RESTful API, GraphQL\n\n **Serverless and Cloud Functions**\n\t AWS, Azure\n\n **Databases**\n\t MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n **DevOps**\n\t Monitoring, Observability, Metrics, Logging, Tracing, CI/CD pipelines, Kubernetes, Fluentbit, Vector\n\n **Cloud & Infrastructure**\n\t Cloud, VictoriaMetrics, Splunk, QuickWit, Jaeger, Information Security\n\n **Other**\n\t UX/UI Design, Git, GitHub, Problem Solving, Team Collaboration, On-call Rotation, Apache Kafka, RabbitMQ, Redis, JMeter, Selenium, Moq, Postman, Cypress, Jest",
+  "apply_company": "MongoDB"
+}

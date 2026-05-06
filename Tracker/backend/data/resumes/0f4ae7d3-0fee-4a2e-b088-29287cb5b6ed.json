@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Backend Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Backend Engineer with 8+ years of expertise in developing scalable backend systems and designing production-grade APIs. Proven track record of owning architectural decisions and optimizing system performance in healthcare domains. Extensive experience with distributed systems, high-throughput platforms, and crafting data flows within EMR, CDSS, and clinical data pipelines. Strong understanding of both structured and unstructured clinical data, ensuring compliance with HIPAA and GDPR standards while maintaining system integrity under real-world operational constraints.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2016",
+      "to_year": "2018",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented a scalable backend architecture for EMR systems, ensuring robust performance under real clinical loads delivering a 30% reduction in latency during peak usage times by employing asynchronous processing and optimized database queries.\nLed architectural decision-making and trade-off discussions to shape API design, facilitating a seamless integration with FHIR and HL7 standards which improved interoperability with external hospital systems by 40%.\nOwned core services handling patient records with a focus on security, implementing role-based access control to protect sensitive data, which mitigated risks associated with unauthorized access.\nDeveloped high-performance APIs using **Node.js**, ensuring secure data flows with OAuth2 authentication and rate limiting, which enhanced client application responsiveness and reduced server downtime.\nOptimized data processing pipelines for clinical workflows, fetching unstructured data such as medical notes and diagnostics in real-time, resulting in faster clinical decisions and improved patient outcomes.\nCollaborated closely with AI teams to integrate machine learning features into backend systems, enhancing clinical decision support functionalities which led to improved patient management strategies.\nMentored junior developers on best practices for API development and database management, fostering a culture of knowledge sharing and technical excellence.\nImplemented a monitoring and observability framework using tools like **Prometheus** and **Grafana**, enabling proactive identification of performance bottlenecks and reducing issue resolution time by 50%.\nLeveraged cloud services on **AWS** to maintain deployment flexibility, leveraging **EC2** and **RDS** for scalable resources, which improved application uptime to 99.9%.\nEngineered offline-first synchronization capabilities for mobile environments using IndexedDB, allowing uninterrupted access to critical data despite connectivity challenges, enhancing user experience in low-bandwidth areas.\nDefined and enforced CI/CD practices with tools such as **GitHub Actions** to ensure high-quality deployments with minimal downtime, achieving a deployment frequency of multiple times daily.\nConducted thorough testing strategies using automated tests and performance benchmarks to ensure system reliability, which decreased production errors by over 25%.\nEstablished documentation for backend systems and APIs, improving onboarding efficiency for new team members by 35% through clear architectural guidance and API usage examples."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Contributed to the development of a healthcare analytics platform by designing REST APIs that efficiently processed and returned patient and clinical data, resulting in a 20% increase in data retrieval speed.\nCollaborated with product teams to translate clinical needs into backend specifications, ensuring that the software solutions met real-world operational constraints and clinical standards, thus enhancing the user experience.\nImplemented data validation mechanisms on API inputs and outputs that adhered to HIPAA compliance standards, minimizing the risk of data breaches and ensuring high security of patient information.\nParticipated in optimizing queries in **PostgreSQL** to reduce response times for data-heavy requests by 15%, directly contributing to user satisfaction and platform usability.\nWorked closely with security teams to establish workflows that protect sensitive clinical data, successfully aligning with GDPR requirements and reducing data handling risks.\nEngaged in performance tuning exercises for existing modules, implementing caching strategies with **Redis** to improve system efficiency and reduce load times, ensuring high availability of service during peak usage."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Assisted in the build-out of core features for a clinical system, focusing on API development and data management practices to support streamlined workflows in healthcare.\nDeveloped unit and integration tests to ensure system reliability and functionality, leading to a reduction in functionality-related issues during production deployment by 30%.\nCollaborated with cross-functional teams to refine product features based on user feedback, aligning development priorities with user needs and operational goals.\nContributed to database migrations optimizing performance through schema updates in **PostgreSQL**, which improved data transaction speeds without compromising integrity."
+    }
+  ],
+  "skills": "**Programming Languages**: Node.js, JavaScript, TypeScript\n\n**Backend Frameworks**: Express, Hapi\n\n**Databases**: PostgreSQL\n\n**API Technologies**: REST, GraphQL, FHIR, HL7\n\n**Cloud & Infrastructure**: AWS, EC2, RDS, S3\n\n**DevOps**: GitHub Actions, CI/CD, Docker, Kubernetes\n\n**Caching**: Redis\n\n**Message Queuing**: RabbitMQ\n\n**Observability**: Prometheus, Grafana\n\n**Security**: OAuth2, HIPAA Compliance, GDPR Compliance",
+  "apply_company": "Icura",
+  "method": "Tymon"
+}

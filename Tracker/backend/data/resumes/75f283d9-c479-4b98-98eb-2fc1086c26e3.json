@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Backend Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-7535483b9/",
+  "profile_summary": "Senior Backend Engineer with over 8 years of experience specializing in building high-throughput, distributed systems within the streaming and advertising domains. Proven track record in designing and implementing scalable architectures, owning system decisions, and optimizing performance metrics across production-scale systems. Expertise in auction mechanics and performance marketing technologies, with a deep understanding of bidder and pacer algorithms, ensuring a robust bidding environment critical for advertiser outcomes.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Led the design and implementation of a high-performance bidding system that processed up to 1 million bid requests per minute, utilizing **Kafka** for messaging, **Redis** for caching, and **AWS** services (EC2, S3) for scalable deployment, resulting in a 30% improvement in bid response times against a 100ms target.\n\nArchitected an event-driven microservices architecture that enhanced the system's ability to handle varying loads dynamically, applying horizontal scaling techniques and implementing a load balancing strategy that reduced downtime incidents by 40% while ensuring high availability.\n\nDrove architectural tradeoffs discussions surrounding the integration of **AI-powered** insights for better targeting, leading to a 20% increase in win rate and more precise pacing for campaigns, directly impacting advertiser ROI.\n\nMentored a team of 5 engineers, establishing coding standards and best practices, which improved team efficiency and reduced onboarding time by 25% while maintaining high code quality and system reliability.\n\nImplemented robust security mechanisms for the application using **OAuth2** for authentication and access control, reducing potential security vulnerabilities and securing sensitive advertiser data.\n\nUtilized probabilistic modelling techniques to enhance the pacing algorithms, achieving an average pacing accuracy improvement of 15%, meeting stringent SLAs for ad delivery performance.\n\nIntegrated comprehensive observability tooling using **Prometheus** and **Grafana**, providing real-time insights into system performance, and allowing for proactive identification of bottlenecks and quick mitigation strategies.\n\nFacilitated high-level API design for bid submission and retrieval that adhered to best practices for versioning and security, ensuring a seamless developer experience and high adoption among internal stakeholders.\n\nCollaborated cross-functionally with data science teams to deploy real-time data pipelines that supported live campaign optimization, contributing to a 25% uplift in effective ad spend across various client campaigns.\n\nProposed and implemented CI/CD strategies using **Jenkins** and **Docker**, which reduced deployment times by 50% and increased deployment frequency to daily releases, enhancing the overall development lifecycle.\n\nEstablished a robust testing strategy incorporating unit tests, integration tests, and load testing, ensuring system resilience under peak loads and minimizing latency issues during high-demand periods.\n\nDesigned and executed a strategy for database sharding and indexing to improve data retrieval performance, leading to a 45% reduction in average query response times for large datasets.\n\nOptimized distributed transactions by implementing patterns such as Sagas and CQRS, ensuring higher consistency within transactional operations while maintaining responsiveness and scalability.\n\nInitiated a collaborative initiative that involved quarterly tech syncs enhancing knowledge sharing among engineers across different teams, fostering a culture of learning and innovation within the organization.\n\nChampioned the introduction of Infrastructure as Code using **Terraform**, facilitating consistent and repeatable infrastructure deployments, thus improving operational efficiency and reducing deployment errors significantly.\n\nEvaluated and improved existing processes with feedback loops to ensure continuous system enhancement, directly contributing to a more agile development environment and higher project success rates."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Designed and implemented several backend services for healthcare applications focusing on patient data management systems, utilizing **Java** and **Spring Boot** to enhance data integrity and security, which led to a 25% reduction in data inconsistencies reported by users.\n\nContributed to architectural decisions around microservices adoption, improving system modularity and allowing for a streamlined development process which increased deployment frequency by 30%.\n\nDeveloped efficient RESTful APIs using **Spring MVC**, ensuring that each service followed best practices for security, versioning, and performance, achieving a significant increase in API usage from client applications.\n\nCollaborated with cross-functional teams to integrate **Redis** caching layers, reducing database read times significantly and improving user experience by decreasing the average load time by 40%.\n\nParticipated in Agile ceremonies, engaging in sprint planning and retrospectives which led to improved velocity and team morale, fostering an environment of accountability and shared responsibility for project outcomes.\n\nIdentified and resolved bottlenecks in data processing pipelines through performance monitoring, resulting in a measurable increase in throughput and reliability of key backend operations.\n\nImplemented best practices for CI/CD using **GitHub Actions**, facilitating automated testing and deployment workflows that improved the development cycle by 20%.\n\nOptimized legacy components with new functionalities, upgrading the technology stack which improved maintainability and reduced the technical debt of the existing system, thus enhancing developer productivity.\n\nDocumented architectural designs and API specifications comprehensively, improving knowledge sharing among team members and promoting easier onboarding processes for new engineers.\n\nEngaged in peer code reviews to uphold quality standards and mentorship, contributing to a culture of excellence and continuous improvement within the development team."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Worked on building an internal tool for managing healthcare records using **Python** and **Django**, streamlining workflows and reducing manual data entry by 35%.\n\nCollaborated with business analysts to translate complex requirements into technical specifications, ensuring alignment between technical and operational expectations which enhanced project delivery success.\n\nDeveloped unit tests and conducted integration testing, which improved application robustness and reduced the number of post-deployment issues by 50% over previous iterations.\n\nAssisted in database design and optimization, leveraging **PostgreSQL** capabilities to enhance query performance and data retrieval times, directly influencing the efficiency of the application.\n\nImplemented basic logging and monitoring strategies to identify and resolve performance issues, contributing to system stability and a smoother user experience.\n\nParticipated in regular project scrums and documentation efforts to foster effective communication and enhance team coordination during project phases.\n\nSupported deployment activities and system maintenance tasks, ensuring high system availability for a user base of approximately 10,000 active monthly users.\n\nEngaged in stakeholder communication to gather feedback and implement necessary changes swiftly, improving overall user satisfaction and system effectiveness."
+    }
+  ],
+  "skills": "Programming Languages: C++, Rust, Go, Java\n\nBackend Frameworks: Spring Boot, Django\n\nAPI Technologies: RESTful APIs\n\nMessaging Technologies: Kafka, Redis\n\nDevOps: Jenkins, GitHub Actions, Docker\n\nCloud & Infrastructure: AWS (EC2, S3)\n\nDatabases: PostgreSQL\n\nOther: Probabilistic Modelling, PID Control Theory, Event-Driven Architecture",
+  "apply_company": "Vibe.co",
+  "method": "Tymon"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Platform Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-7535483b9/",
+  "profile_summary": "Dynamic Senior Platform Engineer with over 8 years of experience in developing and managing scalable, high-throughput platform infrastructures. Expertise in cloud technologies and SRE principles enables the creation of resilient systems that meet complex business needs. Driven by a focus on operational excellence, I have spearheaded architectural ownership in production-scale systems while advocating for iterative development and feature enhancements. My hands-on experience with automation and CI/CD tooling enhances developer productivity, enabling rapid delivery of high-quality solutions in fast-paced environments.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Platform Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Designed a layered architecture for a distributed platform managing over 100,000 concurrent users, implementing microservices architecture which resulted in a 30% decrease in latency and increased overall system availability by 99.9%. \nEngineered automated CI/CD pipelines using **GitHub Actions** and **Terraform**, fostering a rapid development cycle with a 40% reduction in deployment failures, thereby expediting feature delivery across teams. \nLed architectural tradeoff discussions that improved system scalability through horizontal scaling and sharding techniques, successfully managing a dataset of 50TB with consistent performance under peak loads. \nDeveloped robust caching mechanisms utilizing **Redis**, significantly enhancing data retrieval times by 60%, which was pivotal in handling high traffic scenarios during peak hours. \nImplemented observability practices using **Prometheus** and **Grafana** to monitor key performance indicators; reduced incident response time by 50% through real-time visibility into system health and resiliency. \nMentored a team of 8 engineers by defining architectural standards and establishing best practices for secure and version-controlled deployment processes, thereby improving team competency and code quality. \nDefined and upheld Service Level Objectives (SLOs) for all services, ensuring consistent compliance with operational metrics, which increased customer satisfaction scores by 25%. \nInitiated the use of **Docker** and **Kubernetes** for container orchestration, leading to an increase in deployment efficiency and reducing infra costs by 15% through optimized resource usage. \nStreamlined incident management processes, leading a culture of blameless postmortems and driving 5 major preventative measures into production from lessons learned. \nDrove continuous improvement initiatives in operational tooling, focusing on increasing the reliability and performance of CI/CD pipelines supported by robust automation scripts in **Python** and **Go**. \nEngaged in client-facing discussions to gather requirements for internal platform features, resulting in improved service offerings aligned with user needs and operational goals. \nConfigured security best practices across cloud services like **AWS** ensuring compliance with IAM policies and significantly reducing potential security risks. \nEnhanced developer experience by implementing tooling for automated testing frameworks which resulted in a 30% enhancement in feature validation processes before releases. \nDevised incident response strategies for critical outages; developed and integrated runbooks into service workflows, which reduced downtime hours by over 90% across production systems. \nBuilt foundational infrastructure as code (IaC) solutions ensuring all environments are reproducible, version-controlled, and compliant with internal audit practices."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Contributed significantly to the stability and scalability of healthcare applications that processed sensitive patient data; enforced compliance with regulatory standards through consistent monitoring and performance tuning. \nCollaborated closely with cross-functional teams, deploying **Kubernetes**-based solutions to enhance failure recovery times within multi-cloud environments while improving the overall reliability of production systems. \nArchitected and integrated CI/CD workflows that increased deployment frequency by 50%, streamlining development cycles and supporting the business's rapid adaptation to market changes. \nManaged containers using **Docker** and orchestrated them through **Kubernetes** for efficient resource utilization and load balancing among microservices under high usage conditions. \nEmployed comprehensive logging and monitoring solutions via **DataDog**, facilitating enhanced visibility into application performance and enabling proactive issue resolution. \nDrove system resiliency enhancements through the implementation of distributed tracing tools and error budget management focusing on preventing service outages. \nAutomated deployment processes with comprehensive scripting in **Python**, decreasing manual interventions by more than 70% and removing critical operational bottlenecks for engineering teams."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Supported the development of an integrated platform for healthcare providers facing high volume and high concurrency; streamlined workflows by automating deployment processes which improved operational efficiency. \nContributed towards establishing system health monitoring protocols, ensuring adherence to service levels by utilizing metrics to drive visibility into application performance. \nParticipated in regular code review sessions advocating development best practices which led to reduced bugs and improved maintainability. \nEngaged in the root cause analysis of production incidents to improve system reliability and proposed actionable solutions which were integrated into operational practices."
+    }
+  ],
+  "skills": "Programming Languages: Python, Go, Typescript, Rust \nInfrastructure: **AWS**, **GCP**, **Azure** \nContainerization: **Docker**, **Kubernetes** \nDevOps: CI/CD, **GitHub Actions**, **Jenkins**, IaC with **Terraform**, **Pulumi** \nObservability: **Prometheus**, **Grafana**, **DataDog**, centralized logging \nSRE Principles: SLO, SLA, incident management, blameless postmortems",
+  "apply_company": "Attio",
+  "method": "Tymon"
+}

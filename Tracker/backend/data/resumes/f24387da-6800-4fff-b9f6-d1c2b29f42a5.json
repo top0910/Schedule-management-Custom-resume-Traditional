@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior AI Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-212b113b3/",
+  "profile_summary": "Senior AI Engineer with over 8 years of experience in AI systems and ML infrastructure, specialized in designing and implementing production-scale distributed systems. Demonstrated ownership of architectural decisions, seamlessly integrating complex workloads while optimizing performance and resource allocation in diverse environments. Expertise encompasses GPU architecture, trace collection systems, and maximizing efficiency within multi-GPU and multi-node setups in high-throughput settings.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2013",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior AI Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and implemented a state-of-the-art trace collection system for distributed AI workloads, successfully capturing compute operations, communication primitives, and memory usage across a cluster of 20+ GPUs, leading to increased operational visibility and issue resolution.\nValidated collected traces for inference and training pipelines, ensuring operation completeness and timing consistency, which reduced data integrity issues by 30% and improved overall system reliability.\nIntegrated and instrumented frameworks such as vLLM and Megatron-LM, allowing for seamless extraction of execution data that enhanced performance profiling without degrading throughput by more than 5%.\nDeveloped discrete event simulations leveraging captured trace data to model and replay distributed workload behavior, identifying bottlenecks that reduced execution time by 15% across multiple training scenarios.\nAnalyzed trace data to uncover inefficiencies in cluster-wide communication patterns, optimizing resource allocation and reducing latency by 20% for GPU-bound operations.\nLed architectural discussions around system design trade-offs, focusing on scalability and long-term reliability among the engineering team, mentoring junior engineers to elevate growth and knowledge sharing.\nDefined and enforced architectural standards that improved team alignment and reduced onboarding time for new engineers by 25%.\nImplemented CI/CD pipelines using GitHub Actions, achieving a 40% reduction in deployment times and increasing release frequency to bi-weekly cycles.\nEnhanced observability by integrating tools such as Prometheus and Grafana, improving real-time monitoring and alerting capabilities which led to a 50% reduction in downtime during operations.\nArchitected secure data pipelines utilizing OAuth2 for endpoint security, mitigating potential risks and ensuring compliance with industry standards in sensitive AI workloads.\nConducted performance benchmarking under varying load conditions that informed strategic decisions on resource scaling and cost optimization, resulting in a 15% reduction in operational expenses.\nCollaborated with cross-functional teams to align engineering efforts with business objectives, achieving successful project delivery with measurable impact on service reliability and user satisfaction.\nEstablished best practices around container orchestration using Docker and Kubernetes, resulting in higher system resource usage efficiency and facilitating seamless scaling for workloads.\nDrove continuous improvement initiatives that leveraged feedback to refine system capabilities, enhancing overall project velocity and quality.\n"
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Engineered scalable machine learning systems in the healthcare domain, focusing on delivering robust solutions that support clinical data analysis and predictive modeling.\nOptimized data processing pipelines for machine learning workloads, reducing data latency by 25% through effective use of **Redis** for caching and asynchronous processing strategies.\nCollaborated with product managers to translate business needs into technical requirements, ensuring timely delivery of features that improved user experience and engagement rates.\nDeveloped and maintained unit testing frameworks that increased code coverage to 85%, significantly enhancing system reliability and maintainability.\nPerformed system architecture assessments, identifying performance bottlenecks and implementing solutions that improved throughput to meet demanding SLAs in healthcare applications.\nImplemented logging and tracing for microservices architecture using **RabbitMQ** to facilitate event-driven processes, yielding greater transparency across service interactions.\nContributed to open-source libraries used widely in the ML community, showcasing expertise in enhancing algorithm efficiency and usability.\nMentored junior developers, fostering a culture of knowledge-sharing and technical excellence that resulted in improved team performance and capabilities.\nManaged cross-team collaborations to harmonize efforts on API integrations, leading to successful and timely releases of enhancements.\nParticipated in agile ceremonies, facilitating discussions on technical debt and innovative solutions that optimized product scalability and robustness.\n"
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Developed backend services utilizing **Python** and **C++** for an AI-based healthcare application, improving inter-service communication reliability and performance.\nAssisted in the deployment of machine learning models as RESTful APIs, streamlining integration workflows and reducing implementation time for new features.\nEnsured effective data management by implementing database schema designs that facilitated better querying and retrieval practices, directly impacting application speed and efficiency.\nEngaged in regular code reviews and contributed to setting coding standards, resulting in a 30% decrease in bug reports post-deployment.\nParticipated in client-facing meetings to gather requirements, ensuring engineering decisions align closely with end-user needs and organizational goals.\nConducted debugging sessions for complex issues, enhancing the troubleshooting process which sped up issue resolution time and minimized downtime.\nCollaborated with the data engineering team in refining data ingestion processes, leading to a more structured approach to data handling across systems.\nIncorporated feedback loops to identify areas for continuous development of existing systems, driving innovation and efficiency within teams.\n"
+    }
+  ],
+  "skills": "**Programming Languages**: Python, C++\n**ML Frameworks**: vLLM, TensorRT-LLM, DeepSpeed, Megatron-LM\n**Cloud & Infrastructure**: AWS EC2, ECS, **Redis**, **RabbitMQ**, Docker, Kubernetes\n**Data Engineering**: Data Pipelines, ETL, Database Design\n**Observability & Monitoring**: Prometheus, Grafana\n**CI/CD**: GitHub Actions, Jenkins\n**Testing**: Unit Testing, API Testing, Performance Testing\n**Architectural Design**: Microservices, Event-Driven Systems, Distributed Systems\n",
+  "apply_company": "turbalance",
+  "method": "Tymon"
+}

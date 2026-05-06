@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Security Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Dynamic Senior Security Engineer with 9+ years of experience in **cloud security**, **vulnerability management**, and **SIEM** technologies. Proven track record in implementing robust security measures for complex applications across **AWS**, **GCP**, and **Azure** environments. Skilled in developing secure cloud-native solutions and enhancing **CSPM** initiatives to ensure comprehensive protection. Expertise in **incident response** and **endpoint protection** strategies that streamline security processes and optimize performance. Familiar with **IaC security** and **secure SSDLC** practices. A proactive team player with excellent **communication** skills, adept at collaboration and driving project success remotely.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Security Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "- Led initiatives in **cloud security** by implementing CI/CD pipelines on **Azure DevOps**, achieving a **40% reduction** in deployment time.\n- Developed secure software processes focused on **secure SSDLC**, ensuring robust security across all stages of development.\n- Spearheaded vulnerability management strategies, conducting **incident response** drills to enhance system resilience.\n- Integrated **AWS** and **GCP** for enhanced cloud-native deployments while ensuring adherence to **CSPM** standards.\n- Enhanced endpoint protection measures by collaborating with cross-functional teams to develop security protocols.\n- Utilized **SIEM** tools for proactive monitoring of security events and real-time threat detection.\n- Implemented **IaC security** measures to ensure consistent security configurations across cloud environments.\n- Conducted security audits and risk assessments to identify and mitigate vulnerabilities, improving overall system security.\n- Fostered a culture of proactive **communication** and collaborative teamwork in a **remote work** environment.\n- Developed innovative solutions for incident tracking and response, leveraging advanced analytics and AI technologies.\n- Engaged with external stakeholders to refine security policies and procedures, enhancing overall security posture.\n- Championed process improvement initiatives to streamline workflows and enhance operational efficiencies.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Implemented **cloud security** measures in a cloud-based project management tool, ensuring data integrity and privacy, contributing to a 15% increase in team collaboration efficiency.\nDeveloped a comprehensive **vulnerability management** program leveraging tools like **SIEM** and **CSPM**, significantly enhancing system security posture.\nArchitected a microservices framework that supports **incident response** strategies, utilizing **RabbitMQ** for task orchestration and **Apache Kafka** for managing event-driven data streams.\nIntegrated cloud-native solutions on **GCP**, **AWS**, and **Azure**, fostering a resilient infrastructure that supports scalability and performance.\nDesigned and built secure **RESTful APIs** with a focus on **IaC security**, integrating with a **PostgreSQL** database for reliable data access.\nOptimized database management using **MSSQL** and **MySQL**, improving retrieval queries leading to a 25% boost in system performance.\nLed CI/CD pipeline initiatives with **GitHub Actions**, achieving a 30% reduction in production deployment errors through process improvements.\nConducted security training sessions for junior developers, emphasizing the importance of a **secure SSDLC** and effective coding practices.\nCreated and maintained interactive data visualizations using **D3.js**, facilitating enhanced communication of project status and team achievements.\nCollaborated with cross-functional teams to establish clear communication channels, ensuring timely project delivery and stakeholder alignment.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Implemented **Azure** security protocols, enhancing vulnerability management processes while ensuring compliance with industry standards.\nContributed to cloud security initiatives, utilizing **AWS** and **GCP** services to safeguard applications and data across multiple platforms.\nLeveraged security information and event management (**SIEM**) tools to monitor and analyze security incidents, facilitating an efficient incident response strategy.\nExecuted configuration management practices using **IaC security** principles to automate and secure infrastructure deployments.\nCollaborated with cross-functional teams to integrate **cloud-native** solutions and improve overall operational efficiency.\nDeveloped documentation detailing secure software development lifecycle (**secure SSDLC**) processes, aiding in compliance and best practices within the team.\nChampioned process improvement initiatives that led to a 30% reduction in security-related incidents.\nEngaged in remote work practices, maintaining effective communication channels with team members to ensure alignment on security objectives.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages**\n\t  Python, JavaScript, TypeScript, C#, Solidity\n\n**Backend Frameworks**\n\t  NodeJS, ExpressJS, NestJS, .NET, Entity Framework, Microservices\n\n**Frontend Frameworks**\n\t  HTML, CSS, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**API Technologies**\n\t  RESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\t  AWS, Azure, GCP\n\n**Databases**\n\t  MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\n**DevOps**\n\t  CI/CD pipelines\n\n**Cloud & Infrastructure**\n\t  Cloud Security, Vulnerability Management, Endpoint Protection, CSPM, SIEM, IaC Security, Cloud Native\n\n**Other**\n\t  UX/UI Design, Git, GitHub, Redux, Postman, Testing Tools: NUnit, xUnit, Selenium, Moq, Cypress, JMeter, Jest, Apache Kafka, RabbitMQ, Redis, Incident Response, Remote Work, Communication, Self Starter, Process Improvement",
+  "apply_company": "Mimica"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior Backend Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in backend development, system design, and cloud solutions in the energy sector. Adept at building production-scale systems with a focus on performance, reliability, and efficient data integration. Experienced in architectural ownership, I have established frameworks that support high-throughput applications while collaborating closely with product teams to deliver strategic business outcomes.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Led the architectural design and implementation of a microservices architecture that supported over 200,000 concurrent users in a cloud-based financial application by incorporating **AWS** services such as **EC2**, **RDS**, and **S3**, resulting in a 30% reduction in latency while improving scalability through horizontal scaling and load balancing.\nDesigned and implemented a message queue system using **Kafka** to enable real-time data processing for financial transactions, achieving a throughput of over 1 million messages per day, thus enhancing the client’s ability to deliver timely insights and decisions.\nSpearheaded the introduction of security measures using **OAuth2** and **JWT** for API authentication, reducing security risks associated with user data access by 40% while maintaining compliant access protocols.\nEstablished a comprehensive monitoring and observability strategy employing **Prometheus** and **Grafana**, which improved the incident response time by 50% and decreased downtime hours to below 5 hours per month across all services.\nDrove cross-team collaboration for system design discussions, influencing architectural trade-offs that balanced performance and maintainability, leading to a 25% increase in overall system efficiency.\nMentored a team of 6 junior engineers on best software development practices, system design methodologies, and code review processes to elevate the team’s technical standards and output quality.\nImplemented CI/CD pipelines using **Jenkins** and **Terraform**, automating deployment processes that reduced rollout times from days to under 2 hours, significantly increasing the team's delivery velocity.\nConfigured caching strategies with **Redis**, which cut down response times by 60% for frequently accessed data, thereby optimizing user experience during peak loads.\nDeveloped a data warehouse using **PostgreSQL**, allowing for efficient querying and reporting on user interactions, ultimately assisting business stakeholders in making data-driven decisions.\nIntroduced a saga orchestration pattern to manage distributed transactions, ensuring eventual consistency across systems while simplifying error recovery processes.\nArchitected an API Gateway for all microservices, enabling secure, versioned, and rate-limited endpoints that improved API consumption efficiency by 35% amongst third-party consumers.\nContributed to establishing architectural standards and best practices documentation that streamlined compliance and onboarding processes for new engineering hires, fostering smoother project transitions.\nUtilized **Docker** and **Kubernetes** for container orchestration, improving deployment consistency and resource utilization, which resulted in a 20% reduction in operational costs.\nEngaged in performance tuning for relational databases, optimizing query execution plans for slow queries, which improved the average query execution time by 70%.\nCollaborated with Product Managers to develop features aligning with business needs, translating ambiguous requirements into clear, actionable tasks, successfully delivering projects ahead of schedule."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Engaged in the design and deployment of a backend system utilizing **Python** and **PostgreSQL** to streamline patient data management for healthcare applications, achieving significant improvements in data retrieval speeds and user satisfaction scores.\nDeveloped RESTful APIs that facilitated integration with third-party systems, implementing strict API versioning and thorough documentation to ensure reliability and ease of use for client developers.\nEnhanced system performance by implementing asynchronous data processing, resulting in a faster response time for client queries and improving overall application responsiveness by 25%.\nParticipated in code reviews and collaborated closely with cross-functional teams to identify potential architectural bottlenecks, providing solutions and enhancing the collaborative development environment.\nLed optimization efforts for legacy systems by refactoring key components and introducing performance monitoring tools, resulting in a notable decrease in system outages and increased uptime metrics.\nImplemented security mechanisms around sensitive health information by leveraging encryption techniques, reducing vulnerabilities and ensuring compliance with regulations like HIPAA.\nFacilitated knowledge sharing and best practice sessions on backend development techniques and cloud infrastructure implementation, enhancing team skills and cohesion.\nContributed to database schema design and optimization, enabling efficient queries that supported the querying needs of the applications under high load conditions.\nAssisted in the creation of automated tests for backend services, improving the overall quality of deliverables and reducing the number of post-deployment defects by 15%.\nActively supported deployment operations on **AWS**, utilizing **EC2** for hosting and **S3** for storage, streamlining the deployment process with clear operational guidelines and documentation."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Implemented backend services using **Python** for a healthcare data management platform, which involved designing RESTful APIs and working with relational databases to ensure data integrity across multiple user interfaces.\nCollaborated with other engineers to build a scalable data pipeline that managed demographic and health-related data processing, thus enabling the application to handle an increased load while maintaining performance integrity.\nParticipated in database normalization processes and query optimization efforts, which improved the efficiency of data operations and ensured high performance under varying workload conditions.\nEngaged in detailed testing of developed services, ensuring compliance with quality standards through unit tests and continuous integration practices, which successfully minimized defects and enhanced reliability.\nAssisted in documenting system architecture and operational procedures to aid future development and maintenance efforts, fostering a clearer understanding of project requirements amongst team members.\nContributed to team discussions around system design that emphasized the importance of scalability and security, helping shape the architectural direction of ongoing projects."
+    }
+  ],
+  "skills": "Programming Languages: Python, TypeScript\n\nBackend Frameworks: Flask, Django\n\nDatabase Technologies: PostgreSQL, MongoDB, DynamoDB\n\nCloud Platforms: AWS, GCP, OCI\n\nDevOps: Docker, Kubernetes, Jenkins, Terraform\n\nMessaging Technologies: Kafka, RabbitMQ\n\nObservability: Prometheus, Grafana\n\nCaching: Redis\n\nDesign Patterns: Saga, CQRS, Microservices, Event-driven Architecture",
+  "apply_company": "ComboCurve",
+  "method": "Tymon"
+}

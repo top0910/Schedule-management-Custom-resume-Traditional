@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior SAP Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior SAP Engineer with 9+ years of experience specializing in **SAP**, **Identity Management**, and **Access Management**. Proven track record of implementing robust security policies and IAM strategies. Skilled in **Public Cloud** solutions and **Cloud Security** measures to enhance application reliability and data protection. Adept at conducting technical analyses and coordinating projects effectively to meet business objectives. Possess strong problem-solving abilities paired with self-motivation and adaptability. Committed to delivering high-quality solutions and optimizing performance in complex systems.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior SAP Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Led the integration of **SAP** solutions into the web-based customer management platform, ensuring compliance with **Security Policies** and enhancing overall data security.\nDesigned and executed **Identity Management** protocols leveraging **Access Management** frameworks to optimize user access controls.\nCoordinated project tasks focused on implementing **Public Cloud** solutions, effectively streamlining deployment processes and improving resource management, achieving deployment time reduction by **40%**.\nConducted technical analysis and provided insightful recommendations for system enhancements, directly influencing project planning and execution.\nImplemented robust **Cloud Security** measures, ensuring adherence to security best practices while reinforcing overall system integrity.\nUtilized **RESTful APIs** alongside **MongoDB** for seamless data transactions, thereby improving user experience and ensuring reliable data access.\nEnhanced platform adaptability by addressing user feedback through collaboration with UX/UI designers, leading to notable user satisfaction increases by **25%**.\nManaged **CI/CD** pipelines with **Azure DevOps**, focusing on automation and efficiency, contributing to effective software delivery cycles.\nOptimized query performance through advanced **Technical Analysis** of **MSSQL** databases, resulting in a **20%** decrease in average query execution time.\nIntegrated advanced **JWT-based authentication** systems to elevate application security levels, fortifying user data protection.\nCollaborated with cross-functional teams to resolve issues, demonstrating strong **Problem Solving** capabilities that fostered a collaborative work environment.\nExhibited exceptional **Self-Motivation** and **Adaptability** in a rapidly evolving technological landscape, ensuring timely project completion.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Managed SAP implementations and configurations, ensuring compliance with security policies and enhancing access management protocols.\nConducted technical analysis to assess system capabilities and capacity for Identity Management, resulting in improved project coordination.\nDeveloped cloud security strategies while leveraging public cloud resources, providing scalable solutions that meet business demands.\nLed project coordination efforts, collaborating with cross-functional teams to define security policies and IAM specifications.\nImplemented robust access management frameworks to protect sensitive data and strengthen overall security posture.\nUtilized problem-solving methodologies to address and resolve technical challenges that arose during project execution and deployment.\nProvided self-motivation and adaptability to continually enhance processes and workflows within the development team.\nDocumented all processes, configurations, and management strategies for consistent reference and onboarding of new personnel.\nTrained and mentored team members on best practices in SAP management, effectively boosting their skill sets and productivity.\nReviewed and optimized existing cloud-based project management methodologies to further improve efficiency and security.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Leveraged **SAP** and **IAM** principles to enhance platform integration, ensuring efficient access management throughout the development cycle.\nImplemented security policies that contributed to improved data security and compliance, aligning with organizational standards.\nExecuted **Technical Analysis** to assess system requirements and design solutions that improved operational efficiency.\nContributed to the development of an internal CRM system using **.NET Framework** and **Angular**, improving sales team productivity by **20%**.\nCollaborated with the DevOps team to coordinate project builds and releases on **Public Cloud**, accelerating deployment processes.\nCreated reusable components in **C#** and **Angular**, streamlining development workflows for future projects.\nImproved SQL Server database query efficiency for managing customer information, resulting in faster data retrieval times.\nParticipated in daily standups and code reviews to ensure project goals were met and maintained alignment with coding standards.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "Frontend Frameworks:\n\tHTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\nBackend Frameworks:\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\nAPI Technologies:\n\tRESTful API, GraphQL\n\nCloud & Infrastructure:\n\tAWS, Azure, PublicCloud\n\nDevOps:\n\tCI/CD pipelines\n\nDatabases:\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB\n\nOther:\n\tUX/UI Design, Git, GitHub, Python, Redux, Blockchain, Solidity, Ether.js, Web3.js, Ethereum, SAP, IdentityManagement, AccessManagement, SecurityPolicies, IAM, CloudSecurity, TechnicalAnalysis, ProjectCoordination, ProblemSolving, SelfMotivation, Adaptability",
+  "apply_company": "The Quality Group"
+}

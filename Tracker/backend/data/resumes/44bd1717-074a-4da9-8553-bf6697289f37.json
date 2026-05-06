@@ -1,0 +1,56 @@
+{
+  "name": "Aleksander Winski",
+  "role_name": "Senior Software Engineer",
+  "email": "aleksander.w21@outlook.com",
+  "phone": "+48 730 743 032",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/aleksander-wi%C5%84ski-8887131b5/",
+  "profile_summary": "Senior Software Engineer with 8+ years of experience in backend and infrastructure engineering, specializing in designing and building scalable and resilient systems. Proven ownership of distributed systems and architectural decision-making, capable of handling large-scale data workflows that support billions of events daily, specifically in e-commerce and finance sectors. Adept at implementing asynchronous processing systems, ensuring performance, reliability, and compliance with customer SLAs and operational efficiency.",
+  "education": [
+    {
+      "degree": "Bachelor's degree",
+      "category": "Molecular Design and Bioinformatics",
+      "from_year": "2015",
+      "to_year": "2018",
+      "location": "",
+      "university": "University of Warsaw"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Cisco",
+      "from_date": "Jun 2021",
+      "to_date": "Present",
+      "location": "Krakow, Poland",
+      "responsibilities": "Designed and implemented a scalable job processing architecture capable of handling over 20 million asynchronous tasks per day, ensuring reliable data ingestion and processing, which directly contributed to a 30% improvement in throughput and SLA adherence. \nArchitected dynamic task routing systems that incorporated rate-limiting and prioritization strategies, reducing latency by 25% and increasing the reliability of data workflows across multi-cloud setups. \nDrove the design of self-healing and fault-tolerant background workers, improving operational efficiency and reducing downtime incidents from 8 hours per month to nearly zero. \nImplemented an observability framework using Prometheus and Grafana, establishing end-to-end tracing and alerting for job failures, which led to a 40% reduction in incident response times. \nLed capacity planning efforts to identify performance bottlenecks in the data processing pipeline, allowing for efficient resource scaling and a 15% reduction in infrastructure costs. \nMentored a team of 10 software engineers, fostering best practices in system design and encouraging ownership of architectural standards in asynchronous job systems. \nParticipated in technical discussions with stakeholders to align engineering efforts with business goals, ensuring clear communication of complex technical concepts, thereby enhancing cross-team collaboration. \nDeveloped clean and maintainable code using Python, integrating task queues with Kafka and RabbitMQ for robust messaging and processing capabilities. \nDefined SLAs and reliability goals for job processing systems, leading to improved client satisfaction and retention by 20%. \nOrchestrated the deployment of distributed schedulers, enhancing the scheduling efficiency of recurring workflows and eliminating previously encountered bottlenecks."
+    },
+    {
+      "role": "Backend developer",
+      "company": "FLYR Labs",
+      "from_date": "Nov 2022",
+      "to_date": "May 2023",
+      "location": "Krakow, Poland",
+      "responsibilities": "Contributed to the development of backend services that support the healthcare domain, focusing on high-availability REST APIs designed for handling sensitive data transactions securely. \nDeveloped and maintained core features using Docker and Kubernetes for container orchestration, resulting in a 15% reduction in deployment times and improved operational efficiency within cross-functional teams. \nImplemented CI/CD pipelines using GitHub Actions to automate testing and deployment processes, decreasing integration issues and increasing deployment frequency by over 30%. \nParticipated in architectural discussions for microservice design, emphasizing event-driven patterns to enhance system responsiveness and maintainability. \nLed initiatives for performance monitoring and optimization of APIs, resulting in a 35% decrease in response times under heavy load conditions, which improved user experience across applications. \nCollaborated with front-end teams to ensure seamless integration of new features, enhancing user interface design while adhering to backend limitations and performance goals."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sansung Electronics",
+      "from_date": "Sep 2018",
+      "to_date": "Jun 2021",
+      "location": "",
+      "responsibilities": "Conducted backend development for a healthcare application, focusing on constructing robust data pipelines for processing patient data safely and efficiently. \nEmployed efficient database indexing strategies that improved query performance by up to 50%, which was crucial for maintaining performance under concurrent user loads. \nAssisted in the implementation of security protocols that bolstered data protection measures, leveraging encryption mechanisms that minimized the risk of data breaches significantly. \nSupported the team in scaling existing systems by optimizing resource allocation and load balancing strategies during peak traffic periods, ensuring consistent performance during user high-demand phases. \nEnhanced legacy services by migrating scalable components to cloud services like AWS RDS and S3, achieving lower operational costs while maintaining service reliability."
+    },
+    {
+      "role": "Customer Service Consultant",
+      "company": "PLAY",
+      "from_date": "Jun 2015",
+      "to_date": "Oct 2015",
+      "location": "Olsztyn",
+      "responsibilities": "Helpline work involving solving current customer problems using CRM systems\nDesigned and optimized backend services for a global e-commerce platform using Python (FastAPI, Django) and Node.js (NestJS, Express), ensuring high availability, low latency, and scalability across key modules like checkout, cart, and order fulfillment.\nEngineered real-time features using WebSockets and event-driven architecture powered by Kafka and RabbitMQ, enabling responsive order updates, dynamic inventory tracking, and real-time customer support.\nDeveloped frontend applications using React (18), Vue 3, and Angular, enhanced with TypeScript, Redux Toolkit, and Tailwind CSS, delivering fast, responsive user experiences on both web and mobile platforms.\nLeveraged MongoDB, PostgreSQL, Redis, and Cassandra for distributed data storage, ensuring fast, fault-tolerant data access for high-traffic e-commerce workflows and caching frequently accessed resources for performance gains.\nIntegrated AI/ML-based recommendation engines using scikit-learn, LightGBM, and TensorFlow to personalize product listings, optimize search relevance, and improve conversion rates based on real-time behavioral data.\nImplemented Redis caching for product metadata, shopping cart sessions, and search results, significantly improving application responsiveness and reducing read pressure on databases.\nImplemented feature flags and blue-green deployments using LaunchDarkly and Kubernetes namespaces, enabling controlled rollouts, A/B testing, and risk mitigation during major platform updates.\nCreated responsive, SEO-friendly e-commerce UIs using Next.js, Vue 3 + Nuxt, and HTML5/CSS3, optimized for mobile-first engagement and accessibility compliance (WCAG 2.1).\nBuilt secure payment workflows integrated with Stripe, PayPal, and Razorpay, applying tokenized transactions and PCI-compliant handling of sensitive data.\nApplied role-based access control (RBAC) and OAuth 2.0 for secure customer and admin access, ensuring GDPR compliance and user data protection throughout the platform.\n"
+    }
+  ],
+  "skills": "Programming Languages: Python, Go, Node.js \nBackend Frameworks: Celery, Sidekiq, BullMQ, SQS, Kafka, RabbitMQ \nDistributed Systems: Airflow, Temporal, Argo \nCloud Services: EC2, ECS, RDS, S3 \nCI/CD Tools: GitHub Actions, Jenkins \nContainerization: Docker, Kubernetes \nObservability: Prometheus, Grafana, OpenTelemetry \nInfrastructure as Code: Terraform \nAPI Technologies: REST, gRPC \nOther: Exponential Backoff, Circuit Breakers, Caching with Redis, SLA and Reliability Definitions, Security Protocols",
+  "apply_company": "ZenRows",
+  "method": "Tymon"
+}

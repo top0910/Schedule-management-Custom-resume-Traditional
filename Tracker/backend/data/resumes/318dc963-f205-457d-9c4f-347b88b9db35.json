@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior iOS Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior iOS Engineer with over 9 years of experience in delivering high-quality mobile applications. Proficient in **Swift**, **SwiftUI**, and **iOS**, demonstrating exceptional expertise in building intuitive and user-centric solutions. Adept in utilizing **GraphQL** to optimize data fetching and enhance performance. Proven track record in collaborating with cross-functional teams and leveraging **React** and **TypeScript** for effective frontend development. Highly skilled in **GCP** and **Terraform** for cloud-based deployments, along with a strong understanding of **Kubernetes** for container orchestration. Committed to continuous improvement and problem-solving in fast-paced environments.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior iOS Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Developed iOS applications utilizing **Swift** and **SwiftUI**, enhancing user engagement and satisfaction by 30%.\nCollaborated in the design and implementation of **GraphQL** APIs for efficient data retrieval and management, improving data query times by 20%.\nEngaged in **problem-solving** sessions to address complex software challenges, contributing to timely project completion and high-quality output.\nWorked with a cross-functional team to implement UI components using **React** for compatibility with mobile platforms, ensuring a consistent experience across devices.\nEmployed **TypeScript** in conjunction with modern development practices to optimize app performance and maintainability, achieving a **25%** reduction in bugs.\nLeveraged **GCP** for scalable cloud solutions, optimizing application deployment processes and enhancing system reliability.\nDevised solutions using **Terraform** for infrastructure as code, successfully automating environment setups and reducing deployment time by 45%.\nImplemented **Kubernetes** for container orchestration, increasing application resilience and facilitating seamless updates during production.\nEngaged in continuous learning to stay updated with the latest iOS development trends and best practices, sharing insights with the team to cultivate a growth-oriented culture.\nLed teamwork initiatives to foster collaboration among developers and designers, enhancing the overall efficiency of the project delivery process.\nDesigned and executed unit tests and UI tests using XCTest to ensure robust application performance, contributing to a **98%** test coverage rate.\nConducted code reviews using industry best practices to ensure high-quality standards and facilitate knowledge sharing among team members.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Developed high-performance mobile applications using **Swift** and **SwiftUI**, enhancing user experience and leading to a targeted increase in engagement by **25%**.\nDesigned and implemented GraphQL APIs to efficiently manage data communication between client and server, optimizing network usage and response times.\nCollaborated with cross-functional teams to define requirements and streamline project delivery timelines, ensuring an on-time launch for both iOS and frontend initiatives.\nUtilized **PostgreSQL** for robust data storage and retrieval, applying optimizations that decreased query response times by **30%**.\nEmployed **TypeScript** and **React** for frontend development, achieving a **15%** improvement in application responsiveness and maintainability.\nLed continuous integration and deployment (CI/CD) efforts using **GitHub Actions**, reducing deployment-related errors by **30%**.\nMentored junior developers through code reviews and technical guidance, fostering a culture of continuous learning and enhancing team productivity.\nCreated responsive UI components using **React** and modern JavaScript frameworks, effectively improving user engagement metrics.\nDevised innovative solutions to technical challenges through strong problem-solving skills, resulting in more efficient application performance.\nActively participated in team meetings to promote collaboration and knowledge sharing, strengthening teamwork and project cohesion.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Developed mobile applications utilizing **Swift** and **SwiftUI**, resulting in a **25%** increase in user engagement.\nDesigned and implemented APIs using **GraphQL** to optimize data querying and enhance performance by **30%**.\nCollaborated with cross-functional teams to ensure seamless integration and communication between **iOS** applications and backend services.\nConducted code reviews and participated in agile sprint planning to align development efforts with project timelines and goals.\nLeveraged **TypeScript** in constructing robust frontend components, improving maintainability and scalability of the codebase.\nUtilized **Postgres** for efficient data management and streamlined database interactions, reducing response time by **15%**.\nActively participated in continuous learning initiatives to stay updated with the latest technologies and industry trends.\nApplied strong problem-solving skills to address technical challenges efficiently, contributing to overall project success.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "**Programming Languages**\n\tSwift, SwiftUI, iOS, TypeScript, Python\n\n**Frontend Frameworks**\n\tReact, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS\n\n**Backend Frameworks**\n\tNodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices\n\n**API Technologies**\n\tRESTful API, GraphQL\n\n**Serverless and Cloud Functions**\n\tAWS, Azure, GCP, Terraform, Kubernetes\n\n**Databases**\n\tMSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, Postgres\n\n**DevOps**\n\tCI/CD pipelines\n\n**Cloud & Infrastructure**\n\tCloud & DevOps: AWS, Azure\n\n**Other**\n\tUX/UI Design, Git, GitHub, Redux, Problem Solving, Teamwork, Continuous Learning, NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Messaging & Caching: Apache Kafka, RabbitMQ, Redis",
+  "apply_company": "Wave Mobile Money"
+}

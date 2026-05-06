@@ -1,0 +1,56 @@
+{
+  "name": "James Edward Woo",
+  "role_name": "Senior GTM Engineer",
+  "email": "jameswoo214@outlook.com",
+  "phone": "+18188392396",
+  "address": "Ellicott City, MD, United States",
+  "linkedin": "https://www.linkedin.com/in/james-woo-2919911b6/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in system architecture and pipeline development for B2B SaaS companies. Adept at enhancing operational efficiency within revenue operations and go-to-market teams by building scalable and reliable technical solutions. Proven ability to lead architectural decisions and drive system designs, impacting high-throughput platforms crucial for enterprise client engagements in diverse industries including technology and finance. Strong command of modern programming languages, focusing on production-level tooling and integrated systems.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2011",
+      "to_year": "2017",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    },
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "",
+      "from_year": "2006",
+      "to_year": "2010",
+      "location": "",
+      "university": " The Johns Hopkins University"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior GTM Engineer",
+      "company": "Google",
+      "from_date": "Mar 2022",
+      "to_date": "Present",
+      "location": "",
+      "responsibilities": "Led the architectural design and implementation of a comprehensive **enrichment pipeline**, optimizing data flow from signup to Salesforce, increasing data accuracy by 40% during peak event periods while reducing operational overhead through automation and monitoring. \n Developed an event-driven architecture utilizing **Cargo** and **Snowflake** to streamline the scoring of leads based on internal CRM data, improving querying time by 30% and enabling real-time reporting capabilities for the sales team. \n Engineered reliable **account scoring algorithms**, applying batching optimization and retry mechanisms that successfully maintained a fill rate exceeding 95%, directly supporting sales engagement strategies. \n Spearheaded the integration of **observability tools** and logging protocols within core systems to ensure consistent monitoring, reducing response time for data quality issues by an average of 50% through systematic debugging practices. \n Designed and implemented data schemas ensuring compatibility across various enrichment providers like **Apollo** and **Linkup**, ultimately standardizing data interfaces for improved cross-team effectiveness. \n Collaborated closely with the data engineering team to maintain schema consistency across **Snowflake**, aligning internal tools with business objectives to enhance data integrity and accessibility. \n Built custom tooling for internal AI agents to facilitate ad-hoc data enrichments, enhancing operational efficiency for go-to-market teams and presenting immediate insights that influenced decision making. \n Established application-level security mechanisms for all systems designed, implementing OAuth2 for authentication layers, significantly mitigating risks associated with unauthorized access. \n Drove architectural tradeoff discussions leading to improved system reliability, balancing between throughput and resource allocation as the volume of incoming data increased by 200% in 6 months. \n Mentored junior engineers on best practices in data architecture and API design, leading to improved code quality across the team and a reduction in miscommunication regarding project requirements. \n Initiated regular architectural review meetings that assessed application performance, identifying potential bottlenecks and proposing effective optimization techniques. \n Documented system architecture and processes, providing clear guidelines that facilitated onboarding for new team members and enhanced team performance and cohesion. \n Optimized deployment processes using **CI/CD** strategies with **Jenkins**, achieving a 60% reduction in deployment time for all new features, leading to quicker realization of business benefits from updates. \n Tackled production incidents involving the **Salesforce API**, implementing robust solutions that reduced downtime exposure by leveraging error handling and logging improvements, resulting in a more resilient infrastructure. \n Enhanced data processing pipelines to ensure **idempotency** and **eventual consistency**, minimizing the occurrence of duplicate records and improving system reliability during high-load scenarios."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Mandiant",
+      "from_date": "Dec 2020",
+      "to_date": "Feb 2022",
+      "location": "",
+      "responsibilities": "Developed and implemented an internal analytics solution leveraging **Python** to track sales performance metrics, providing real-time insights that led to a 25% increase in campaign efficiency. \n Streamlined data integration processes by designing **ETL workflows** that consolidated lead data from multiple sources into a unified format, improving data accessibility for stakeholders by 40%. \n Collaborated with cross-functional teams to refine and optimize CRM data flows, ensuring accurate lead scoring that enhanced targeting strategies for outbound campaigns and resulted in a more effective sales funnel. \n Participated in regular troubleshooting sessions, utilizing SQL skills to analyze and resolve data anomalies, preventing potential revenue loss during quarter-end reconciliations. \n Aided in migrating legacy systems to new cloud-based solutions, transitioning existing workflows to **AWS** infrastructure, which provided scalability and facilitated innovative solutions that aligned with organizational growth. \n Assisted in designing UI components for dashboards showcasing KPIs, directly contributing to improved user engagement and user satisfaction across the sales team. \n Implemented best coding practices and code reviews that elevated the team's overall code quality, which significantly reduced the number of defects reported in production environments."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Very",
+      "from_date": "Oct 2019",
+      "to_date": "Dec 2020",
+      "location": "",
+      "responsibilities": "Contributed to building application features using **TypeScript** within a multi-tier architecture, focusing on responsiveness and user experience in a real-time environment that supported up to 10,000 concurrent users. \n Maintained code quality standards through adherence to best practices in software development and version control systems, helping reduce code merge conflicts by implementing strategic branching strategies. \n Assisted in developing a suite of RESTful APIs to support front-end requirements, enabling a modular architecture that improved collaboration between development teams."
+    }
+  ],
+  "skills": "**Programming Languages**: TypeScript, Python \n**Database Technologies**: Snowflake, SQL \n**Cloud & Infrastructure**: AWS, Cargo, Salesforce \n**DevOps**: CI/CD, Jenkins, Docker, Kubernetes \n**Data Processing & Integration**: ETL, API Development, Async Patterns \n**Observability Tools**: Logging, Monitoring, Debugging \n**Security**: OAuth2, Data Encryption \n**Other**: CRM Tools, Data Quality Management, System Architecture",
+  "apply_company": "WorkOS",
+  "method": "Tymon"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Marcin Karol Kotlinski",
+  "role_name": "Senior Software Engineer",
+  "email": "marcinkot55@outlook.com",
+  "phone": "+48 732 779 243",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/marcin-kotlinski-7591bb3b3/",
+  "profile_summary": "Senior Software Engineer with 8+ years of experience in building distributed systems, specializing in backend architecture and data platform solutions for high-throughput environments. Demonstrated ownership in designing scalable, event-driven architectures with a strong focus on performance optimization and operational excellence. Proven expertise in cloud technologies, particularly in AWS, and a track record of driving team success through technical mentorship and cross-functional collaboration in the automotive domain.",
+  "education": [
+    {
+      "degree": "Master’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2018",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    },
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "University of Oxford"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "EVNE Developers",
+      "from_date": "Oct 2023",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Led the architectural design of a high-throughput backend data platform, enabling real-time data ingestion and processing for an electric vehicle fleet, handling millions of telemetry data points daily and reducing query response times by 25%. \nImplemented event-driven microservices architecture on **AWS** utilizing **Lambda**, **SQS**, and **Kafka**, allowing seamless data processing and communication between services, optimizing resource utilization during peak loads by 30%. \nChampioned the establishment of performance tuning procedures across services, utilizing profiling tools that identified bottlenecks, improving overall service throughput by over 40% while maintaining strict SLOs. \nDefined standards for API design, focusing on building idempotent, versioned, and secured APIs with **OAuth2**, ensuring safe data transactions and reducing security vulnerabilities. \nMentored a team of 10 engineers on best practices in distributed systems, leading code reviews and architectural discussions that guided project architecture decisions and enhanced team productivity. \nDesigned data retention strategies and implemented effective caching mechanisms using **Redis**, decreasing load times for high-demand reporting systems by 50%. \nEstablished CI/CD pipelines utilizing ** Github Actions** to automate testing and deployment processes, reducing integration issues by 35%. \nImplemented comprehensive observability measures using **AWS CloudWatch** and **ELK stack** to monitor systems' health and performance, leading to a significant reduction in downtime incidents. \nDrove the integration of Infrastructure as Code practices with **Terraform**, enabling consistent environment provisioning and deployment across development and production instances. \nRedesigned database schemas and indexing strategies for large-scale datasets in **DynamoDB**, facilitating improved access patterns and query performance across various microservices. \nConfigured horizontal scaling strategies and implemented load balancing for services running in **EKS**, allowing seamless service availability across fluctuating loads. \nOwned architectural trade-off discussions, balancing performance with cost-effectiveness by optimizing resource allocation within cloud services. \nFostered a DevOps culture within the engineering team, encouraging cross-functional collaboration that enhanced response times to production incidents and operational improvements. \nDesigned and implemented resilience patterns such as Circuit Breakers and Bulkheads, minimizing the risk of system failures and maintaining operational stability. \nDeveloped automated ETL pipelines to efficiently handle incoming data streams, ensuring reliable data access for analytics and reporting."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Air Force",
+      "from_date": "Oct 2021",
+      "to_date": "Sep 2023",
+      "location": "Poland",
+      "responsibilities": "Optimized backend services for a healthcare client, implementing data processing pipelines that facilitated the analysis of patient data, resulting in improved health outcomes through faster reporting by 20%. \nCollaborated in the technical design of scalable APIs that allowed for asynchronous communication between systems, ensuring data consistency while handling a surge in user requests. \nUtilized **Python** and **AWS Lambda** to create lightweight data processing scripts that streamlined the ingestion of real-time telemetry data, increasing throughput by 30%. \nLed the migration of legacy systems to cloud-based solutions using **AWS**, which resulted in a reduction of infrastructure costs by 25% and improved system resilience. \nAssisted in the construction of a unified data warehouse model, formulating ETL processes that integrated diverse data sources efficiently, supporting compliance with healthcare regulations. \nConducted performance audits on existing systems, yielding actionable insights that enhanced data retrieval speeds and application responsiveness, contributing to a better user experience. \nDesigned unit and integration tests for critical backend components, achieving a code coverage percentage of 85% and ensuring quality during application updates. \nMentored junior developers on clean coding practices and design patterns, fostering a collaborative environment and reducing technical debt across the board. \nCoordinated with cross-functional teams to gather requirements and translate them into technical specifications, ensuring alignment between operational goals and technical deliverables."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "DeepInspire",
+      "from_date": "Sep 2018",
+      "to_date": "Aug 2021",
+      "location": "UK",
+      "responsibilities": "Participated in the design and implementation of a data processing system within a healthcare platform, contributing to the optimization of workflows that led to a 15% increase in operational efficiency. \nDeveloped RESTful APIs using **Flask** with a focus on performance and security, allowing external partners to access patient data securely while maintaining compliance with healthcare guidelines. \nIncorporated caching strategies using **Redis**, enhancing data retrieval time for frequently accessed information by 40%. \nEngaged in collaborative efforts for requirements gathering and design sessions, translating business needs into technical solutions while maintaining alignment with project timelines. \nUtilized SQL and **PostgreSQL** for database management, ensuring data integrity and performance through effective indexing strategies. \nImplemented unit tests and participated in code reviews to uphold code quality and adherence to project standards, resulting in fewer post-deployment issues. \nAssisted in the deployment of applications using **Docker**, simplifying development environments and enabling smoother transitions from staging to production."
+    }
+  ],
+  "skills": "**Programming Languages**: Go (Golang), Python, C++ \n**Backend Frameworks**: Flask, Node.js \n**API Technologies**: RESTful, GraphQL \n**Serverless and Cloud Functions**: AWS Lambda, API Gateway \n**Databases**: PostgreSQL, DynamoDB \n**Data Messaging Technologies**: Kafka, SQS, SNS, Redis \n**DevOps**: GitHub Actions, Terraform \n**Cloud & Infrastructure**: AWS (EC2, EKS, S3, IAM), Docker, Kubernetes \n**Others**: Observability Tools (ELK, AWS CloudWatch), ETL processes, CI/CD Standards",
+  "apply_company": "Rivian",
+  "method": "Tymon"
+}

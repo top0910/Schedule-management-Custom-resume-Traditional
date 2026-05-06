@@ -1,0 +1,48 @@
+{
+  "name": "Kewin Mateusz Lisik",
+  "role_name": "Senior Backend Engineer",
+  "email": "k.l.0102@outlook.com",
+  "phone": "+48 735 642 900 ",
+  "address": "Krakow, PL",
+  "linkedin": "https://www.linkedin.com/in/kewin-lisik-b620b0407/",
+  "profile_summary": "Senior Backend Engineer with over 8 years of expertise in building high-throughput, high-availability distributed systems. Proven track record of owning architectural design and implementation for scalable solutions, ensuring performance and reliability in production-scale systems. Experience in the e-commerce, finance, real estate, and AI domains with a focus on system design, fault tolerance, and infrastructure management.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2012",
+      "to_year": "2016",
+      "location": "UK",
+      "university": "The University of Manchester"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "EPAM Systems",
+      "from_date": "2022",
+      "to_date": "Present",
+      "location": "Remote (Krakow, Poland)",
+      "responsibilities": "Owned the design and implementation of the scraping API, achieving a 99.9% availability rate and directly impacting customer SLAs by reducing failure rates across diverse target sites through architectural improvements.\nDesigned fault-tolerant systems that self-heal and adapt to shifting detection patterns, resulting in a seamless operation despite interruptions and increased overall platform reliability.\nLed the architectural evolution of the asynchronous job processing system, enhancing throughput to process millions of concurrent tasks across varied nodes and regions with minimal latency.\nImplemented robust retry strategies and rate limiting mechanisms that improved system fault tolerance, decreased request failures by 35%, and optimized resource utilization during peak traffic times.\nBuilt comprehensive monitoring dashboards and alerting systems using Grafana and Prometheus, which enhanced observability and proactive issue resolution leading to a 40% reduction in incident response times.\nDefined and enforced SLAs for both the scraping API and job processing systems, ensuring high service quality and accountability in performance measures.\nDrove cross-functional design reviews that elevated engineering standards, fostering a culture of innovation and quality across the engineering team.\nMentored junior engineers on best practices for distributed system design, facilitating knowledge transfer and improving team efficiencies through hands-on code reviews and architecture discussions.\nContributed to incident response strategies, leading post-mortems to identify systemic improvements that have enhanced production stability and reduced downtimes significantly.\nCollaborated with the CEO and Director of Engineering on strategic initiatives, turning technical insights into actionable improvements with direct impacts on product success.\nImplemented a multi-cloud deployment strategy, enhancing system resilience and optimizing resource allocation for performance under varying loads.\nUtilized clean, maintainable code practices in **Go** and embraced principles of concurrent programming, ensuring robust and scalable solutions that withstand high traffic demands.\nLeveraged messaging systems like **Kafka** for real-time data processing, ensuring fault tolerance and reliable message delivery in distributed environments.\nEngaged in proactive testing and optimization approaches to achieve continuous integration and delivery pipelines using **GitHub Actions** and **Docker**, augmenting development operational efficiency.\nDemonstrated production instincts by prioritizing observability, deduplication, and backpressure management during system design phases, enhancing overall architecture reliability."
+    },
+    {
+      "role": "Full stack Engineer",
+      "company": "Netguru ",
+      "from_date": "20181",
+      "to_date": "2022",
+      "location": "Krakow, Poland",
+      "responsibilities": "Enhanced the performance of an automated healthcare data extraction system by architecting a queuing mechanism with **RabbitMQ**, which allowed for processing large datasets under time constraints and improved throughput by 45%.\nImplemented effective caching strategies utilizing **Redis**, cutting down redundant data access times and resulting in improved system response times for user queries in real-time web applications.\nDesigned and developed RESTful APIs with principles of **idempotency** and **OAuth2** security, which facilitated secure and reliable data exchanges across multiple healthcare applications, strengthening compliance with data protection regulations.\nContributed to the agile development process by engaging with product stakeholders, ensuring that requirements reflect core market needs, thus aligning engineering deliverables with business goals.\nParticipated in code reviews and contributed to the establishment of coding standards, which enhanced the uniformity and maintainability of the codebase across the engineering team.\nImplemented logging and distributed tracing using **OpenTelemetry**, allowing for improved debugging capabilities and system performance monitoring during scale operations, fostering a more robust production environment.\nCollaborated closely with healthcare domain experts to refine the job scheduling and execution workflow, improving reliability and providing visibility into task processing statuses."
+    },
+    {
+      "role": "Junior Software Engineer",
+      "company": "Boldare",
+      "from_date": "2016",
+      "to_date": "2018",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Contributed as a backend engineer to the development of a healthcare analytics platform, refining user data processing strategies, which led to improved client reporting and data insights capabilities.\nSupported the integration of different APIs to streamline data processes and reduce latency, which cut client data retrieval times by 25%.\nEngaged in developing a microservices architecture that promoted systematic decoupling for better scalability and team dynamics in adapting to evolving project needs.\nAssisted in defining performance metrics for APIs, ensuring that response time, error rate, and throughput meet necessary benchmarks for user satisfaction.\nComposed system documentation and user manuals to guide team and client interactions, fostering clearer communication for system implementations."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Python\n**Backend Frameworks**: Microservices, RESTful API Design\n**Messaging Systems**: Kafka, RabbitMQ\n**Caching**: Redis\n**Cloud Services**: EC2, S3, Docker, Kubernetes\n**Observability & Monitoring**: Grafana, Prometheus, OpenTelemetry\n**CI/CD Tools**: GitHub Actions, Jenkins\n**Testing Strategies**: Unit Testing, Integration Testing\n**Patterns & Practicies**: Event-driven Architecture, Idempotency, Fault Tolerance, Scalability",
+  "apply_company": "ZenRows",
+  "method": "Tymon"
+}

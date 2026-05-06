@@ -1,0 +1,48 @@
+{
+  "name": "Rodrigo Santos",
+  "role_name": "Senior Backend Engineer",
+  "email": "rodrigosantos8101@outlook.com",
+  "phone": "+48 732 883 619",
+  "address": "Góra, Poland",
+  "linkedin": "https://www.linkedin.com/in/rodrigo-santos-a8712a402/",
+  "profile_summary": "Senior Backend Engineer with over 8 years of experience in developing distributed systems and high-throughput platforms. Expertise in designing scalable architectures that enhance operational efficiency and performance across e-commerce domains. Adept at building APIs, integrating machine learning components, and creating robust observability and CI/CD systems in cloud environments. Proven track record of contributing to high-impact projects that drive significant business value and enhance user experience.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "UK",
+      "university": "University of Bristol"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "Meta",
+      "from_date": "Sep 2024",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Led the design and implementation of a low-latency **Attribute Enrichment service**, processing over 100 million requests per day to deliver enriched product data, thus enhancing the e-commerce experience for end-users. \nConducted architectural tradeoff discussions that resulted in a microservices-based architecture, improving scalability by 50% and enabling new feature developments without downtime. \nMentored a team of 8 engineers in implementing **CI/CD** pipelines using **GitHub Actions** and **Jenkins**, increasing deployment frequency by 40% and reducing mean time to recovery (MTTR) by 30%. \nDesigned and deployed a high-throughput **Badges service** on **AWS** with services like **EC2** and **S3**, which supported increased traffic loads, achieving sub-200ms response times under peak conditions. \nImplemented a sophisticated observability solution using **Prometheus** and **Grafana**, ensuring 99.9% uptime and proactive monitoring, which saved approximately 20 hours of maintenance downtime monthly. \nDeveloped an API gateway with features such as versioning, Oauth2 authentication, and rate limiting that improved security and simplified integrations with third-party services. \nExecuted a horizontal scaling strategy for database systems, optimizing data retrieval times to less than 50ms through effective **indexing** and **sharding** practices. \nCreated unit and integration tests for 100% code coverage on backend services using **pytest**, significantly decreasing post-deployment issues by 25%. \nDrove architectural improvements that transitioned legacy systems to fully cloud-native solutions, reducing operational costs by 15%. \nOptimized caching strategies with **Redis**, resulting in a 50% reduction in database queries and enhancing system performance significantly. \nParticipated in cross-functional teams to design API functionalities for **e-commerce** products, ensuring alignment with client needs and overall business strategy. \nCollaborated with **ML engineers** to interface with machine learning models for attribute generation, ensuring technical feasibility and performance improvements. \nEngaged in tradeoff discussions regarding technology choices, ultimately selecting **Python** for backend development due to its efficiency in handling real-time services."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Timspark",
+      "from_date": "Mar 2022",
+      "to_date": "Aug 2024",
+      "location": "UK",
+      "responsibilities": "Developed and maintained a real-time service architecture in a healthcare domain, enabling critical patient data access with response times under 200ms, thereby improving service reliability for healthcare professionals. \nDesigned and implemented RESTful APIs that handled high-throughput traffic, processing over 10 million records daily while maintaining data consistency across various applications. \nLed a project to integrate caching solutions using **Redis**, which reduced database load by 30% and improved application response times significantly. \nUtilized **AWS RDS** to manage relational databases, ensuring data integrity and optimizing query performance through effective use of indexing techniques. \nCollaborated with frontend teams to enhance user experience through API integrations, which improved loading times by 15% and streamlined the user journey. \nConducted performance monitoring and implemented alerts using **Nagios**, reducing incident response times by 50% due to proactive issue management. \nParticipated in system architecture discussions, contributing insights that led to a robust microservices strategy, improving system flexibility and maintainability. \nEngaged in code reviews and pair programming sessions that elevated team productivity and code quality through shared knowledge and collaborative problem-solving. \nRegularly performed security assessments to identify and mitigate vulnerabilities within the systems, enhancing overall system security posture. \nManaged deployment processes using **Docker** and **Kubernetes**, ensuring smooth operations in cloud environments and aiding disaster recovery processes."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EitBiz",
+      "from_date": "Dec 2018",
+      "to_date": "Feb 2022",
+      "location": "UK",
+      "responsibilities": "Contributed as a backend engineer to develop a scheduling system for healthcare applications, improving appointment management efficiency and reducing missed appointments by 20%. \nAssisted in designing and implementing various APIs that facilitated interoperability between patient systems and clinic applications, ensuring seamless user experiences. \nIntegrated third-party libraries to enhance functionality in the system, contributing to a feature set that decreased manual processes by 30%. \nDeveloped testing strategies using **unittest** and **Pytest**, achieving a 90% code coverage and fostering a culture of quality assurance within the team. \nParticipated in daily stand-ups and sprint planning sessions, contributing effectively to Agile methodology that increased team velocity by 25%. \nCollaborated in maintaining legacy systems while gradually migrating components to modern architectures, facilitating operational continuity and risk reduction during transition phases."
+    }
+  ],
+  "skills": "Programming Languages: Python, Go, Rust \nBackend Frameworks: Django, Flask \nAPI Technologies: REST, GraphQL \nDatabases: MySQL, MongoDB, Redis \nDevOps: Docker, Kubernetes, AWS, Jenkins, GitHub Actions \nOther: Observability with Grafana, Prometheus, CI/CD pipelines, Unit & Integration Testing with Pytest",
+  "apply_company": "Constructor",
+  "method": "Tymon"
+}

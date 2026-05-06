@@ -1,0 +1,48 @@
+{
+  "name": "Adam Jeziorowski",
+  "role_name": "Senior Software Engineer",
+  "email": "adamj9155@outlook.com",
+  "phone": "+48 732 663 321",
+  "address": "Zgorzelec, Poland",
+  "linkedin": "https://www.linkedin.com/in/adam-jeziorowski-6296183bb/",
+  "profile_summary": "Senior Software Engineer with over 8 years of experience specializing in high-throughput distributed systems and real-time logistics platforms. I have a strong background in architecture ownership, designing robust and scalable services, and optimizing API performance. I have built and maintained production-scale systems, successfully managing architectural decisions and trade-offs while delivering measurable business impact in the logistics and transportation domains. My expertise includes integrating AI into workflows to enhance operational efficiency and utilizing a variety of technologies to ensure system stability and performance. I thrive in environments requiring rapid response times to millions of requests with a strong emphasis on security and data compliance.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2009",
+      "to_year": "2012",
+      "location": "UK",
+      "university": "University of Cambridge"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Software Engineer",
+      "company": "Google",
+      "from_date": "Apr 2021",
+      "to_date": "Present",
+      "location": "UK",
+      "responsibilities": "Designed and developed a large-scale event-driven logistics routing API capable of serving over 10 million requests daily, achieving a sub-150ms latency by implementing **Kafka** for messaging and **Redis** for caching. \nLed architectural discussions that focused on trade-offs between microservices and monolithic structures, resulting in a more flexible design that improved deployment speed by 35%. \nMentored a team of 8 engineers on best practices in API design, focusing on **OAuth2** security measures and rate limiting to reduce unauthorized access incidents by 95%. \nImplemented CI/CD pipelines utilizing **GitHub Actions** to automate deployments and testing processes, reducing deployment time from hours to minutes. \nArchitected a secure **API Gateway** that served as a centralized entry point for all routing services, implementing security measures that reduced attack vectors by 70%. \nIntegrated horizontal scaling strategies that dynamically adjusted compute resources based on the incoming traffic load, achieving a 40% cost reduction during off-peak hours. \nDeveloped comprehensive observability tooling using **Prometheus** and **Grafana** for monitoring system performance and alerting for any anomalies, ensuring that SLA commitments were met consistently. \nEmployed **Docker** and **Kubernetes** for container orchestration, enabling seamless management of microservices and optimizing resource utilization by 25%. \nCollaborated with cross-functional teams to define the architectural roadmap, ensuring alignment with business objectives and technology strategy, which enhanced the overall product delivery speed. \nParticipated in improving system resilience by utilizing **CQRS** and implementing transactional patterns that ensured data consistency across services. \nEngineered a logging and monitoring framework that decreased the response time to operational incidents by 50%, allowing the team to rapidly address system outages. \nConducted comprehensive load testing simulating peak operations, identifying bottlenecks and optimizing request handling to maintain performance under load. \nEstablished coding standards and architectural best practices that improved code quality and maintainability, resulting in a significant drop in bug reports post-release. \nChampioned the integration of AI-based algorithms into routing logic, providing intelligent route optimization that reduced operational costs by 15%. \nDirected the migration of legacy services to cloud-native solutions, enabling improved scalability and flexibility in handling logistics operations."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Ardigen",
+      "from_date": "Oct 2018",
+      "to_date": "Mar 2021",
+      "location": "Poland",
+      "responsibilities": "Engineered robust middleware solutions for healthcare logistics that enabled seamless integration between patient information systems and logistical workflows, improving coordination efficiency by 30%. \nDeveloped microservices for real-time data processing, ensuring that sensitive patient data was handled securely and compliant with regulations, thus reducing data breaches by 90%. \nImplemented an automated testing framework leveraging **JUnit** and **Mockito** to enhance software reliability, which cut down regression issues by 25% during releases. \nParticipated in system architecture discussions that prioritized scalability and security, resulting in a highly available system architecture that supported growth in client demand. \nContributed to the design of an API-driven patient tracking system that facilitated communication between stakeholders, improving response times and service delivery. \nMonitored system performance using tools like **New Relic**, establishing KPIs that ensured the system met performance benchmarks under varying loads. \nWorked closely with product management to refine features based on user feedback and analytics, improving user satisfaction metrics without sacrificing technical quality. \nAdvocated for and implemented CI/CD practices in projects that reduced deployment phases and improved turnaround time during product iterations. \nCollaborated with data scientists to incorporate machine learning models into existing workflows, yielding predictive insights that increased operational visibility."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Codebridge",
+      "from_date": "Jan 2013",
+      "to_date": "Sep 2018",
+      "location": "UK",
+      "responsibilities": "Designed and developed backend systems for healthcare applications, focusing on efficient data handling and ensuring compliance with regulatory standards. \nExecuted troubleshooting initiatives that resolved critical performance issues, enhancing system response times by 20% under peak load conditions. \nAssisted in implementing security protocols for patient data, resulting in improved compliance with HIPAA standards and reducing the risk of data breaches significantly. \nIntegrated RESTful APIs that facilitated communication between cross-functional teams and external partners, streamlining operational workflows by 15%. \nContributed to the documentation of architectural decisions, ensuring clarity and traceability for future development efforts as part of the team’s knowledge base. \nParticipated in code reviews to provide constructive feedback, fostering a culture of innovation and continuous improvement among peers. \nDeveloped a user authentication system that significantly reduced unauthorized access incidents, improving overall security posture."
+    }
+  ],
+  "skills": "**Programming Languages**: Java, Python, Go, JavaScript, SQL\n\n**Backend Frameworks**: Node.js, Spring Boot, Express\n\n**API Technologies**: RESTful APIs, GraphQL, API Gateway\n\n**Cloud & Infrastructure**: AWS (EC2, S3, RDS, ECS), Docker, Kubernetes\n\n**Messaging Technologies**: Kafka, RabbitMQ\n\n**Caching**: Redis\n\n**Databases**: MySQL, PostgreSQL, MongoDB\n\n**DevOps**: CI/CD, GitHub Actions, Jenkins, Infrastructure as Code\n\n**Observability**: Prometheus, Grafana, New Relic\n\n**Other**: CQRS, Saga Pattern, Machine Learning Integration",
+  "apply_company": "Mapbox",
+  "method": "Tymon"
+}

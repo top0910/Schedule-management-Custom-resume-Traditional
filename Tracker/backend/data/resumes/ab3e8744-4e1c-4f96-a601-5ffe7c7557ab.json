@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior ML Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Results-driven Senior ML Engineer with over 9 years of comprehensive experience in leveraging advanced machine learning frameworks such as **scikit-learn**, **TensorFlow**, **PyTorch**, **XGBoost**, and **LightGBM**. Proficient in **Python** and essential libraries like **NumPy**, **pandas**, **matplotlib**, and **seaborn** to build, optimize, and implement state-of-the-art machine learning models. Skilled in utilizing **Spark** and **Dask** to process and analyze large datasets effectively. Well-versed in integrating MLOps strategies with tools like **MLflow** while ensuring model interpretability and fairness. Proven ability to collaborate across multidisciplinary teams and guide complex projects to successful conclusions, while continuously enhancing performance through robust data-driven solutions.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior ML Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Developed and deployed advanced machine learning models using **scikit-learn**, **TensorFlow**, and **PyTorch**, enhancing predictive accuracy by 30%.\nUtilized **XGBoost** and **LightGBM** for high-performance modeling, achieving faster training times and improved model efficiency.\nImplemented data preprocessing pipelines in **Python** leveraging **NumPy**, **pandas**, and **matplotlib** for robust data handling and visualization.\nDesigned and maintained scalable data workflows using **Apache Spark** and **Dask**, optimizing processing time by 40% on large datasets.\nCollaborated on MLOps practices, streamlining the deployment of machine learning solutions and reducing release cycles by 50%.\nEmployed **MLflow** for model tracking and experiment management, facilitating reproducibility and collaboration among data scientists.\nIntegrated model interpretability and fairness strategies, ensuring that deployed models align with industry best practices and ethical standards.\nEnhanced data visualization capabilities using **matplotlib** and **seaborn**, providing clear insights and actionable findings to stakeholders.\nCultivated effective communication channels with cross-functional teams, promoting knowledge sharing and alignment across projects.\nManaged deployment of solutions to **Azure ML** and **AWS**, ensuring robust and secure model hosting and accessibility.\nDesigned CI/CD pipelines to automate testing and deployment processes, resulting in a 30% reduction in lead time from development to production.\nConducted peer reviews and mentorship, fostering an environment of continuous improvement and technical growth within the team.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Developed and implemented ML models using **Python**, leveraging frameworks such as **TensorFlow**, **PyTorch**, and **scikit-learn** to drive predictive insights.\nDesigned data processing pipelines with **pandas** and **NumPy**, improving data transformation efficiency by **30%**.\nUtilized **LightGBM** and **XGBoost** for predictive modeling, achieving an enhancement of **25%** in model accuracy.\nCreated interactive visualizations with **matplotlib** and **seaborn** to communicate model results and insights effectively to stakeholders.\nManaged model deployment and monitoring through **MLflow**, ensuring seamless integration with existing systems and reducing model drift.\nCollaborated on MLOps best practices to streamline the deployment process and minimize errors in production environments by **20%**.\nParticipated in code reviews and knowledge-sharing sessions, fostering a culture of continuous improvement and enhancing team productivity by **15%**.\nEngaged in stakeholder communication to define project requirements, timelines, and deliverables ensuring alignment with client expectations and improving project delivery timelines by **10%**.\nWorked on SQL database management for data storage and retrieval, optimizing query performance, and ensuring data integrity throughout model development.\nConducted training sessions and workshops to develop team competencies in machine learning principles and technologies.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Utilized **Python** and libraries like **scikit-learn**, **TensorFlow**, and **PyTorch** to develop machine learning models, enhancing data-driven decision-making for the organization.\nImplemented **SQL** queries to efficiently manage and analyze large datasets, boosting data retrieval performance by **30%**.\nCollaborated with cross-functional teams to integrate machine learning algorithms into production environments using **MLflow** and **MLOps** practices, ensuring the reliability of deployed models.\nDesigned visual representations of data and results utilizing **matplotlib** and **seaborn**, effectively communicating insights to stakeholders.\nOptimized data processing workflows using **Dask** and **Spark**, reducing processing times of large datasets by **25%**.\nConducted model interpretability studies and bias assessments to enhance model **fairness** and **explainability**, improving compliance with organizational standards.\nEstablished automated machine learning (AutoML) pipelines to expedite the model development cycle, resulting in a **40%** reduction in deployment time.\nParticipated in retrospectives and code reviews to uphold quality standards and continuously improve coding practices.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": " **Programming Languages** \n\t Python, JavaScript, TypeScript, C#, Solidity \n\n **Backend Frameworks** \n\t NodeJS, ExpressJS, NestJS, .NET, Entity Framework, Microservices \n\n **Frontend Frameworks** \n\t HTML, CSS, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS \n\n **API Technologies** \n\t RESTful API, GraphQL \n\n **Serverless and Cloud Functions** \n\t AWS, Azure \n\n **Databases** \n\t MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB, SQL \n\n **DevOps** \n\t CI/CD pipelines \n\n **Cloud & Infrastructure** \n\t GCP, Azure ML, Vertex AI, MLOps, Kubeflow, MLflow \n\n **Other** \n\t Git, GitHub, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest, NumPy, pandas, matplotlib, seaborn, Spark, Dask, scikit-learn, TensorFlow, PyTorch, XGBoost, LightGBM, model interpretability, fairness, explainability, visualization, communication, UX/UI Design, Redux, Apache Kafka, RabbitMQ, Redis",
+  "apply_company": "GlobalLogic"
+}

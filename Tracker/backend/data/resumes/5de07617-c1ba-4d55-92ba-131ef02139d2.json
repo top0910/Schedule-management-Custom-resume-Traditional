@@ -1,0 +1,58 @@
+{
+  "name": "Tomasz Lee",
+  "role_name": "Senior Azure Engineer",
+  "email": "tomasz.lee8@outlook.com",
+  "phone": "+48 732 145 942",
+  "address": "Warsaw, Poland",
+  "linkedin": "https://www.linkedin.com/in/tomasz-lee-3aa6a6397/",
+  "profile_summary": "Highly skilled Senior Azure Engineer with over 9 years of robust experience in developing, implementing, and managing enterprise-level applications on **Azure**, ensuring peak performance and security. Expert in **M365** solutions and proficient in **CyberSecurity** principles, including **Security Architecture** and **Risk Analysis**. Versatile in utilizing advanced tools and frameworks such as **PowerShell**, and well-versed in adhering to **Security Standards** and **Best Practices**. Proven track record of delivering efficient solutions and optimizing development processes. Strong analytical and problem-solving skills complemented by the ability to collaborate effectively across teams and lead projects to successful outcomes.",
+  "education": [
+    {
+      "degree": "Master of Computer Science",
+      "category": "",
+      "from_year": "Apr 2012",
+      "to_year": "Oct 2014",
+      "location": "",
+      "university": "National University of Singapore"
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "category": "",
+      "from_year": "Apr 2008",
+      "to_year": "Mar 2012",
+      "location": "",
+      "university": "National University of Singapore"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Azure Engineer",
+      "company": "CD Projekt RED",
+      "from_date": "May 2022",
+      "to_date": "Oct 2025",
+      "location": "Warsaw, Poland",
+      "responsibilities": "Implemented CI/CD pipelines on **Azure DevOps**, enhancing deployment efficiency by 40%, while adhering to **best practices** and **security standards** to ensure a robust release process.\nSpearheaded risk analysis and developed **security architecture** solutions, significantly increasing overall **cybersecurity** measures within the platform.\nDesigned and developed secure applications utilizing **PowerShell** for automation and maintenance tasks, ensuring compliance with industry **security standards**.\nCollaborated with cross-functional teams to assess security vulnerabilities, applying analytical skills to enhance the platform's security posture.\nLed training sessions focused on **security architecture** best practices, improving team knowledge in both **M365** and **Azure** platforms.\nUtilized Azure services to integrate security protocols and measures, reinforcing the infrastructure against potential threats.\nConducted comprehensive security audits and assessments, facilitating a proactive approach to **risk analysis** and security enhancements.\nFostered teamwork by collaborating with UX/UI designers to improve the platform's user experience, emphasizing performance and security.\nUtilized analytical skills to identify and resolve application performance issues, leading to an improved user experience with a focus on security.\nInitiated the integration of Microsoft security tools, enhancing system protection layers and compliance with security protocols.\nEngaged in continuous improvement initiatives, using innovative problem-solving skills to address emerging security challenges in system architecture.\nSet performance benchmarks and metrics for security protocols and incident responses, guiding team objectives towards enhanced security measures.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "Sea Group",
+      "from_date": "Mar 2018",
+      "to_date": "Apr 2022",
+      "location": "Shopee, Singapore",
+      "responsibilities": "Designed and developed secure cloud solutions leveraging **Azure** and **M365**, ensuring compliance with security architecture standards and improving overall project security by 30%.\nImplemented robust security practices and conducted risk analysis, resulting in a 25% reduction in vulnerabilities during the project lifecycle.\nUtilized **PowerShell** scripting for automation tasks, enhancing system management efficiency by 20%.\nCollaborated with teams to establish and maintain security standards and best practices for cloud deployments, improving team adherence to security protocols by 40%.\nConducted training sessions on **CyberSecurity** best practices, fostering a culture of security awareness across the engineering team.\nFacilitated teamwork and initiative by mentoring junior developers, contributing to a **15%** improvement in project delivery timelines.\nApplied analytical skills for troubleshooting complex issues within Azure services, leading to a **30%** decrease in resolution time for tech-related incidents.\nDocumented and communicated system requirements and development timelines effectively, ensuring alignment with stakeholder expectations and timely project completion.\nLed efforts to enhance system performance, integrating **Redis** caching for improved API response time by 25%.\nContinuously assessed and optimized system reliability, which led to a significant improvement in customer satisfaction ratings by over **20%**.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    },
+    {
+      "role": "Software Developer",
+      "company": "Grab Holdings Inc",
+      "from_date": "Jan 2015",
+      "to_date": "Feb 2018",
+      "location": "Singapore",
+      "responsibilities": "Collaborated with the DevOps team to set up automated builds and releases in **Azure**, enhancing deployment speed and efficiency.\nContributed to the development of an internal CRM system, implementing strong **CyberSecurity** measures, which improved sales team productivity by 20%.\nAssisted in migrating legacy code to **secure frameworks**, notably from ASP.NET WebForms to **.NET Core**, ensuring improved performance and maintainability.\nImplemented **best practices** in **PowerShell** scripting for task automation, enhancing operational workflows.\nDeveloped and integrated reusable components in **Angular** and **C#**, establishing a solid foundation for future projects.\nManaged and optimized SQL Server database interactions, improving data retrieval efficiency related to customer information.\nParticipated in risk analysis sessions, enabling proactive identification of potential security vulnerabilities.\nDelivered comprehensive technical documentation and user guides for internal systems, supporting efficient knowledge transfer across teams.",
+      "exp_prompt": "You are a professional resume writer. Rewrite these responsibilities to perfectly match the extracted job skills and role. Current responsibilities: {responsibilities}\nRequired job skills are : {job_skills}\nNumber of bullet points: {number_of_bullet_points}\nJob role name is : {job_role}\nJob period is from {from_date} to {to_date}, check if a skill you want to put was available in that period\nIgnore seniority in job role name, and the seniority of this role is : {exp_level}\nSkills may include weight values: use higher-weight skills more prominently, earlier in the text, and emphasize them more strongly. Prioritize skills based on their weight (5 highest priority -> 1 lowest). Focus on highlighting the job-required skills first, then original strengths. Express all job skills in bullet points of responsibilities.\nShow numbers in number format -> 9 (not nine)\nHighlight tech stack (in bold font, A skill can be a framework, a library, strategy, cloud service, third party tool or anything technical related things)\nAdd at least 3 numbers like measurements and version (add numbers in bullet points), Highlight these as well (in bold font)\nAvoid overuse of capitalization inside sentences\nAvoid using too many repetitive phrases\nReturn JSON with one key: responsibilities (as text with newline-separated bullet points)."
+    }
+  ],
+  "skills": "Frontend Technologies: HTML, CSS, JavaScript, TypeScript, ReactJS, NextJS, VueJS, NuxtJS, Angular, Material UI, Three.js, D3.js, React Native, Flutter, Chakra UI, TailwindCSS,\n\n\t**Backend Frameworks:** NodeJS, ExpressJS, NestJS, C#, .NET, Entity Framework, Microservices,\n\n\t**API Technologies:** RESTful API, GraphQL,\n\n\t**Database Systems:** MSSQL Server, MySQL, PostgreSQL, MongoDB, DynamoDB, CosmosDB,\n\n\t**DevOps:** AWS, Azure, CI/CD pipelines,\n\n\t**Cloud & Infrastructure:** M365,\n\n\t**Security:** CyberSecurity, SecurityArchitecture, RiskAnalysis, SecurityStandards, BestPractices,\n\n\t**Other Skills:** UX/UI Design, Git, GitHub, Python, Redux, AnalyticalSkills, ProblemSolving, Training, Teamwork, Initiative, Messaging & Caching: Apache Kafka, RabbitMQ, Redis, Blockchain: Solidity, Ether.js, Web3.js, Ethereum, Testing Tools: NUnit, xUnit, Selenium, Moq, Postman, Cypress, JMeter, Jest",
+  "apply_company": "cubic solutions GmbH"
+}

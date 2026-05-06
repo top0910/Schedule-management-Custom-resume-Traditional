@@ -1,0 +1,48 @@
+{
+  "name": "Alexander Babai",
+  "role_name": "Senior Platform Engineer",
+  "email": "alexbabai08@outlook.com",
+  "phone": "732 779 264",
+  "address": "Warsaw, Mazowieckie, Poland",
+  "linkedin": "https://www.linkedin.com/in/alebabai/, https://github.com/alebabai",
+  "profile_summary": "Senior Platform Engineer with over 8 years of experience specializing in building and operating infrastructure for high-throughput systems, ensuring system reliability and security. Proven architectural ownership in developing self-service platform capabilities to allow product teams to deploy independently with a focus on CI/CD and observability. Expertise in transforming retail media and ad tech environments through scalable and robust solutions, enhancing developer experiences while optimizing operational efficiency.",
+  "education": [
+    {
+      "degree": "Bachelor’s Degree",
+      "category": "Information Technology Software",
+      "from_year": "2013",
+      "to_year": "2017",
+      "location": "Belarus",
+      "university": "Yanka Kupala State University of Grodno"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Platform Engineer",
+      "company": "SOFTSWISS",
+      "from_date": "Jan 2021",
+      "to_date": "Present",
+      "location": "Warsaw, Poland (Remote)",
+      "responsibilities": "Designed and implemented a comprehensive **API Gateway** architecture, ensuring optimized traffic routing and enhanced security through OAuth2, directly addressing delays in service responses, resulting in a 30% improvement in latency during peak usage across a high-throughput retail media platform.\nLed system-wide architectural decisions, integrating **Kafka** for reliable message queuing, enabling event-driven processing that managed over 3 million transactions per day with 99.9% reliability, effectively supporting dynamic ad serving capabilities for enterprise-level clients.\nDeveloped automated CI/CD pipelines utilizing **GitHub Actions** to streamline deployment processes, reducing the deployment cycle time by 50% and enabling teams to release new features rapidly while maintaining high standards of quality assurance through rigorous automated testing.\nImplemented **Redis** as a caching mechanism for frequently accessed data, reducing database load by 40%, which facilitated faster query responses and improved overall user experience on ad impression metrics, driving 15% higher engagement rates.\nEstablished observability standards using **Datadog**, enhancing monitoring capabilities across microservices, allowing proactive incident management and reducing downtime events by 60% through swift identification and resolution of performance bottlenecks.\nSpearheaded the transition towards an event-driven architecture, evaluating trade-offs of using **CQRS & Saga** patterns for transactional consistency, optimizing integration across the multi-brand retail ecosystem, which improved operational scalability.\nDrove initiatives for system security, employing layered defense strategies including firewalls and threat monitoring, mitigating potential security breaches by identifying vulnerabilities, thus achieving compliance with industry standards and decreasing risk exposure significantly.\nMentored a team of 12 engineers in best practices for system design and cloud infrastructure management, fostering an environment of continuous learning and collaboration, which enhanced team productivity and innovation in project delivery.\nOwned the infrastructure strategy for **GCP** deployments, leveraging **Kubernetes** for container orchestration, which allowed the seamless scaling of services in response to changing demand patterns, yielding a cost reduction in operational overhead by 25% during high demand periods.\nConducted regular architectural reviews and reliability assessments with cross-functional teams to define and meet service level objectives, leading to an overall improvement in the perceivable reliability of the ad serving platform by 40%.\nDesigned and executed a strategy for production readiness assessments of new services, ensuring that all deployments met performance, reliability, and security benchmarks, resulting in a 100% compliance rate in service rollouts.\nOptimized the shared tooling ecosystem to enhance developer experiences, allowing teams to resolve operational issues more efficiently, which decreased incident response times by 35% and improved overall service uptime.\nParticipated in on-call rotations to support incident response for critical production systems, ensuring a collaborative approach to issue resolution and minimizing service disruption impact on clients."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "company": "Sprial Scout",
+      "from_date": "Oct 2020",
+      "to_date": "Jan 2021",
+      "location": "Minsk, Belarus",
+      "responsibilities": "Engineered improvements in CI/CD pipelines integrating **Jenkins**, enhancing deployment speed and reliability for healthcare applications, achieving an average deployment success rate of 95% and reducing average deployment times by 30% during critical updates.\nCollaborated with cross-functional teams to define performance benchmarks for services, leveraging data analytics to pinpoint bottlenecks and implementing solutions that improved application response times by 20%.\nContributed to the adoption of **Docker** containers for microservices, streamlining the development environment and ensuring consistency across staging and production systems, leading to a reduction in environment-related issues by 50% over the project lifecycle.\nImplemented robust monitoring solutions and alerting mechanisms using **Prometheus**, improving incident response times by 25% by equipping the team with real-time insights into system performance.\nDeveloped internal developer tools that automated repetitive tasks, allowing teams to increase their focus on core product development, which resulted in a 15% increase in overall productivity metrics in quarterly assessments.\nAssessed and enhanced application security postures through careful implementation of security headers, ensuring compliance with healthcare regulations, leading to zero security incidents during audits.\nActively participated in code reviews, fostering a culture of code quality and knowledge sharing across the team, increasing the overall code quality score by 30% in periodic evaluations.\nRegularly updated technical documentation to ensure clarity and accessibility for new team members, reducing onboarding times by 20% while enhancing collaborative efficiency within multi-disciplinary teams."
+    },
+    {
+      "role": "Software Engineer",
+      "company": "EPAM Systems",
+      "from_date": "Aug 2016",
+      "to_date": "Oct 2020",
+      "location": "Grodno, Belarus",
+      "responsibilities": "Developed and maintained core components for a healthcare data processing platform using **Python**, ensuring data accuracy and integrity across health records, which supported compliance with industry standards for patient data management.\nActively contributed to the system design discussions focused on scalability and reliability for anticipated user growth, which resulted in preparations for a 20% increase in user load.\nCollaborated with product teams to refine requirements and delivered features that enhanced user interfaces, achieving a 10% increase in user satisfaction based on customer feedback. \nParticipated in the testing and debugging process, utilizing various testing frameworks to ensure high-quality deliverables, which minimized bug rates in the production environment by 15%.\nTrained new team members on best practices in data handling and system integration, contributing to faster ramp-up times and overall team performance improvements."
+    }
+  ],
+  "skills": "**Programming Languages**: Python, Java, Go, JavaScript, TypeScript\n\n**Backend Frameworks**: Spring, Express.js\n\n**API Technologies**: REST, GraphQL, gRPC\n\n**Cloud Services**: GCP, AWS (EC2, RDS, S3, Cloud Functions)\n\n**Containerization & Orchestration**: Docker, Kubernetes\n\n**Messaging Technologies**: Kafka, RabbitMQ\n\n**Databases**: PostgreSQL, MongoDB, Redis\n\n**CI/CD Tools**: GitHub Actions, Jenkins\n\n**Observability Tools**: Datadog, Prometheus\n\n**Infrastructure as Code**: Terraform, CloudFormation\n\n**Testing Frameworks**: Jest, Mocha, JUnit\n\n**Other**: API Gateway, Load Balancing, Microservices Architecture, Event-Driven Architecture",
+  "apply_company": "Kevel",
+  "method": "Tymon"
+}

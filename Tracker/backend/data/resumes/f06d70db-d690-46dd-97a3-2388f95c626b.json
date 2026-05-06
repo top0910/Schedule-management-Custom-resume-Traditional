@@ -1,0 +1,48 @@
+{
+  "name": "WenShuo Huang",
+  "role_name": "Senior Backend Engineer",
+  "email": "wenshuohuang005@outlook.com",
+  "phone": "+18183907559",
+  "address": "San Francisco, CA, United States",
+  "linkedin": "https://www.linkedin.com/in/wenshuohuang/",
+  "profile_summary": "Senior software engineer with over 8 years of experience in designing and building distributed systems. Core expertise in **Go** programming, data modeling strategies, and API governance. Proven track record of crafting high-performance systems that require architectural ownership in cybersecurity domains, particularly focusing on incident response and recovery platforms. Skilled in developing reliable and maintainable software that meets business objectives and user needs.",
+  "education": [
+    {
+      "degree": "Bachelor's degree in Computer Science",
+      "category": "Computer Science",
+      "from_year": "2008",
+      "to_year": "2012",
+      "location": "US",
+      "university": "University of California, Berkeley"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Backend Engineer",
+      "company": "Google",
+      "from_date": "May 2022",
+      "to_date": "Present",
+      "location": "US",
+      "responsibilities": "Led the architectural design and implementation of a distributed incident response platform, integrating **event-driven** architecture with services using **Kafka** for asynchronous messaging, improving response times by 30% during cyber incidents.\nDrove architectural tradeoff discussions leading to the adoption of **Kubernetes** and **EKS**, ensuring high availability and scalability as the system handled over 100,000 concurrent requests during peak incidents.\nMentored a team of 8 engineers in best practices for **Go** development, resulting in a 40% decrease in code errors and a 25% improvement in code review efficiency.\nDesigned and implemented production-grade **HTTP** APIs, enforcing strict **OAuth2** security and backward compatibility, leading to enhanced integration with third-party security tools.\nArchitected a multi-step workflow orchestrator utilizing **Temporal**, ensuring reliable execution with idempotency guarantees across distributed services, reducing operational failures by 50%.\nDeveloped a robust data modeling strategy, choosing appropriate storage solutions including **RDS** and **S3**, improving data retrieval times by 60% compared to previous designs.\nImplemented monitoring and observability using **Prometheus** and **Grafana**, enabling proactive identification and mitigation of system bottlenecks, leading to 99.9% uptime.\nConducted regular architectural reviews and established standards for API governance that improved team adherence to design patterns, resulting in a cohesive system and better maintainability.\nEnhanced system resilience by implementing a caching strategy with **Redis**, reducing database load by 40% and providing quicker response times for frequently accessed data.\nEstablished CI/CD pipeline using **GitHub Actions**, enabling automated testing and deployment processes that reduced time-to-market for new features by 35%.\nOrchestrated service-to-service secure communications using **Envoy Gateway**, facilitating microservices interaction while maintaining a strict security posture against potential vulnerabilities.\nEvaluated AI-assisted features to enhance incident response capabilities, contributing to the product becoming a leader in breach recovery solutions, capturing significant market interest.\nSecured the architectural integrity of critical services through comprehensive threat modeling and security protocols, reducing potential attack surface area by 50%.\nDesigned horizontal scaling strategies that effectively handled system load peaks during critical incident responses, maintaining performance under stress conditions.\nImplemented **CQRS** patterns to streamline data access operations, resulting in improved performance and operational efficiency in system interactions."
+    },
+    {
+      "role": "Senior Full Stack Engineer",
+      "company": "BrightBytes",
+      "from_date": "Jul 2019",
+      "to_date": "May 2022",
+      "location": "US",
+      "responsibilities": "Designed scalable **backend services** for a healthcare solution that processes sensitive patient data, ensuring compliance with HIPAA regulations while enhancing user accessibility.\nDeveloped high-performance **RESTful APIs** for data exchange between systems, achieving a latency reduction of 20% by optimizing data access patterns and incorporating **OAuth2** security.\nCollaborated with cross-functional teams to identify bottlenecks in the system architecture and proposed improvements that enhanced overall system reliability and performance across the healthcare platform.\nLed the implementation of **Redis** for caching frequently accessed data, which decreased database query load by 30% and improved response times for thousands of users.\nContributed to the establishment of CI/CD pipelines utilizing **Jenkins**, enabling faster release cycles with minimal impact on existing operations.\nArchitected solutions leveraging **Docker** containers for service isolation, enhancing deployment flexibility and consistency across staging and production environments.\nImplemented logging and monitoring solutions using **ELK Stack**, providing better visibility into application performance and drastically improving troubleshooting capabilities.\nApplied best practices in coding and testing, which led to a significant reduction in defects reported post-deployment, fostering a culture of quality assurance within the team."
+    },
+    {
+      "role": "Senior FrontEnd Engineer",
+      "company": "BrightBytes",
+      "from_date": "Sep 2012",
+      "to_date": "Jul 2019",
+      "location": "US",
+      "responsibilities": "Engineered a suite of applications for a healthcare client that streamlined patient management workflows, resulting in a reduction of manual administrative workload by 25%.\nParticipated actively in the design and development of microservices architecture, enabling faster deployments and more effective scaling strategies for the applications.\nContributed to the development of a user-friendly dashboard for clinical staff, designed with intuitive navigation and critical data displays that improved user satisfaction ratings by over 15%.\nWorked collaboratively with QA teams to implement automated testing strategies using **JUnit**, enhancing code quality and reliability before production rollout.\nDeveloped various internal tools to support real-time communication between services using lightweight **message queues**, ensuring timely data updates and improved operational efficiency. \nCreated comprehensive documentation for API endpoints, allowing for better onboarding of new developers and reduced integration time with external partners."
+    }
+  ],
+  "skills": "**Programming Languages**: Go, Java, Python\n\n**Backend Frameworks**: Microservices, RESTful, CQRS, Event-Driven Architecture\n\n**API Technologies**: HTTP, gRPC, Protobuf, OAuth2\n\n**Databases**: RDS, DynamoDB, Redis\n\n**DevOps**: Docker, Kubernetes, CI/CD, GitHub Actions, Jenkins\n\n**Cloud & Infrastructure**: AWS (EKS, IAM, S3, EC2), Infrastructure as Code (Terraform)\n\n**Other**: Temporal, Kafka, Prometheus, Grafana, ELK Stack",
+  "apply_company": "MOXFIVE",
+  "method": "Tymon"
+}
